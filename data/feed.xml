@@ -6,7 +6,199 @@
     <atom:link href="https://omnital.github.io/data/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Nouvelles ressources en traitement automatique des langues (arXiv, HAL, Hugging Face, GitHub, WikiCFP).</description>
     <language>fr</language>
-    <lastBuildDate>Sat, 28 Nov 2026 15:29:32 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 15:30:54 +0000</lastBuildDate>
+    <item>
+      <title>[Corpus] Seked/precios-partidas-licitaciones-cataluna</title>
+      <link>https://huggingface.co/datasets/Seked/precios-partidas-licitaciones-cataluna</link>
+      <guid isPermaLink="false">hf:datasets:Seked/precios-partidas-licitaciones-cataluna</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description>Precios de partidas de obra en licitaciones públicas de Cataluña (BEDEC) Precios unitarios reales de 150 partidas de obra (códigos BEDEC del ITeC) extraídos de 808 presupuestos de licitaciones públicas publicados en la Plataforma de…</description>
+    </item>
+    <item>
+      <title>[Corpus] cometadata/funding-entity-extraction-dataset-mix-multi-format-multilingual</title>
+      <link>https://huggingface.co/datasets/cometadata/funding-entity-extraction-dataset-mix-multi-format-multilingual</link>
+      <guid isPermaLink="false">hf:datasets:cometadata/funding-entity-extraction-dataset-mix-multi-format-multilingual</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description>Multilingual funding entity extraction This dataset pairs funding statements in 23 languages with the funders and awards they mention, including grant numbers, funding schemes and award titles. The statements come from journal articles,…</description>
+    </item>
+    <item>
+      <title>[Corpus] RenaissanceLabsEU/global-decisions-v1</title>
+      <link>https://huggingface.co/datasets/RenaissanceLabsEU/global-decisions-v1</link>
+      <guid isPermaLink="false">hf:datasets:RenaissanceLabsEU/global-decisions-v1</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description>Global Decisions v1 (RenaissanceLabsEU/global-decisions-v1) A unified, openly licensed multilingual decision dataset of 40,359 decision tasks across 53 languages — covering all 23 official EU languages + Basque, plus Arabic, Hebrew,…</description>
+    </item>
+    <item>
+      <title>[Model] wasi-master/wmkeyboard-smart-punctuation</title>
+      <link>https://huggingface.co/wasi-master/wmkeyboard-smart-punctuation</link>
+      <guid isPermaLink="false">hf:models:wasi-master/wmkeyboard-smart-punctuation</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] obikastanya/statickd-iptc-compact</title>
+      <link>https://huggingface.co/obikastanya/statickd-iptc-compact</link>
+      <guid isPermaLink="false">hf:models:obikastanya/statickd-iptc-compact</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] obikastanya/statickd-iptc</title>
+      <link>https://huggingface.co/obikastanya/statickd-iptc</link>
+      <guid isPermaLink="false">hf:models:obikastanya/statickd-iptc</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] smkrv/parakeet-ultra-coreml</title>
+      <link>https://huggingface.co/smkrv/parakeet-ultra-coreml</link>
+      <guid isPermaLink="false">hf:models:smkrv/parakeet-ultra-coreml</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] evanslur/nemotron-labs-unified-asr-0.6b-gguf</title>
+      <link>https://huggingface.co/evanslur/nemotron-labs-unified-asr-0.6b-gguf</link>
+      <guid isPermaLink="false">hf:models:evanslur/nemotron-labs-unified-asr-0.6b-gguf</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Mng-dev-ai/Nile-Chat-12B-MLX-4bit</title>
+      <link>https://huggingface.co/Mng-dev-ai/Nile-Chat-12B-MLX-4bit</link>
+      <guid isPermaLink="false">hf:models:Mng-dev-ai/Nile-Chat-12B-MLX-4bit</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Tilas/darija-yt-transcribe</title>
+      <link>https://huggingface.co/Tilas/darija-yt-transcribe</link>
+      <guid isPermaLink="false">hf:models:Tilas/darija-yt-transcribe</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Tilas/darija-asr-edge-bench</title>
+      <link>https://huggingface.co/Tilas/darija-asr-edge-bench</link>
+      <guid isPermaLink="false">hf:models:Tilas/darija-asr-edge-bench</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Tool] ayb-bh1146/darija</title>
+      <link>https://huggingface.co/spaces/ayb-bh1146/darija</link>
+      <guid isPermaLink="false">hf:spaces:ayb-bh1146/darija</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Corpus] TigreGotico/numtag-benchmark</title>
+      <link>https://huggingface.co/datasets/TigreGotico/numtag-benchmark</link>
+      <guid isPermaLink="false">hf:datasets:TigreGotico/numtag-benchmark</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description>numtag number regression set Regression set, not a benchmark of accuracy. A language model wrote most of the text, and numtag is tuned on these rows. Use the rows to detect regressions in numtag between versions. Do not quote a score on…</description>
+    </item>
+    <item>
+      <title>[Corpus] DarijaSpeechLab/darija-asr-benchmark-3h</title>
+      <link>https://huggingface.co/datasets/DarijaSpeechLab/darija-asr-benchmark-3h</link>
+      <guid isPermaLink="false">hf:datasets:DarijaSpeechLab/darija-asr-benchmark-3h</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description>Darija ASR Benchmark (3 h) A benchmark of four open-weight automatic speech recognition (ASR) models for Moroccan Darija on 3 hours of human-transcribed audio. Each row holds one audio clip, its human reference, the transcription of each…</description>
+    </item>
+    <item>
+      <title>[Model] pisko-2200/qwen2.5-7b-darija-store-qlora</title>
+      <link>https://huggingface.co/pisko-2200/qwen2.5-7b-darija-store-qlora</link>
+      <guid isPermaLink="false">hf:models:pisko-2200/qwen2.5-7b-darija-store-qlora</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Tool] 7IMA2006/mlops-arabic-nlp</title>
+      <link>https://github.com/7IMA2006/mlops-arabic-nlp</link>
+      <guid isPermaLink="false">gh:7ima2006/mlops-arabic-nlp</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <category>github</category>
+      <description>End-to-end MLOps: Egyptian Arabic dialect classifier with MLflow tracking, FastAPI serving, drift monitoring, CI/CD. Open source.</description>
+    </item>
+    <item>
+      <title>[Tool] kbedjou/kabyle-transliteration</title>
+      <link>https://github.com/kbedjou/kabyle-transliteration</link>
+      <guid isPermaLink="false">gh:kbedjou/kabyle-transliteration</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <category>github</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Opportunity] Translator/Linguist (Freelance)</title>
+      <link>https://www.arbeitnow.co.uk/jobs/companies/elevenlabs/translator-linguist-freelance-united-kingdom-60704</link>
+      <guid isPermaLink="false">arbeitnow:translator-linguist-freelance-united-kingdom-60704</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <category>arbeitnow</category>
+      <description>About ElevenLabs ElevenLabs is an AI research and product company transforming how we interact with technology. We launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of…</description>
+    </item>
+    <item>
+      <title>[Model] Linguonnx/madlad400-3b-mt-ast-an-oc_aranes-onnx</title>
+      <link>https://huggingface.co/Linguonnx/madlad400-3b-mt-ast-an-oc_aranes-onnx</link>
+      <guid isPermaLink="false">hf:models:Linguonnx/madlad400-3b-mt-ast-an-oc_aranes-onnx</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Linguonnx/IbRo-nllb-onnx</title>
+      <link>https://huggingface.co/Linguonnx/IbRo-nllb-onnx</link>
+      <guid isPermaLink="false">hf:models:Linguonnx/IbRo-nllb-onnx</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Linguonnx/nos-mt-es-arg-onnx</title>
+      <link>https://huggingface.co/Linguonnx/nos-mt-es-arg-onnx</link>
+      <guid isPermaLink="false">hf:models:Linguonnx/nos-mt-es-arg-onnx</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Linguonnx/aina-translator-es-an-onnx</title>
+      <link>https://huggingface.co/Linguonnx/aina-translator-es-an-onnx</link>
+      <guid isPermaLink="false">hf:models:Linguonnx/aina-translator-es-an-onnx</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Linguonnx/opus-mt-itc-itc-onnx</title>
+      <link>https://huggingface.co/Linguonnx/opus-mt-itc-itc-onnx</link>
+      <guid isPermaLink="false">hf:models:Linguonnx/opus-mt-itc-itc-onnx</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Linguonnx/opus-mt-tc-big-itc-itc-onnx</title>
+      <link>https://huggingface.co/Linguonnx/opus-mt-tc-big-itc-itc-onnx</link>
+      <guid isPermaLink="false">hf:models:Linguonnx/opus-mt-tc-big-itc-itc-onnx</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
     <item>
       <title>[Corpus] agentlans/universal-dependencies-parses</title>
       <link>https://huggingface.co/datasets/agentlans/universal-dependencies-parses</link>
@@ -24,25 +216,17 @@
       <description></description>
     </item>
     <item>
-      <title>[Model] valentinenzeakor/fly-large-v3</title>
-      <link>https://huggingface.co/valentinenzeakor/fly-large-v3</link>
-      <guid isPermaLink="false">hf:models:valentinenzeakor/fly-large-v3</guid>
+      <title>[Model] Serkan007/openai-whisper-base</title>
+      <link>https://huggingface.co/Serkan007/openai-whisper-base</link>
+      <guid isPermaLink="false">hf:models:Serkan007/openai-whisper-base</guid>
       <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
       <category>huggingface</category>
       <description></description>
     </item>
     <item>
-      <title>[Model] Serkan007/openai-whisper-large-v3-turbo</title>
-      <link>https://huggingface.co/Serkan007/openai-whisper-large-v3-turbo</link>
-      <guid isPermaLink="false">hf:models:Serkan007/openai-whisper-large-v3-turbo</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Serkan007/openai-whisper-large-v3</title>
-      <link>https://huggingface.co/Serkan007/openai-whisper-large-v3</link>
-      <guid isPermaLink="false">hf:models:Serkan007/openai-whisper-large-v3</guid>
+      <title>[Model] Serkan007/openai-whisper-large</title>
+      <link>https://huggingface.co/Serkan007/openai-whisper-large</link>
+      <guid isPermaLink="false">hf:models:Serkan007/openai-whisper-large</guid>
       <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
       <category>huggingface</category>
       <description></description>
@@ -56,9 +240,17 @@
       <description></description>
     </item>
     <item>
-      <title>[Model] Serkan007/openai-whisper-large</title>
-      <link>https://huggingface.co/Serkan007/openai-whisper-large</link>
-      <guid isPermaLink="false">hf:models:Serkan007/openai-whisper-large</guid>
+      <title>[Model] Serkan007/openai-whisper-large-v3</title>
+      <link>https://huggingface.co/Serkan007/openai-whisper-large-v3</link>
+      <guid isPermaLink="false">hf:models:Serkan007/openai-whisper-large-v3</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Serkan007/openai-whisper-large-v3-turbo</title>
+      <link>https://huggingface.co/Serkan007/openai-whisper-large-v3-turbo</link>
+      <guid isPermaLink="false">hf:models:Serkan007/openai-whisper-large-v3-turbo</guid>
       <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
       <category>huggingface</category>
       <description></description>
@@ -80,14 +272,6 @@
       <description></description>
     </item>
     <item>
-      <title>[Model] Serkan007/openai-whisper-base</title>
-      <link>https://huggingface.co/Serkan007/openai-whisper-base</link>
-      <guid isPermaLink="false">hf:models:Serkan007/openai-whisper-base</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
       <title>[Model] Serkan007/openai-whisper-tiny</title>
       <link>https://huggingface.co/Serkan007/openai-whisper-tiny</link>
       <guid isPermaLink="false">hf:models:Serkan007/openai-whisper-tiny</guid>
@@ -104,6 +288,30 @@
       <description></description>
     </item>
     <item>
+      <title>[Model] valentinenzeakor/fly-large-v3</title>
+      <link>https://huggingface.co/valentinenzeakor/fly-large-v3</link>
+      <guid isPermaLink="false">hf:models:valentinenzeakor/fly-large-v3</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Opportunity] LLM Scientist, AI for Science</title>
+      <link>https://www.arbeitnow.fr/jobs/companies/mistralai/llm-scientist-ai-for-science-paris-120725</link>
+      <guid isPermaLink="false">arbeitnow:llm-scientist-ai-for-science-paris-120725</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+      <category>arbeitnow</category>
+      <description>About Mistral Mistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance,…</description>
+    </item>
+    <item>
+      <title>[Tool] badevapp1-coder/awal</title>
+      <link>https://github.com/badevapp1-coder/awal</link>
+      <guid isPermaLink="false">gh:badevapp1-coder/awal</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+      <category>github</category>
+      <description>Awal: give your voice to Taqbaylit. Android app by Bessaoudi Abdellah. Download the APK from Releases.</description>
+    </item>
+    <item>
       <title>[Corpus] ASMAE78/toxicite-darija-data</title>
       <link>https://huggingface.co/datasets/ASMAE78/toxicite-darija-data</link>
       <guid isPermaLink="false">hf:datasets:ASMAE78/toxicite-darija-data</guid>
@@ -115,38 +323,6 @@
       <title>[Model] TigreGotico/kab-DZ-miro-loom</title>
       <link>https://huggingface.co/TigreGotico/kab-DZ-miro-loom</link>
       <guid isPermaLink="false">hf:models:TigreGotico/kab-DZ-miro-loom</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Zubr-AI/zubr-text-classification-3b</title>
-      <link>https://huggingface.co/Zubr-AI/zubr-text-classification-3b</link>
-      <guid isPermaLink="false">hf:models:Zubr-AI/zubr-text-classification-3b</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Zubr-AI/zubr-text-classification-26b</title>
-      <link>https://huggingface.co/Zubr-AI/zubr-text-classification-26b</link>
-      <guid isPermaLink="false">hf:models:Zubr-AI/zubr-text-classification-26b</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] gdacciaro/Ciro-7b</title>
-      <link>https://huggingface.co/gdacciaro/Ciro-7b</link>
-      <guid isPermaLink="false">hf:models:gdacciaro/Ciro-7b</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] wothers/parakeet-tdt-0.6b-ultra-onnx-int8</title>
-      <link>https://huggingface.co/wothers/parakeet-tdt-0.6b-ultra-onnx-int8</link>
-      <guid isPermaLink="false">hf:models:wothers/parakeet-tdt-0.6b-ultra-onnx-int8</guid>
       <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
       <category>huggingface</category>
       <description></description>
@@ -168,20 +344,36 @@
       <description></description>
     </item>
     <item>
-      <title>[Tool] badevapp1-coder/awal</title>
-      <link>https://github.com/badevapp1-coder/awal</link>
-      <guid isPermaLink="false">gh:badevapp1-coder/awal</guid>
+      <title>[Model] Zubr-AI/zubr-text-classification-26b</title>
+      <link>https://huggingface.co/Zubr-AI/zubr-text-classification-26b</link>
+      <guid isPermaLink="false">hf:models:Zubr-AI/zubr-text-classification-26b</guid>
       <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-      <category>github</category>
-      <description>Awal: give your voice to Taqbaylit. Android app by Bessaoudi Abdellah. Download the APK from Releases.</description>
+      <category>huggingface</category>
+      <description></description>
     </item>
     <item>
-      <title>[Opportunity] LLM Scientist, AI for Science</title>
-      <link>https://www.arbeitnow.fr/jobs/companies/mistralai/llm-scientist-ai-for-science-paris-120725</link>
-      <guid isPermaLink="false">arbeitnow:llm-scientist-ai-for-science-paris-120725</guid>
+      <title>[Model] Zubr-AI/zubr-text-classification-3b</title>
+      <link>https://huggingface.co/Zubr-AI/zubr-text-classification-3b</link>
+      <guid isPermaLink="false">hf:models:Zubr-AI/zubr-text-classification-3b</guid>
       <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-      <category>arbeitnow</category>
-      <description>About Mistral Mistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance,…</description>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] gdacciaro/Ciro-7b</title>
+      <link>https://huggingface.co/gdacciaro/Ciro-7b</link>
+      <guid isPermaLink="false">hf:models:gdacciaro/Ciro-7b</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] wothers/parakeet-tdt-0.6b-ultra-onnx-int8</title>
+      <link>https://huggingface.co/wothers/parakeet-tdt-0.6b-ultra-onnx-int8</link>
+      <guid isPermaLink="false">hf:models:wothers/parakeet-tdt-0.6b-ultra-onnx-int8</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
     </item>
     <item>
       <title>[Model] alphaZimuth/Hy-MT3-30B-A3B-APEX-GGUF</title>
@@ -192,20 +384,12 @@
       <description></description>
     </item>
     <item>
-      <title>[Tool] 11Minato11/darijaidiom-qa</title>
-      <link>https://github.com/11Minato11/darijaidiom-qa</link>
-      <guid isPermaLink="false">gh:11minato11/darijaidiom-qa</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <category>github</category>
-      <description>Question-answering system for Moroccan Darija proverbs based on a reference book (DarijaBERT retriever + Qwen2.5 generator, FastAPI app)</description>
-    </item>
-    <item>
       <title>[Corpus] AfriSpeech/africa-mt-corpus-large</title>
       <link>https://huggingface.co/datasets/AfriSpeech/africa-mt-corpus-large</link>
       <guid isPermaLink="false">hf:datasets:AfriSpeech/africa-mt-corpus-large</guid>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
       <category>huggingface</category>
-      <description>Africa Translate Large Collection: africa-translate. Sentence construction Data comes from AfriSpeech/africa-corpus, AfriSpeech/african-corpus-jw, and AfriSpeech/africa-corpus-journals through Africa Corpus Builder. High-resource…</description>
+      <description>Africa MT Corpus Large Multi-scale parallel corpus with original text case preserved. Bracketing is applied to verse/sentence rows before grouping, and paragraph/article rows inherit those brackets without re-bracketing. Sentence…</description>
     </item>
     <item>
       <title>[Corpus] AfriSpeech/africa-mt-corpus-small</title>
@@ -213,7 +397,15 @@
       <guid isPermaLink="false">hf:datasets:AfriSpeech/africa-mt-corpus-small</guid>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
       <category>huggingface</category>
-      <description>Africa Translate Small Collection: africa-translate. Sentence construction Data comes from AfriSpeech/africa-corpus, AfriSpeech/african-corpus-jw, and AfriSpeech/africa-corpus-journals through Africa Corpus Builder. High-resource…</description>
+      <description>Africa MT Corpus Small Multi-scale parallel corpus with original text case preserved. Bracketing is applied to verse/sentence rows before grouping, and paragraph/article rows inherit those brackets without re-bracketing. Sentence…</description>
+    </item>
+    <item>
+      <title>[Tool] 11Minato11/darijaidiom-qa</title>
+      <link>https://github.com/11Minato11/darijaidiom-qa</link>
+      <guid isPermaLink="false">gh:11minato11/darijaidiom-qa</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <category>github</category>
+      <description>Question-answering system for Moroccan Darija proverbs based on a reference book (DarijaBERT retriever + Qwen2.5 generator, FastAPI app)</description>
     </item>
     <item>
       <title>[Corpus] Tadesse/AfriEmo-Annotators</title>
@@ -614,198 +806,6 @@
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
       <category>huggingface</category>
       <description>Iraqi Arabic Spontaneous Speech: Free Sample This is a free sample of our Iraqi Arabic speech dataset. It holds one unscripted answer of about two minutes from each of 8 native speakers, 16 minutes in all. It's here so you can check our…</description>
-    </item>
-    <item>
-      <title>[Model] enconvo/thewhisper-large-v3-turbo-8bit-mlx</title>
-      <link>https://huggingface.co/enconvo/thewhisper-large-v3-turbo-8bit-mlx</link>
-      <guid isPermaLink="false">hf:models:enconvo/thewhisper-large-v3-turbo-8bit-mlx</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] key0303/seamless-streaming</title>
-      <link>https://huggingface.co/key0303/seamless-streaming</link>
-      <guid isPermaLink="false">hf:models:key0303/seamless-streaming</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] openeurollm/prelude-reward-models</title>
-      <link>https://huggingface.co/openeurollm/prelude-reward-models</link>
-      <guid isPermaLink="false">hf:models:openeurollm/prelude-reward-models</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] rassmos/egyptian-arabic-tts-GGUF</title>
-      <link>https://huggingface.co/rassmos/egyptian-arabic-tts-GGUF</link>
-      <guid isPermaLink="false">hf:models:rassmos/egyptian-arabic-tts-GGUF</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Corpus] Subsurface oxygen accumulation in the Ligurian Sea, a glider dataset (2025)</title>
-      <link>https://zenodo.org/records/24202989</link>
-      <guid isPermaLink="false">zenodo:24202988</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>zenodo</category>
-      <description>Profiles from three SeaExplorer glider deployments in the Ligurian Sea (north-western Mediterranean) in 2025: April (coastal, 1062 profiles), July–August (offshore, 283 profiles) and November–December (offshore, 277 profiles). Each…</description>
-    </item>
-    <item>
-      <title>[Tool] AR-Route: Dialect-Aware, Confidence-Gated Retrieval for Arabic RAG (code)</title>
-      <link>https://zenodo.org/records/24540535</link>
-      <guid isPermaLink="false">zenodo:24540534</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>zenodo</category>
-      <description>Code for the paper 'Dialect-Aware, Confidence-Gated Retrieval for Arabic RAG: When Learned Complexity Routing Fails to Transfer'. Models and corpus: https://doi.org/10.57967/hf/11867. Evaluation data: https://doi.org/10.57967/hf/11866.</description>
-    </item>
-    <item>
-      <title>[Opportunity] Traitement automatique des langues pour l'identification et le suivi chronologique de pathologies découvertes dans le cadre d'imagerie opportuniste</title>
-      <link>https://theses.fr/s447411</link>
-      <guid isPermaLink="false">theses:s447411</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>theses</category>
-      <description>Thèse en préparation — Medecine. Direction : Bastien Rance, Laure Fournier</description>
-    </item>
-    <item>
-      <title>[Corpus] obadakr/commonswire</title>
-      <link>https://huggingface.co/datasets/obadakr/commonswire</link>
-      <guid isPermaLink="false">hf:datasets:obadakr/commonswire</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description>CommonsWire 0.3.0 CommonsWire is a full-text corpus of news articles whose publishers allow their text to be shared again. Each row is one article: its body text as published, its metadata, its license, and the credit line its publisher…</description>
-    </item>
-    <item>
-      <title>[Corpus] InnoAgentix/Vokidoo-dataset</title>
-      <link>https://huggingface.co/datasets/InnoAgentix/Vokidoo-dataset</link>
-      <guid isPermaLink="false">hf:datasets:InnoAgentix/Vokidoo-dataset</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description>Vokidoo: synthetic child speech with speech-sound errors A multilingual, fully synthetic benchmark of child speech with speech-sound errors, and an evaluation of 6 speech and audio models on it. Abstract Recordings of children with…</description>
-    </item>
-    <item>
-      <title>[Corpus] swiss-ai/PersonaFactory</title>
-      <link>https://huggingface.co/datasets/swiss-ai/PersonaFactory</link>
-      <guid isPermaLink="false">hf:datasets:swiss-ai/PersonaFactory</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description>PersonaFactory PersonaFactory is the dataset of "PersonaFactory: Stylistic User Prompt Augmentation with Synthetic Persona Bank" by Bich Ngoc Doan, Hanna Yukhymenko and Imanol Schlag. It has two subsets: Subset Content Splits Rows…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Raisonnement LLM agentif sur des graphes de connaissances cyber dynamiques pour la découverte et la validation autonomes de chemins d'attaque réseau</title>
-      <link>https://theses.fr/s447444</link>
-      <guid isPermaLink="false">theses:s447444</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>theses</category>
-      <description>Thèse en préparation — Informatique. Direction : Toufik Ahmed. Laboratoire : LaBRI - Laboratoire Bordelais de Recherche en Informatique</description>
-    </item>
-    <item>
-      <title>[Opportunity] From Clinical Notes to Structured Data for Secondary Use : Extracting and Normalizing Medical Information with Natural Language Processing</title>
-      <link>https://theses.fr/2026SORUS203</link>
-      <guid isPermaLink="false">theses:2026SORUS203</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>theses</category>
-      <description>Thèse soutenue — Science des données. Direction : Xavier Tannier, Christel Gérardin. Laboratoire : LIMICS (2014-....)</description>
-    </item>
-    <item>
-      <title>[Opportunity] Exploration Autotélique pour l'Évaluation Automatique de Grands Modèles d'IA Générative : Découverte Adaptative et Cartographie des Capacités et Vulnérabilités</title>
-      <link>https://theses.fr/s447478</link>
-      <guid isPermaLink="false">theses:s447478</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>theses</category>
-      <description>Thèse en préparation — Informatique. Direction : Pierre-Yves Oudeyer. Laboratoire : Institut national de recherche en informatique et en automatique - Bordeaux - Sud-Ouest</description>
-    </item>
-    <item>
-      <title>[Opportunity] L’attribution d’une identité francophone sociolinguistique à travers l’accent et la prononciation du français</title>
-      <link>https://theses.fr/2026SORUL076</link>
-      <guid isPermaLink="false">theses:2026SORUL076</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>theses</category>
-      <description>Thèse soutenue — Langue française. Direction : André Thibault. Laboratoire : Sens, texte, informatique, histoire (Paris ; 2010-....)</description>
-    </item>
-    <item>
-      <title>[Opportunity] Sujets en devenir. Grandir et se transformer : une étude computationnelle du passage à l'âge adulte et de la métamorphose dans la littérature de jeunesse des XIXe et XXe siècles (français, italien, anglais)</title>
-      <link>https://theses.fr/s447475</link>
-      <guid isPermaLink="false">theses:s447475</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>theses</category>
-      <description>Thèse en préparation — Langues et littératures. Direction : Thierry Poibeau. Laboratoire : LATTICE - Langues, textes, traitement informatique, cognition</description>
-    </item>
-    <item>
-      <title>[Opportunity] Résolution de coréférence dans les traductions machines</title>
-      <link>https://theses.fr/2026GRALM019</link>
-      <guid isPermaLink="false">theses:2026GRALM019</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>theses</category>
-      <description>Thèse soutenue — Informatique. Direction : Didier Schwab, Marco Dinarelli, Emmanuelle Esperança-Rodier. Laboratoire : Laboratoire d'informatique de Grenoble (Isère, France ; 2007-....)</description>
-    </item>
-    <item>
-      <title>[Tool] Ansu/whisper-large-v3-basque-demo</title>
-      <link>https://huggingface.co/spaces/Ansu/whisper-large-v3-basque-demo</link>
-      <guid isPermaLink="false">hf:spaces:Ansu/whisper-large-v3-basque-demo</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Paper] L’engagement de la femme dans le champ associatif. Cas du village Sahel commune de Bouzeguène</title>
-      <link>https://dspace.ummto.dz/handle/ummto/31995</link>
-      <guid isPermaLink="false">dspace:ummto:ummto/31995</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>dspace</category>
-      <description>Deg taggara n tezrawt-a i d-yewwin ɣef umyag n tlawin deg unnar n teddukliwin, s usfari n Tdukli n Tlawin n Saḥel, nezmer ad nini belli tlawin sɛant assaɣ ameqqran deg tudert tanmettit d tadelsant n taddart. Tazrawt-a teǧǧa-yaɣ ad nefhem…</description>
-    </item>
-    <item>
-      <title>[Paper] L'Altérité dans l'ane mort de Chawki Amari</title>
-      <link>https://dspace.ummto.dz/handle/ummto/31997</link>
-      <guid isPermaLink="false">dspace:ummto:ummto/31997</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>dspace</category>
-      <description>L’introduction met en avant l’importance de l’altérité, notion qui définit l’identité à travers la différence et qui intéresse plusieurs disciplines, dont la littérature. Dans le roman algérien d’expression française, l’altérité a d’abord…</description>
-    </item>
-    <item>
-      <title>[Tool] hortitol/language-identification-nlp</title>
-      <link>https://github.com/hortitol/language-identification-nlp</link>
-      <guid isPermaLink="false">gh:hortitol/language-identification-nlp</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>github</category>
-      <description>Character n-gram language identification across six European languages (developed mainly in Catalan with traces of other languages).</description>
-    </item>
-    <item>
-      <title>[Model] GhaythMahadin/Fun-ASR-MLT-Nano-2512-gguf</title>
-      <link>https://huggingface.co/GhaythMahadin/Fun-ASR-MLT-Nano-2512-gguf</link>
-      <guid isPermaLink="false">hf:models:GhaythMahadin/Fun-ASR-MLT-Nano-2512-gguf</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] GhaythMahadin/canary-1b-v2-gguf</title>
-      <link>https://huggingface.co/GhaythMahadin/canary-1b-v2-gguf</link>
-      <guid isPermaLink="false">hf:models:GhaythMahadin/canary-1b-v2-gguf</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] GhaythMahadin/lang-id-voxlingua107-ecapa-gguf</title>
-      <link>https://huggingface.co/GhaythMahadin/lang-id-voxlingua107-ecapa-gguf</link>
-      <guid isPermaLink="false">hf:models:GhaythMahadin/lang-id-voxlingua107-ecapa-gguf</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] GhaythMahadin/orukeet-gguf</title>
-      <link>https://huggingface.co/GhaythMahadin/orukeet-gguf</link>
-      <guid isPermaLink="false">hf:models:GhaythMahadin/orukeet-gguf</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
     </item>
   </channel>
 </rss>

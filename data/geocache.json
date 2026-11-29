@@ -185,6 +185,11 @@
   "label": "Academia de Studii Economice"
  },
  "bukhara state universiti phd student": null,
+ "bursa uludag university": {
+  "lat": 40.239,
+  "lng": 28.8698,
+  "label": "Bursa Uludağ Üniversitesi"
+ },
  "cambridge, ma": {
   "lat": 42.3656,
   "lng": -71.104,
@@ -378,6 +383,7 @@
   "lng": 105.7852,
   "label": "Trường Đại học Điện lực"
  },
+ "english language teacher at school no. 1,  jondor district, bukhara region": null,
  "english language teacher, university of economics and pedagogy  (samarkand campus)": null,
  "european commission, joint research centre, ispra, italy": null,
  "euskal herriko unibertsitatea": {
@@ -497,6 +503,10 @@
   "location": null,
   "name": "boepeanjafay"
  },
+ "gh:bookleme": {
+  "location": null,
+  "name": "bookleme"
+ },
  "gh:bookwjitchieni1986": {
   "location": null,
   "name": "bookwjitchieni1986"
@@ -508,6 +518,10 @@
  "gh:boumedinebillal": {
   "location": null,
   "name": "boumedinebillal"
+ },
+ "gh:brainintelli": {
+  "location": null,
+  "name": "brainintelli"
  },
  "gh:busygktrider92-lab": {
   "location": null,
@@ -573,6 +587,10 @@
   "location": "Skopje, North Macedonia",
   "name": "Gilbert Fowler"
  },
+ "gh:haruhi764": {
+  "location": "中國四川",
+  "name": "Haruhi涼宮"
+ },
  "gh:heqiangdiao-wq": {
   "location": null,
   "name": "git"
@@ -585,6 +603,10 @@
  "gh:hodmanmusa": {
   "location": "Türkiye, Konya",
   "name": "Musa Hodman"
+ },
+ "gh:huawei-csl": {
+  "location": "Switzerland",
+  "name": "HUAWEI Computing Systems Lab"
  },
  "gh:hyperionaidev": {
   "location": "Armenia",
@@ -622,6 +644,10 @@
   "location": null,
   "name": "Joseph"
  },
+ "gh:juneo-lab": {
+  "location": null,
+  "name": "Juneo Lab"
+ },
  "gh:kaisye": {
   "location": "Ho Chi Minh",
   "name": "Phong Nguyen"
@@ -649,6 +675,10 @@
  "gh:logitcai": {
   "location": null,
   "name": "wangz cai"
+ },
+ "gh:lumidarin": {
+  "location": null,
+  "name": "Yun"
  },
  "gh:madeval": {
   "location": "Ukraine",
@@ -957,6 +987,10 @@
  "gh:ytjanmind": {
   "location": "Toulouse, France",
   "name": "Peter Brooks"
+ },
+ "gh:yucezerey": {
+  "location": null,
+  "name": "Yuce Zerey"
  },
  "gh:zaxiu88888": {
   "location": null,
@@ -1393,6 +1427,7 @@
  "hf:espnet": {
   "fullname": "ESPnet"
  },
+ "hf:evanslur": null,
  "hf:exaistudio": null,
  "hf:extraplus": null,
  "hf:ezequiel-andrade": null,
@@ -1666,6 +1701,9 @@
   "fullname": "LifeAi"
  },
  "hf:linguardia": null,
+ "hf:linguonnx": {
+  "fullname": "Linguonnx"
+ },
  "hf:lingvanex": null,
  "hf:lipik": {
   "fullname": "Lipik"
@@ -1676,6 +1714,7 @@
  "hf:litert-community": {
   "fullname": "LiteRT Community (FKA TFLite)"
  },
+ "hf:liumindmind": null,
  "hf:llamaindex": {
   "fullname": "LlamaIndex"
  },
@@ -1774,6 +1813,7 @@
  "hf:mlx-community": {
   "fullname": "MLX Community"
  },
+ "hf:mng-dev-ai": null,
  "hf:modrill": null,
  "hf:mohamedsaousaou": null,
  "hf:mohsaid": null,
@@ -1839,6 +1879,7 @@
   "fullname": "NVIDIA"
  },
  "hf:nyamkhuu": null,
+ "hf:obikastanya": null,
  "hf:oddadmix": null,
  "hf:ojiksenpai": null,
  "hf:olaverse": {
@@ -2042,6 +2083,7 @@
  "hf:small-models-for-glam": {
   "fullname": "Small Models for GLAM"
  },
+ "hf:smkrv": null,
  "hf:software-mansion": {
   "fullname": "Software Mansion AI Labs"
  },
@@ -2077,6 +2119,7 @@
  "hf:swinliq-ain-2": {
   "fullname": "SwinliQ-AI"
  },
+ "hf:syncster-data": null,
  "hf:syntriq": {
   "fullname": "Syntriq"
  },
@@ -2193,6 +2236,7 @@
   "fullname": "Video Rebirth"
  },
  "hf:vimal082": null,
+ "hf:vinyeh": null,
  "hf:vittoriosotgiu": null,
  "hf:vnahata": null,
  "hf:voiceforever": {
@@ -2212,6 +2256,7 @@
  "hf:walydevelopers": null,
  "hf:wannaphong": null,
  "hf:warttren": null,
+ "hf:wasi-master": null,
  "hf:webai-official": {
   "fullname": "webAI"
  },
@@ -2293,6 +2338,7 @@
  "independent researcher in linguistics mumbai, india": null,
  "independent researcher, anaheim, california, usa": null,
  "independent researcher, brno, czech republic": null,
+ "independent researcher, washington, dc, united states of america": null,
  "independent software developer and proprietary commercial intellectual property owner.": null,
  "indian institute of technology delhi": {
   "lat": 28.545,
@@ -2553,6 +2599,11 @@
   "lng": 121.5192,
   "label": "教育部"
  },
+ "mississippi state university": {
+  "lat": 33.4387,
+  "lng": -88.7943,
+  "label": "Mississippi State University"
+ },
  "mohammed v university in rabat": null,
  "msida": {
   "lat": 35.8957,
@@ -2617,6 +2668,11 @@
   "lat": 38.876,
   "lng": 115.4974,
   "label": "华北电力大学"
+ },
+ "north china university of technology": {
+  "lat": 39.9268,
+  "lng": 116.2021,
+  "label": "北方工业大学"
  },
  "nzilbb": null,
  "nürnberg": {
@@ -2752,6 +2808,7 @@
   "lng": 12.0975,
   "label": "Ratisbonne"
  },
+ "renessans ta'lim universiteti magistranti": null,
  "research foundation - flanders": null,
  "research library for the history of education": null,
  "rovereto": {
@@ -2804,6 +2861,8 @@
  },
  "senior lecturer, department of foreign languages philology, andijan state university, phd in philological sciences": null,
  "senior lecturer, uzbekistan state university  of physical education and sport": null,
+ "senior teacher, department of applied sciences 3 uzbekistan state world languages  university, tashkent, uzbekistan independent researcher": null,
+ "senior teacher, department of applied sciences 3 uzbekistan state world languages university, tashkent, uzbekistan independent researcher": null,
  "seoul national university": {
   "lat": 37.467,
   "lng": 126.9491,
@@ -2901,6 +2960,11 @@
   "lat": 59.675,
   "lng": 14.5209,
   "label": "Suède"
+ },
+ "switzerland": {
+  "lat": 38.8249,
+  "lng": -85.0374,
+  "label": "Switzerland County"
  },
  "sydney, australia": {
   "lat": -33.8698,
@@ -3059,6 +3123,11 @@
   "label": "États-Unis d'Amérique"
  },
  "universidad andrés bello; chilean navy": null,
+ "universidad austral de chile": {
+  "lat": -39.8047,
+  "lng": -73.2508,
+  "label": "Universidad Austral de Chile"
+ },
  "universidad de granada": {
   "lat": 37.1809,
   "lng": -3.6,
@@ -3304,6 +3373,11 @@
   "lat": 38.2296,
   "lng": 15.5511,
   "label": "Università degli Studi di Messina"
+ },
+ "universität hamburg": {
+  "lat": 53.5909,
+  "lng": 9.9754,
+  "label": "Universität Hamburg"
  },
  "université côte d'azur": {
   "lat": 43.717,
@@ -3739,6 +3813,7 @@
  "wdn:latamgpt": null,
  "wdn:legox": null,
  "wdn:lifeai": null,
+ "wdn:linguonnx": null,
  "wdn:lipik": {
   "lat": 45.4142,
   "lng": 17.1611,
@@ -3954,6 +4029,11 @@
   "label": "École Polytechnique Fédérale de Lausanne"
  },
  "преподаватель наманганского  государственного университета": null,
+ "中國四川": {
+  "lat": 35.6841,
+  "lng": 139.7373,
+  "label": "高級中国四川料理 登龍"
+ },
  "北京": {
   "lat": 39.9011,
   "lng": 116.421,
