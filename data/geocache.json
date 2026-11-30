@@ -49,6 +49,7 @@
   "lng": 69.2376,
   "label": "Aniq va ijtimoiy fanlar universiteti"
  },
+ "ap-hp, pitié-salpêtrière hospital, institute of myology, paris, france": null,
  "argonne national laboratory": {
   "lat": 41.7091,
   "lng": -87.9786,
@@ -132,6 +133,11 @@
   "label": "Bâle"
  },
  "basque centre for climate change": null,
+ "bath": {
+  "lat": 51.3814,
+  "lng": -2.3597,
+  "label": "Bath"
+ },
  "bathinda, punjab (india)": {
   "lat": 30.1795,
   "lng": 75.0471,
@@ -151,6 +157,11 @@
   "lat": 52.5174,
   "lng": 13.3951,
   "label": "Berlin"
+ },
+ "bern": {
+  "lat": 46.9485,
+  "lng": 7.4522,
+  "label": "Berne"
  },
  "besançon, université marie et louis pasteur": {
   "lat": 47.2483,
@@ -174,6 +185,7 @@
   "label": "Bordeaux"
  },
  "british association of sport and exercise medicine": null,
+ "broad institute of mit and harvard": null,
  "brock university": {
   "lat": 43.1177,
   "lng": -79.2499,
@@ -321,6 +333,11 @@
   "lat": 39.7837,
   "lng": -100.4459,
   "label": "États-Unis d'Amérique"
+ },
+ "country:vn": {
+  "lat": 15.9267,
+  "lng": 107.9651,
+  "label": "Viêt Nam"
  },
  "cy cergy paris université": {
   "lat": 49.0394,
@@ -543,6 +560,10 @@
   "location": "China",
   "name": "cdc"
  },
+ "gh:closure5573": {
+  "location": null,
+  "name": "closure5573"
+ },
  "gh:cxcscmu": {
   "location": null,
   "name": "cxcscmu"
@@ -676,6 +697,10 @@
   "location": null,
   "name": "wangz cai"
  },
+ "gh:lrahimi24": {
+  "location": null,
+  "name": "lrahimi24"
+ },
  "gh:lumidarin": {
   "location": null,
   "name": "Yun"
@@ -760,6 +785,10 @@
   "location": null,
   "name": "prishaakumar"
  },
+ "gh:protobufrafters13": {
+  "location": null,
+  "name": "protobufrafters13"
+ },
  "gh:rajandasguptaml": {
   "location": "Dhaka, Bangladesh",
   "name": "Rajan_Das_Gupta"
@@ -787,6 +816,10 @@
  "gh:second-dawn-lab": {
   "location": null,
   "name": "Second Dawn Lab"
+ },
+ "gh:seleniumartifact": {
+  "location": null,
+  "name": "seleniumartifact"
  },
  "gh:shalini-2020": {
   "location": null,
@@ -1068,6 +1101,11 @@
   "lng": 126.8388,
   "label": "ERICA GUEST HOUSE at Hanyang university"
  },
+ "harran university": {
+  "lat": 37.12,
+  "lng": 38.8204,
+  "label": "Harran Üniversitesi Eyyübiye Kampüsü"
+ },
  "hec montréal": {
   "lat": 45.5028,
   "lng": -73.5646,
@@ -1086,6 +1124,8 @@
   "label": "Helsinki"
  },
  "hf:0best": null,
+ "hf:17slever17": null,
+ "hf:2bmade": null,
  "hf:3dcodefactory": {
   "fullname": "3DCodeFactory"
  },
@@ -1101,6 +1141,7 @@
  "hf:abenzerps": null,
  "hf:abhirajputnikku7": null,
  "hf:abhishekdelmundu": null,
+ "hf:abhishekkaith": null,
  "hf:abiray": null,
  "hf:abraham42": null,
  "hf:abrahammg": null,
@@ -1160,6 +1201,9 @@
  "hf:aliados": null,
  "hf:alielmrh": null,
  "hf:alisky71": null,
+ "hf:alkove-ai": {
+  "fullname": "Alkove"
+ },
  "hf:allinsama": {
   "fullname": "Allinsama"
  },
@@ -1250,6 +1294,9 @@
  "hf:beardedmonster": null,
  "hf:belhaddadmohamed": null,
  "hf:bezzam": null,
+ "hf:biblissima-textes": {
+  "fullname": "Biblissima Textes"
+ },
  "hf:bigcode": {
   "fullname": "BigCode"
  },
@@ -1302,6 +1349,9 @@
  },
  "hf:chenchen12311": null,
  "hf:chiakic": null,
+ "hf:cis-labs": {
+  "fullname": "Cis Labs"
+ },
  "hf:cis-lmu": {
   "fullname": "CIS, LMU Munich"
  },
@@ -1427,6 +1477,7 @@
  "hf:espnet": {
   "fullname": "ESPnet"
  },
+ "hf:etherll": null,
  "hf:evanslur": null,
  "hf:exaistudio": null,
  "hf:extraplus": null,
@@ -1436,6 +1487,7 @@
  "hf:facebook": {
   "fullname": "AI at Meta"
  },
+ "hf:facedev0": null,
  "hf:fares5462": null,
  "hf:fastflowlm": null,
  "hf:fdnai": null,
@@ -1443,6 +1495,7 @@
   "fullname": "Quants by Featherless.ai"
  },
  "hf:ferminjmg": null,
+ "hf:fihria": null,
  "hf:fineenvs": {
   "fullname": "FineEnvs"
  },
@@ -1544,9 +1597,15 @@
   "fullname": "HPLT"
  },
  "hf:hsanyyasyn97gmail": null,
+ "hf:hscr": {
+  "fullname": "The High Satanic Church"
+ },
  "hf:hthuatong": null,
  "hf:hublabs": {
   "fullname": "Hub"
+ },
+ "hf:huggingfacecode": {
+  "fullname": "Hugging Face Code Research"
  },
  "hf:huggingfacefw": {
   "fullname": "FineData"
@@ -1740,6 +1799,7 @@
  "hf:madurox": null,
  "hf:maghreb-ai-research": null,
  "hf:maghrebi": null,
+ "hf:magister7": null,
  "hf:mahesh27": null,
  "hf:mahmoudalrefaey": null,
  "hf:mahmoudalyosify": null,
@@ -1800,6 +1860,7 @@
  },
  "hf:mirellecb": null,
  "hf:miscovery": null,
+ "hf:misterai": null,
  "hf:misterkissi": null,
  "hf:misterpotato92": null,
  "hf:mistralai": {
@@ -1929,6 +1990,7 @@
   "fullname": "OVHai LLM"
  },
  "hf:oyildirim": null,
+ "hf:ozzygt": null,
  "hf:padas-lab": {
   "fullname": "Chair of Data Science, University of Passau"
  },
@@ -1990,6 +2052,7 @@
   "fullname": "RadixArk"
  },
  "hf:rail70": null,
+ "hf:rainkeyapp": null,
  "hf:raptormetal97": null,
  "hf:rassmos": null,
  "hf:rattyc": null,
@@ -2059,6 +2122,7 @@
  "hf:serkan007": null,
  "hf:serotoninboi": null,
  "hf:shaikayany": null,
+ "hf:shalomlijo": null,
  "hf:sharifeh-fadaei": null,
  "hf:shashankholla3": null,
  "hf:shields": null,
@@ -2293,6 +2357,9 @@
   "fullname": "Xiaomi MiMo"
  },
  "hf:xiaoxiaodong1": null,
+ "hf:xingchen-agi": {
+  "fullname": "XingChen-AGI"
+ },
  "hf:xix3r": null,
  "hf:xtools-at": null,
  "hf:xylolabs": {
@@ -2302,6 +2369,7 @@
  "hf:yosef0h4": null,
  "hf:yrrhall": null,
  "hf:yuiti-ara": null,
+ "hf:zackdev10": null,
  "hf:zakaria013": null,
  "hf:zakariaelaoufi": null,
  "hf:zarnite": {
@@ -2362,6 +2430,7 @@
   "label": "Institut Polytechnique de Paris"
  },
  "institute for chemical research, kyoto university, uji, kyoto 611-0011, japan": null,
+ "institute for scientific interchange": null,
  "institute of humanities, sungkyunkwan university": null,
  "instituto federal de educação, ciência e tecnologia do ceará": null,
  "instituto universitario de investigación en lingüística aplicada, universidad de cádiz": null,
@@ -2579,6 +2648,7 @@
  },
  "master student, school of postgraduate studies,linguistik (s2),  universitas pendidikan indonesia": null,
  "master student, study program linguistik (s2), universitas pendidikan indonesia": null,
+ "master's student at termez  university of economics and service": null,
  "master's student, department of foreign  language and literature chirchik state pedagogical university": null,
  "master's student, department of foreign language and literature chirchik state pedagogical university": null,
  "medical experimental center, jieyang people's hospital": null,
@@ -2777,6 +2847,7 @@
   "lng": 14.4213,
   "label": "Prague"
  },
+ "prince musaid bin abdulrahman university": null,
  "princess sumaya university for technology": {
   "lat": 32.0231,
   "lng": 35.8768,
@@ -2848,6 +2919,7 @@
   "label": "San Francisco"
  },
  "school of chinese language and literature, lanzhou university": null,
+ "school of computer and network engineering, shanxi datong university, datong, shanxi, china": null,
  "school of electronic and computer engineering, peking university, shenzhen, china": null,
  "scripps research institute": {
   "lat": 32.8985,
@@ -2920,6 +2992,11 @@
   "lng": -89.2276,
   "label": "Southern Illinois University Carbondale"
  },
+ "southwest jiaotong university": {
+  "lat": 30.6969,
+  "lng": 104.0473,
+  "label": "西南交大"
+ },
  "sp": {
   "lat": -22.0703,
   "lng": -48.4334,
@@ -2944,6 +3021,11 @@
   "lat": 59.9407,
   "lng": 30.2965,
   "label": "Université d'État de Saint-Pétersbourg"
+ },
+ "stazione zoologica anton dohrn": {
+  "lat": 40.8327,
+  "lng": 14.2353,
+  "label": "Stazione zoologica Anton Dohrn"
  },
  "student of uzbekistan state university of world languages": null,
  "stuttgart": {
@@ -3004,6 +3086,11 @@
   "lng": 11.6692,
   "label": "Technische Universität München"
  },
+ "technion – israel institute of technology, haifa, israel": {
+  "lat": 32.7768,
+  "lng": 35.0225,
+  "label": "הטכניון - מכון טכנולוגי לישראל"
+ },
  "termez state university, uzbekistan": {
   "lat": 37.2397,
   "lng": 67.3122,
@@ -3016,6 +3103,11 @@
  },
  "the hebrew university of jerusalem": null,
  "the second xiangya hospital, central south university": null,
+ "the university of arizona": {
+  "lat": 33.4213,
+  "lng": -111.9462,
+  "label": "The Silver Fox Gallery Tempe"
+ },
  "the university of texas at austin": null,
  "the university of texas at el paso": {
   "lat": 31.7758,
@@ -3241,6 +3333,11 @@
   "label": "Upper Campus Way - xwiɬ k̓әl tqәltkusms"
  },
  "university of business and science  til va adabiyot ta'limi kafedrasi o'qituvchisi": null,
+ "university of cambridge": {
+  "lat": 52.1902,
+  "lng": 0.1223,
+  "label": "Q023-3 Trumpington Road, Cambridge"
+ },
  "university of cambridge, cambridge, uk (hybrid)": null,
  "university of castilla-la mancha": {
   "lat": 38.9894,
@@ -3294,6 +3391,11 @@
   "label": "Hospital Clínico Universitario Virgen de la Arrixaca"
  },
  "university of neuchâtel": null,
+ "university of new mexico": {
+  "lat": 35.0866,
+  "lng": -106.6202,
+  "label": "University of New Mexico"
+ },
  "university of north texas": {
   "lat": 33.2099,
   "lng": -97.1515,
@@ -3304,6 +3406,7 @@
   "lng": -1.2003,
   "label": "University of Nottingham"
  },
+ "university of novi sad, faculty of technical sciences, novi sad, serbia": null,
  "university of pavia": {
   "lat": 45.1869,
   "lng": 9.1569,
@@ -3528,6 +3631,11 @@
   "lng": -71.2356,
   "label": "Waltham"
  },
+ "washington university in st. louis": {
+  "lat": 38.6472,
+  "lng": -90.3084,
+  "label": "Université Washington de Saint-Louis"
+ },
  "wd:ai-ling.publia.org": null,
  "wd:bop.unibe.ch": {
   "lat": 46.84,
@@ -3655,6 +3763,7 @@
  "wd:utafitionline.com": null,
  "wd:wuwr.pl": null,
  "wd:ziglobitha.org": null,
+ "wdn:3dcodefactory": null,
  "wdn:3dcodeverse": null,
  "wdn:aavola": null,
  "wdn:aeryx ai": null,
@@ -3672,6 +3781,7 @@
  },
  "wdn:aletheia ai": null,
  "wdn:algerian nlp collective": null,
+ "wdn:alkove": null,
  "wdn:allinsama": null,
  "wdn:almanach inria": null,
  "wdn:alphaedgeai": null,
@@ -3696,6 +3806,7 @@
  },
  "wdn:baobab tech": null,
  "wdn:basis": null,
+ "wdn:biblissima textes": null,
  "wdn:bigcode": null,
  "wdn:bretagne": {
   "lat": 47.5953,
@@ -3718,6 +3829,7 @@
  "wdn:center for language and speech processing jhu": null,
  "wdn:chair of data science university of passau": null,
  "wdn:chatr labs": null,
+ "wdn:cis labs": null,
  "wdn:cis lmu munich": null,
  "wdn:clarin pl": null,
  "wdn:cloudflare": {
@@ -3792,6 +3904,7 @@
  },
  "wdn:hplt": null,
  "wdn:hub": null,
+ "wdn:hugging face code research": null,
  "wdn:hugging face for audio": null,
  "wdn:hugging face smol models research": null,
  "wdn:hyperbots inc": null,
@@ -3959,6 +4072,7 @@
  "wdn:teraspace tts": null,
  "wdn:text to speech for all": null,
  "wdn:the agentic data company": null,
+ "wdn:the high satanic church": null,
  "wdn:the ministry of digital technologies of the republic of uzbekistan": null,
  "wdn:thinking machines lab": null,
  "wdn:tigre g tico lda": null,
@@ -3992,6 +4106,7 @@
  "wdn:windstorm labs": null,
  "wdn:world cuisines": null,
  "wdn:xiaomi mimo": null,
+ "wdn:xingchen agi": null,
  "wdn:xylolabs inc": null,
  "wdn:zarnite": null,
  "wdn:zubr ai community developer": null,
