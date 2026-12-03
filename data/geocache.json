@@ -6,6 +6,11 @@
   "lng": 2.2529,
   "label": "Icra"
  },
+ "a coruña (spain)": {
+  "lat": 43.3455,
+  "lng": -8.4139,
+  "label": "La Corogne"
+ },
  "aarhus university": {
   "lat": 56.1671,
   "lng": 10.2026,
@@ -46,6 +51,11 @@
   "lat": 49.8942,
   "lng": 2.2957,
   "label": "Amiens"
+ },
+ "amsterdam": {
+  "lat": 52.3731,
+  "lng": 4.8925,
+  "label": "Amsterdam"
  },
  "andijan state university, faculty of artificial intelligence and digital technologies associate professor of the department of computer engineering, ph.d.": null,
  "andijon davlat chet tillari instituti 2-bosqich talabasi, filologiya va tillarni o'qitish, nemis tili": null,
@@ -159,6 +169,11 @@
   "lng": 9.7542,
   "label": "Bergame"
  },
+ "bergen, norway": {
+  "lat": 60.3943,
+  "lng": 5.3259,
+  "label": "Bergen"
+ },
  "berlin": {
   "lat": 52.5174,
   "lng": 13.3951,
@@ -173,6 +188,11 @@
   "lat": 47.2483,
   "lng": 5.9894,
   "label": "Université Marie-et-Louis-Pasteur"
+ },
+ "beykent university": {
+  "lat": 41.1174,
+  "lng": 29.0038,
+  "label": "Beykent Üniversitesi Ayazağa - Maslak Yerleşkesi"
  },
  "binus university": {
   "lat": -6.2289,
@@ -370,6 +390,7 @@
  "data science core, chiba university, chiba, japan; soujoudata inc., tokyo, japan": null,
  "departamento de ingeniería en computación, universidad de magallanes": null,
  "department of applied chemistry and chemical engineering, university of rajshahi, rajshahi, bangladesh": null,
+ "department of bioengineering, northeastern university, boston, ma 02115, usa": null,
  "department of biomedical technologies, university of siena": null,
  "department of chemistry and biochemistry, university of california san diego": null,
  "department of civil and environmental engineering, monash university": null,
@@ -623,6 +644,14 @@
   "location": null,
   "name": "Fahim Ahmed "
  },
+ "gh:fairygoblin56188": {
+  "location": "Bergen, Norway",
+  "name": "Nikolas Ferrari"
+ },
+ "gh:firice": {
+  "location": null,
+  "name": "firice"
+ },
  "gh:fredo-jarvis": {
   "location": "France",
   "name": "Jarvis"
@@ -630,6 +659,10 @@
  "gh:frigadehq": {
   "location": "United States of America",
   "name": "Frigade"
+ },
+ "gh:futuremls-lab": {
+  "location": "United States of America",
+  "name": "Future Machine Learning and System Lab"
  },
  "gh:georgeguimaraes": {
   "location": "São Paulo, Brazil",
@@ -642,6 +675,10 @@
  "gh:haruhi764": {
   "location": "中國四川",
   "name": "Haruhi涼宮"
+ },
+ "gh:hellduskaurora": {
+  "location": "Yekaterinburg, Russia",
+  "name": "Timur Woodward"
  },
  "gh:heqiangdiao-wq": {
   "location": null,
@@ -727,6 +764,10 @@
  "gh:liuda30201": {
   "location": null,
   "name": "May leo"
+ },
+ "gh:liufelix2004": {
+  "location": null,
+  "name": "Felix so handsome"
  },
  "gh:logitcai": {
   "location": null,
@@ -904,6 +945,10 @@
   "location": null,
   "name": "taboospecialistblade"
  },
+ "gh:talgent-work": {
+  "location": null,
+  "name": "Talgent"
+ },
  "gh:tejedabrayan024-ship-it": {
   "location": null,
   "name": "tejedabrayan024-ship-it"
@@ -1036,6 +1081,10 @@
   "location": null,
   "name": "wireprovostpucker"
  },
+ "gh:wisemeadowlarkspike": {
+  "location": null,
+  "name": "wisemeadowlarkspike"
+ },
  "gh:wquguru": {
   "location": null,
   "name": "WquGuru"
@@ -1097,6 +1146,11 @@
   "lat": 50.1272,
   "lng": 8.6676,
   "label": "Johann-Wolfgang-Goethe-Universität Campus Westend"
+ },
+ "goethe-university, frankfurt am main, germany": {
+  "lat": 50.1717,
+  "lng": 8.628,
+  "label": "Didaktik der Biowissenschaften Goethe Universität Frankfurt"
  },
  "gothenburg, sweden": {
   "lat": 57.7072,
@@ -1320,6 +1374,9 @@
  "hf:axion1-0": {
   "fullname": "Axion"
  },
+ "hf:ayai2team": {
+  "fullname": "AyAI_Team_Organization"
+ },
  "hf:ayb98top": null,
  "hf:ayoubelfallah1": null,
  "hf:ayymen": null,
@@ -1388,6 +1445,9 @@
  "hf:captaainal": null,
  "hf:cartik": null,
  "hf:catalan258": null,
+ "hf:caveman-so": {
+  "fullname": "Caveman"
+ },
  "hf:ccop": null,
  "hf:ccore": null,
  "hf:cfahlgren1": null,
@@ -1425,6 +1485,9 @@
  "hf:coder543": null,
  "hf:cointegrated": null,
  "hf:collectionstudio": null,
+ "hf:collinear-ai": {
+  "fullname": "Collinear AI"
+ },
  "hf:comfy-org": {
   "fullname": "Comfy Org"
  },
@@ -1448,6 +1511,7 @@
   "fullname": "DAGroup-PKU"
  },
  "hf:dali20266": null,
+ "hf:daniel178452": null,
  "hf:danjack0": null,
  "hf:darija-audio1": {
   "fullname": "Darija Audio Dataset"
@@ -1510,6 +1574,9 @@
  "hf:einsia": null,
  "hf:ekam": null,
  "hf:ekanshbfoe": null,
+ "hf:elejoai": {
+  "fullname": "ELEJOAI"
+ },
  "hf:elissatag": null,
  "hf:elmehdismili": null,
  "hf:elohimdavid": null,
@@ -1571,6 +1638,7 @@
   "fullname": "French Open Data"
  },
  "hf:fromdeath2morning": null,
+ "hf:futeex": null,
  "hf:fyychs": null,
  "hf:gabmerlo": null,
  "hf:gagni": null,
@@ -1688,6 +1756,7 @@
  "hf:ifrz": null,
  "hf:ikatrik": null,
  "hf:ilias-brh": null,
+ "hf:ilsvls": null,
  "hf:ilyasbejja": null,
  "hf:ilyass-42": null,
  "hf:ilyes25": null,
@@ -1841,12 +1910,16 @@
  },
  "hf:lodrick-the-lafted": null,
  "hf:lopatnov": null,
+ "hf:loscrossos": null,
  "hf:lovartai": {
   "fullname": "Lovart AI"
  },
  "hf:luca-949": null,
  "hf:lucasgitguy-co": null,
  "hf:luispoveda93": null,
+ "hf:lumineresearch": {
+  "fullname": "Lumine Research"
+ },
  "hf:lyra13": null,
  "hf:m3hrdadfi": null,
  "hf:ma321as": null,
@@ -1937,6 +2010,9 @@
  "hf:modrill": null,
  "hf:mohamedsaousaou": null,
  "hf:mohsaid": null,
+ "hf:molinx-ai": {
+  "fullname": "MolinX"
+ },
  "hf:moonmath-ai": {
   "fullname": "MoonMath.ai"
  },
@@ -1995,6 +2071,7 @@
   "fullname": "NousResearch"
  },
  "hf:noxman2": null,
+ "hf:noxnotreve": null,
  "hf:nphearum": null,
  "hf:nvidia": {
   "fullname": "NVIDIA"
@@ -2172,6 +2249,9 @@
  },
  "hf:savial": null,
  "hf:sc117": null,
+ "hf:scaleai": {
+  "fullname": "Scale AI"
+ },
  "hf:scantist": {
   "fullname": "Scantist Pte. Ltd."
  },
@@ -2181,6 +2261,9 @@
  "hf:sdantonio": null,
  "hf:sdobson": null,
  "hf:se1emine": null,
+ "hf:seerray-lab": {
+  "fullname": "SeerRay-Lab"
+ },
  "hf:sensenova": {
   "fullname": "SenseNova"
  },
@@ -2207,6 +2290,7 @@
  "hf:sinceaihq": {
   "fullname": "Since AI"
  },
+ "hf:singhsaksham": null,
  "hf:sioq": null,
  "hf:skilledu": null,
  "hf:slimanerebouh83": null,
@@ -2384,6 +2468,7 @@
  "hf:vyber07": null,
  "hf:vyrekai": null,
  "hf:wa3dbk": null,
+ "hf:waad12i": null,
  "hf:walydevelopers": null,
  "hf:wannaphong": null,
  "hf:warttren": null,
@@ -2404,6 +2489,7 @@
  },
  "hf:williamsotom": null,
  "hf:williiii": null,
+ "hf:willwade": null,
  "hf:wilson3": null,
  "hf:windstormlabs": {
   "fullname": "Windstorm Labs"
@@ -2437,6 +2523,7 @@
  "hf:yosef0h4": null,
  "hf:yrrhall": null,
  "hf:yuiti-ara": null,
+ "hf:yurun-chen": null,
  "hf:zackdev10": null,
  "hf:zakaria013": null,
  "hf:zakariaelaoufi": null,
@@ -2512,10 +2599,20 @@
   "lng": 20.9028,
   "label": "Ιόνιο Πανεπιστήμιο - Ζάκυνθος"
  },
+ "islamic university of technology": {
+  "lat": 23.9478,
+  "lng": 90.3794,
+  "label": "ইসলামিক ইউনিভার্সিটি অব টেকনোলজি"
+ },
  "istanbul": {
   "lat": 41.0064,
   "lng": 28.9759,
   "label": "Istanbul"
+ },
+ "istanbul aydın university": {
+  "lat": 40.9904,
+  "lng": 28.7968,
+  "label": "İstanbul Aydın Üniversitesi"
  },
  "istanbul technical university": {
   "lat": 41.1046,
@@ -2733,6 +2830,11 @@
   "label": "Michigan Technological University"
  },
  "mila - université de montréal": null,
+ "minderoo foundation": {
+  "lat": -31.9757,
+  "lng": 115.8219,
+  "label": "Minderoo Foundation"
+ },
  "mines saint-étienne": {
   "lat": 45.4222,
   "lng": 4.4085,
@@ -2960,6 +3062,11 @@
   "lat": 45.8865,
   "lng": 11.0452,
   "label": "Rovereto"
+ },
+ "rwth aachen university": {
+  "lat": 50.7792,
+  "lng": 6.0689,
+  "label": "RWTH Aachen"
  },
  "saarbrücken": {
   "lat": 49.2344,
@@ -3257,6 +3364,11 @@
   "lng": 7.4123,
   "label": "Technische Universität Dortmund"
  },
+ "tu wien": {
+  "lat": 48.1985,
+  "lng": 16.3699,
+  "label": "TU Wien, Hauptgebäude"
+ },
  "télétravail · usa, canada, usa timezones": null,
  "tübingen": {
   "lat": 48.5203,
@@ -3405,6 +3517,11 @@
   "lng": -117.2335,
   "label": "Via Alicante"
  },
+ "university of amsterdam": {
+  "lat": 52.3681,
+  "lng": 4.8898,
+  "label": "Universiteit van Amsterdam"
+ },
  "university of auckland": {
   "lat": -36.8661,
   "lng": 174.7737,
@@ -3447,11 +3564,21 @@
   "lng": 69.2376,
   "label": "Aniq va ijtimoiy fanlar universiteti"
  },
+ "university of florida": {
+  "lat": 29.6412,
+  "lng": -82.3562,
+  "label": "University of Florida"
+ },
  "university of hassan ii casablanca": null,
  "university of helsinki": {
   "lat": 60.2267,
   "lng": 25.0177,
   "label": "Helsingin yliopisto"
+ },
+ "university of iceland": {
+  "lat": 64.1402,
+  "lng": -21.954,
+  "label": "Université d'Islande"
  },
  "university of illinois college of medicine": null,
  "university of illinois urbana-champaign": {
@@ -3463,6 +3590,11 @@
   "lat": 47.69,
   "lng": 9.1883,
   "label": "Université de Constance"
+ },
+ "university of manchester": {
+  "lat": 53.466,
+  "lng": -2.2331,
+  "label": "University of Manchester"
  },
  "university of mannheim": {
   "lat": 49.4839,
@@ -3527,6 +3659,11 @@
   "label": "Calle Salamanca"
  },
  "university of salerno": null,
+ "university of sargodha, pakistan": {
+  "lat": 32.0728,
+  "lng": 72.6842,
+  "label": "University of Sargodha"
+ },
  "university of southern california": {
   "lat": 34.0219,
   "lng": -118.2859,
@@ -3906,6 +4043,7 @@
  "wdn:atomic chat": null,
  "wdn:averica": null,
  "wdn:axion": null,
+ "wdn:ayai team organization": null,
  "wdn:baidu": {
   "lat": 39.904,
   "lng": 116.4075,
@@ -3928,6 +4066,7 @@
  "wdn:broadening linguistic technologies lab blt lab": null,
  "wdn:builderhelm ai": null,
  "wdn:cactus compute inc": null,
+ "wdn:caveman": null,
  "wdn:center for ai safety": {
   "lat": 37.775,
   "lng": -122.4194,
@@ -3952,6 +4091,7 @@
  "wdn:codebucket solutions": null,
  "wdn:codepawl": null,
  "wdn:cognitive machine learning ens": null,
+ "wdn:collinear ai": null,
  "wdn:comfy org": null,
  "wdn:common pile": null,
  "wdn:conway": {
@@ -3979,6 +4119,7 @@
  "wdn:dreambel tech": null,
  "wdn:edge0": null,
  "wdn:eidora org": null,
+ "wdn:elejoai": null,
  "wdn:empiriolabs ai": null,
  "wdn:epfl machine learning and optimization laboratory": null,
  "wdn:espnet": null,
@@ -4052,6 +4193,7 @@
  "wdn:lmaana": null,
  "wdn:longcat": null,
  "wdn:lovart ai": null,
+ "wdn:lumine research": null,
  "wdn:macepic": null,
  "wdn:maliba ai": null,
  "wdn:maltese language resource server": null,
@@ -4080,6 +4222,7 @@
  "wdn:minist re de l ia de la transformation num rique et de la r forme de l administration": null,
  "wdn:mistral": null,
  "wdn:mlx community": null,
+ "wdn:molinx": null,
  "wdn:moonmath ai": null,
  "wdn:moonshot ai": {
   "lat": 39.904,
@@ -4148,8 +4291,16 @@
  "wdn:ropedia": null,
  "wdn:sand ai": null,
  "wdn:sandflow": null,
+ "wdn:scale ai": {
+  "lat": 37.775,
+  "lng": -122.4194,
+  "city": "San Francisco",
+  "region": "États-Unis",
+  "geo_source": "Wikidata · Scale AI"
+ },
  "wdn:scantist pte ltd": null,
  "wdn:scenario": null,
+ "wdn:seerray lab": null,
  "wdn:sensenova": null,
  "wdn:show lab": null,
  "wdn:shunya labs": null,
@@ -4225,12 +4376,23 @@
  "wdn:zubr ai community developer": null,
  "wdn:zyphra": null,
  "worldly knowledge publishing centre": null,
+ "wrocław university of science and technology": {
+  "lat": 51.1089,
+  "lng": 17.059,
+  "label": "Politechnika Wrocławska"
+ },
  "xi'an, china": {
   "lat": 34.261,
   "lng": 108.9423,
   "label": "Xi'an"
  },
+ "xinhua hospital affiliated to shanghai jiao tong university school of medicine": null,
  "xuzhou central hospital, affiliated hospital of southeast university": null,
+ "yekaterinburg, russia": {
+  "lat": 56.8382,
+  "lng": 60.6008,
+  "label": "Iekaterinbourg"
+ },
  "zhejiang university": {
   "lat": 30.5216,
   "lng": 120.7195,
