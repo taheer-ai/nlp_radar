@@ -6,7 +6,479 @@
     <atom:link href="https://omnital.github.io/data/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Nouvelles ressources en traitement automatique des langues (arXiv, HAL, Hugging Face, GitHub, WikiCFP).</description>
     <language>fr</language>
-    <lastBuildDate>Thu, 03 Dec 2026 06:58:54 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 14:45:49 +0000</lastBuildDate>
+    <item>
+      <title>[Paper] DarijaEEG: An EEG Corpus of Imagined and Articulated Speech in Moroccan Darija, with a Reproducible Decoding Benchmark</title>
+      <link>https://arxiv.org/abs/2612.06184</link>
+      <guid isPermaLink="false">arxiv:2612.06184</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Objective. Imagined-speech brain-computer interfaces are evaluated almost entirely on Indo-European languages and on corpora recorded in a single session. We release DarijaEEG, to our knowledge the first EEG corpus of imagined and…</description>
+    </item>
+    <item>
+      <title>[Corpus] neppord/wikipedia-Qwen4-35B-A3B</title>
+      <link>https://huggingface.co/datasets/neppord/wikipedia-Qwen4-35B-A3B</link>
+      <guid isPermaLink="false">hf:datasets:neppord/wikipedia-Qwen4-35B-A3B</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description>Dataset Card for Wikimedia Wikipedia Dataset Summary Wikipedia dataset containing cleaned articles of all languages. The dataset is built from the Wikipedia dumps (https://dumps.wikimedia.org/) with one subset per language, each…</description>
+    </item>
+    <item>
+      <title>[Corpus] tervel-ai/mkt-02-global-trade-flows-customs-and-bill-of-lading-data</title>
+      <link>https://huggingface.co/datasets/tervel-ai/mkt-02-global-trade-flows-customs-and-bill-of-lading-data</link>
+      <guid isPermaLink="false">hf:datasets:tervel-ai/mkt-02-global-trade-flows-customs-and-bill-of-lading-data</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description>📈 Global trade flows — customs and bill-of-lading data Shipment-level international trade linking buyers and suppliers and their parents across 50M+ companies, sourced directly from 50+ countries with global coverage through mirror data.…</description>
+    </item>
+    <item>
+      <title>[Corpus] asrflywheeltest/darija_omni_probe</title>
+      <link>https://huggingface.co/datasets/asrflywheeltest/darija_omni_probe</link>
+      <guid isPermaLink="false">hf:datasets:asrflywheeltest/darija_omni_probe</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description>u_probe_final Source: asrflywheeltest/U_PROBE_corrected_then_ctc_filtering (434 rows) + corrected sheet (asr_drive:u_probe_problem_annotation, 295 rows). Join: audio_filename -&gt; mapping.csv -&gt; source_row_index (never by position).…</description>
+    </item>
+    <item>
+      <title>[Corpus] asrflywheeltest/darijacs_probe</title>
+      <link>https://huggingface.co/datasets/asrflywheeltest/darijacs_probe</link>
+      <guid isPermaLink="false">hf:datasets:asrflywheeltest/darijacs_probe</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description>Changes in this version (vf) 4 text corrections applied to column Text (from darija_eval_corrections_final.xlsx, sheet darijacs_probe). 109 rows.</description>
+    </item>
+    <item>
+      <title>[Corpus] asrflywheeltest/darijacs_prism</title>
+      <link>https://huggingface.co/datasets/asrflywheeltest/darijacs_prism</link>
+      <guid isPermaLink="false">hf:datasets:asrflywheeltest/darijacs_prism</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description>Changes in this version (vf) 13 text corrections applied to column Text (from darija_eval_corrections_final.xlsx, sheet darijacs_prism); row Filename 246 removed earlier (356 rows).</description>
+    </item>
+    <item>
+      <title>[Model] Iam-marigold06/OmniVoice</title>
+      <link>https://huggingface.co/Iam-marigold06/OmniVoice</link>
+      <guid isPermaLink="false">hf:models:Iam-marigold06/OmniVoice</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Celarvel/BetterRecall-OCR-1.0</title>
+      <link>https://huggingface.co/Celarvel/BetterRecall-OCR-1.0</link>
+      <guid isPermaLink="false">hf:models:Celarvel/BetterRecall-OCR-1.0</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Celarvel/BetterRecall-OCR-1.0-Lite</title>
+      <link>https://huggingface.co/Celarvel/BetterRecall-OCR-1.0-Lite</link>
+      <guid isPermaLink="false">hf:models:Celarvel/BetterRecall-OCR-1.0-Lite</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] musahyderr/whisper-small-gguf</title>
+      <link>https://huggingface.co/musahyderr/whisper-small-gguf</link>
+      <guid isPermaLink="false">hf:models:musahyderr/whisper-small-gguf</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] musahyderr/lang-id-voxlingua107-ecapa-gguf</title>
+      <link>https://huggingface.co/musahyderr/lang-id-voxlingua107-ecapa-gguf</link>
+      <guid isPermaLink="false">hf:models:musahyderr/lang-id-voxlingua107-ecapa-gguf</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] mikwiseman/openramble-voice-v3-gguf</title>
+      <link>https://huggingface.co/mikwiseman/openramble-voice-v3-gguf</link>
+      <guid isPermaLink="false">hf:models:mikwiseman/openramble-voice-v3-gguf</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] mikwiseman/openramble-voice-v3</title>
+      <link>https://huggingface.co/mikwiseman/openramble-voice-v3</link>
+      <guid isPermaLink="false">hf:models:mikwiseman/openramble-voice-v3</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] musahyderr/parakeet-tdt-0.6b-v3-gguf</title>
+      <link>https://huggingface.co/musahyderr/parakeet-tdt-0.6b-v3-gguf</link>
+      <guid isPermaLink="false">hf:models:musahyderr/parakeet-tdt-0.6b-v3-gguf</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] DimQ1/parakeet-ultra-onnx</title>
+      <link>https://huggingface.co/DimQ1/parakeet-ultra-onnx</link>
+      <guid isPermaLink="false">hf:models:DimQ1/parakeet-ultra-onnx</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] GhaythMahadin/Jisr-MT-50M-Dialects2En</title>
+      <link>https://huggingface.co/GhaythMahadin/Jisr-MT-50M-Dialects2En</link>
+      <guid isPermaLink="false">hf:models:GhaythMahadin/Jisr-MT-50M-Dialects2En</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] GhaythMahadin/Jisr-MT-50M-AllDialects</title>
+      <link>https://huggingface.co/GhaythMahadin/Jisr-MT-50M-AllDialects</link>
+      <guid isPermaLink="false">hf:models:GhaythMahadin/Jisr-MT-50M-AllDialects</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] GhaythMahadin/VoiceTut-TTS-GGUF</title>
+      <link>https://huggingface.co/GhaythMahadin/VoiceTut-TTS-GGUF</link>
+      <guid isPermaLink="false">hf:models:GhaythMahadin/VoiceTut-TTS-GGUF</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Tool] TypicaAI/darija-conjugator</title>
+      <link>https://huggingface.co/spaces/TypicaAI/darija-conjugator</link>
+      <guid isPermaLink="false">hf:spaces:TypicaAI/darija-conjugator</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Corpus] Markiriaky/common_voice_21_0</title>
+      <link>https://huggingface.co/datasets/Markiriaky/common_voice_21_0</link>
+      <guid isPermaLink="false">hf:datasets:Markiriaky/common_voice_21_0</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description>Dataset Card for Common Voice Corpus 21.0 This dataset is an unofficial version of the Mozilla Common Voice Corpus 21. It was downloaded and converted from the project's website https://commonvoice.mozilla.org/. Languages Abkhaz,…</description>
+    </item>
+    <item>
+      <title>[Corpus] utkrishs/aviva-chomsky-corpus</title>
+      <link>https://huggingface.co/datasets/utkrishs/aviva-chomsky-corpus</link>
+      <guid isPermaLink="false">hf:datasets:utkrishs/aviva-chomsky-corpus</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description>Aviva Chomsky QA Corpus Context-document corpus and task questions for 11-697 (Introduction to Question Answering with Large Language Models), Fall 2026, Homework 4. Team: QAos Team members: Utkrisht Sharma, Akansha Vijay Assigned person:…</description>
+    </item>
+    <item>
+      <title>[Corpus] Fluqxo/fluqxo-open-gov-expansion-v1</title>
+      <link>https://huggingface.co/datasets/Fluqxo/fluqxo-open-gov-expansion-v1</link>
+      <guid isPermaLink="false">hf:datasets:Fluqxo/fluqxo-open-gov-expansion-v1</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description>Fluqxo Open Government Expansion v1 Complemento ao Fluqxo Open Government v1. A edição reúne documentos federais dos Estados Unidos e trechos de sessões parlamentares de 28 países e regiões. O primeiro lote contém 878 relatórios…</description>
+    </item>
+    <item>
+      <title>[Corpus] wadifainfo/moroccan-darija-narration-lines</title>
+      <link>https://huggingface.co/datasets/wadifainfo/moroccan-darija-narration-lines</link>
+      <guid isPermaLink="false">hf:datasets:wadifainfo/moroccan-darija-narration-lines</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description>Moroccan Darija narration lines: written and spoken forms 6,524 narration lines (about 70,700 spoken words) in Moroccan Darija, from 131 public videos (88 long, 43 Shorts) published between 12 October and 3 December 2026 on the Wadifa…</description>
+    </item>
+    <item>
+      <title>[Corpus] auros-ai/levantine-arabic-sample</title>
+      <link>https://huggingface.co/datasets/auros-ai/levantine-arabic-sample</link>
+      <guid isPermaLink="false">hf:datasets:auros-ai/levantine-arabic-sample</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description>Levantine Arabic Spontaneous Speech: Free Sample This is a free sample of our Levantine Arabic speech dataset. It holds one unscripted answer of about two minutes from each of 20 native speakers, 40 minutes in all. It's here so you can…</description>
+    </item>
+    <item>
+      <title>[Corpus] omkar334/SudanMM-ImageAudio-Classification-MTEB</title>
+      <link>https://huggingface.co/datasets/omkar334/SudanMM-ImageAudio-Classification-MTEB</link>
+      <guid isPermaLink="false">hf:datasets:omkar334/SudanMM-ImageAudio-Classification-MTEB</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description>Sudan-MM image + spoken caption classification A classification view of Sudan-MM for use with MTEB. Each item is a photo of everyday life in Sudan together with a spoken Sudanese Arabic caption of that photo, recorded by a human speaker.…</description>
+    </item>
+    <item>
+      <title>[Model] atlantica/atlantica-asrt-1.0</title>
+      <link>https://huggingface.co/atlantica/atlantica-asrt-1.0</link>
+      <guid isPermaLink="false">hf:models:atlantica/atlantica-asrt-1.0</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] atlantica/atlantica-1.0</title>
+      <link>https://huggingface.co/atlantica/atlantica-1.0</link>
+      <guid isPermaLink="false">hf:models:atlantica/atlantica-1.0</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] amx-community/whisper-large-v3-turbo-GGUF</title>
+      <link>https://huggingface.co/amx-community/whisper-large-v3-turbo-GGUF</link>
+      <guid isPermaLink="false">hf:models:amx-community/whisper-large-v3-turbo-GGUF</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] gilbert2324/whisper-large-v3-turbo</title>
+      <link>https://huggingface.co/gilbert2324/whisper-large-v3-turbo</link>
+      <guid isPermaLink="false">hf:models:gilbert2324/whisper-large-v3-turbo</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] amx-community/TheWhisper-large-v3-turbo-GGUF</title>
+      <link>https://huggingface.co/amx-community/TheWhisper-large-v3-turbo-GGUF</link>
+      <guid isPermaLink="false">hf:models:amx-community/TheWhisper-large-v3-turbo-GGUF</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] bineric/Zuse-9B</title>
+      <link>https://huggingface.co/bineric/Zuse-9B</link>
+      <guid isPermaLink="false">hf:models:bineric/Zuse-9B</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] bineric/Zuse-27B</title>
+      <link>https://huggingface.co/bineric/Zuse-27B</link>
+      <guid isPermaLink="false">hf:models:bineric/Zuse-27B</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] avion23/parakeet-tdt-0.6b-v3-ane</title>
+      <link>https://huggingface.co/avion23/parakeet-tdt-0.6b-v3-ane</link>
+      <guid isPermaLink="false">hf:models:avion23/parakeet-tdt-0.6b-v3-ane</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] SonoJot/sonojot-parakeet-v2</title>
+      <link>https://huggingface.co/SonoJot/sonojot-parakeet-v2</link>
+      <guid isPermaLink="false">hf:models:SonoJot/sonojot-parakeet-v2</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] patimweb/phonon-2.5</title>
+      <link>https://huggingface.co/patimweb/phonon-2.5</link>
+      <guid isPermaLink="false">hf:models:patimweb/phonon-2.5</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] lrq3000/parakeet-redux-GGUF</title>
+      <link>https://huggingface.co/lrq3000/parakeet-redux-GGUF</link>
+      <guid isPermaLink="false">hf:models:lrq3000/parakeet-redux-GGUF</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] handy-computer/nemotron-labs-unified-asr-0.6b-gguf</title>
+      <link>https://huggingface.co/handy-computer/nemotron-labs-unified-asr-0.6b-gguf</link>
+      <guid isPermaLink="false">hf:models:handy-computer/nemotron-labs-unified-asr-0.6b-gguf</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] atlantica/atlantica-asrd-1.0</title>
+      <link>https://huggingface.co/atlantica/atlantica-asrd-1.0</link>
+      <guid isPermaLink="false">hf:models:atlantica/atlantica-asrd-1.0</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] GhaythMahadin/Jais-ASR-GGUF</title>
+      <link>https://huggingface.co/GhaythMahadin/Jais-ASR-GGUF</link>
+      <guid isPermaLink="false">hf:models:GhaythMahadin/Jais-ASR-GGUF</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Tool] atlantica/tifinagh-converter</title>
+      <link>https://huggingface.co/spaces/atlantica/tifinagh-converter</link>
+      <guid isPermaLink="false">hf:spaces:atlantica/tifinagh-converter</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Tool] AtlanticaAI/Tifinagh</title>
+      <link>https://github.com/AtlanticaAI/Tifinagh</link>
+      <guid isPermaLink="false">gh:atlanticaai/tifinagh</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>github</category>
+      <description>Deterministic 3-script Moroccan Tamazight converter: IRCAM Neo-Tifinagh, Latin (Tachelhit/Tarifit/Central Atlas), and Arabic (Python + TypeScript)</description>
+    </item>
+    <item>
+      <title>[Tool] chababiichaymae-wq/Voix-en-darija</title>
+      <link>https://github.com/chababiichaymae-wq/Voix-en-darija</link>
+      <guid isPermaLink="false">gh:chababiichaymae-wq/voix-en-darija</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>github</category>
+      <description>Système Big Data de transcription vocale et de classification des motifs d'appels en Darija marocaine (Whisper, Spark NLP, Elasticsearch et Streamlit).</description>
+    </item>
+    <item>
+      <title>[Corpus] Knowledge, Use and Attitudes towards Galician at the Universidade da Coruña (2024–2025)</title>
+      <link>https://zenodo.org/records/24784548</link>
+      <guid isPermaLink="false">zenodo:24784547</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>zenodo</category>
+      <description>This dataset documents knowledge, language use and attitudes towards Galician among members of the Universidade da Coruña, Spain. The consolidated file contains 1,178 records: 583 students, 297 teaching and research staff (PDI), and 298…</description>
+    </item>
+    <item>
+      <title>[Opportunity] Software Engineering Manager - Search Relevance - Elasticsearch</title>
+      <link>https://www.arbeitnow.ch/jobs/companies/elastic/software-engineering-manager-search-relevance-elasticsearch-476935</link>
+      <guid isPermaLink="false">arbeitnow:software-engineering-manager-search-relevance-elasticsearch-476935</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arbeitnow</category>
+      <description>Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the…</description>
+    </item>
+    <item>
+      <title>[Model] masterofaudio2077/zonos3-mini-egyptian</title>
+      <link>https://huggingface.co/masterofaudio2077/zonos3-mini-egyptian</link>
+      <guid isPermaLink="false">hf:models:masterofaudio2077/zonos3-mini-egyptian</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Corpus] masterofaudio2077/egyptian-podcasts-tts</title>
+      <link>https://huggingface.co/datasets/masterofaudio2077/egyptian-podcasts-tts</link>
+      <guid isPermaLink="false">hf:datasets:masterofaudio2077/egyptian-podcasts-tts</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description>Egyptian podcasts for TTS Egyptian Arabic podcast speech with audio and automatic transcripts for text-to-speech and speech recognition research. The recordings include conversational code-switching between Arabic and English; a small…</description>
+    </item>
+    <item>
+      <title>[Corpus] masterofaudio2077/egy-decision-data</title>
+      <link>https://huggingface.co/datasets/masterofaudio2077/egy-decision-data</link>
+      <guid isPermaLink="false">hf:datasets:masterofaudio2077/egy-decision-data</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description>Egyptian decision data Synthetic Egyptian Arabic and Arabizi situations (chat, tickets, voice-note text, forms) with a decision, confidence or probabilities, and a rationale. The dataset supports research into decision-making and text…</description>
+    </item>
+    <item>
+      <title>[Corpus] Physical and biogeochemical marine data of Smart Bay S. Teresa (Eastern Ligurian Sea, Italy) in the period 2021-2024</title>
+      <link>https://zenodo.org/records/24772725</link>
+      <guid isPermaLink="false">zenodo:24772724</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>zenodo</category>
+      <description>This repository contains marine data on temperature, dissolved oxygen, pressure, practical salinity, density, conductivity, current speed and direction, total alkalinity, total scale pH measured at four coastal stations in the Gulf of La…</description>
+    </item>
+    <item>
+      <title>[Corpus] Physical and biogeochemical data from SEA-EXPLORER gliders in the Ligurian Sea in 2018</title>
+      <link>https://zenodo.org/records/24774407</link>
+      <guid isPermaLink="false">zenodo:24774406</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>zenodo</category>
+      <description>The dataset regroups the 7 Sea-Explorer glider sections with TSO2, Chla, BB700 and CDOM profiles from 0 to 600m depth from Jan to May 2018. Each section represents a round-trip from Nice to Calvi. The files include a dataset of TA, DIC,…</description>
+    </item>
+    <item>
+      <title>[Corpus] Turbidity (NTU) data from the LTER-Eastern Ligurian Sea Site (Italy), 2022-2023</title>
+      <link>https://zenodo.org/records/24772670</link>
+      <guid isPermaLink="false">zenodo:24772669</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>zenodo</category>
+      <description>Since 2015, ENEA as coordinator of the Eastern Ligurian Sea site in the Long Term Ecological Research Network (LTER) has collected turbidity data at different depths (Centroid/Representative Coordinates Latitude: 44.002684 Longitude:…</description>
+    </item>
+    <item>
+      <title>[Corpus] MEPA Coastal Water Survey - Pollutants in sediment 2012</title>
+      <link>https://zenodo.org/records/24779741</link>
+      <guid isPermaLink="false">zenodo:24779740</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>zenodo</category>
+      <description>The survey was conducted at 17 stations in the coastal waters of the Maltese Islands in 2012. Sediment samples were collected using a Van Veen grab sampler. The collected sediment was collected in a container of adequate size,…</description>
+    </item>
+    <item>
+      <title>[Corpus] GolfoSP-RioCa</title>
+      <link>https://zenodo.org/records/24778443</link>
+      <guid isPermaLink="false">zenodo:24778442</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>zenodo</category>
+      <description>Coastal CTD profiles over the Western Ligurian Sea - Country of Origin: Italy - Data Volume: N/A MB - Dataset Identifier: 87a73330-2785-449c-b9d8-7fb9de4eb648 - Metadata Creation: 2019-05-02 00:00:00 - EMODnet Theme: Physics</description>
+    </item>
+    <item>
+      <title>[Corpus] GolfoSP-Esteso CTD</title>
+      <link>https://zenodo.org/records/24778445</link>
+      <guid isPermaLink="false">zenodo:24778444</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>zenodo</category>
+      <description>Coastal CTD profiles over the Western Ligurian Sea - Country of Origin: Italy - Data Volume: N/A MB - Dataset Identifier: a226d974-cbba-4d41-8248-9b8d82207d80 - Metadata Creation: 2019-04-29 00:00:00 - EMODnet Theme: Physics</description>
+    </item>
+    <item>
+      <title>[Corpus] MEPA Coastal Water Survey - Pollutants in Water Column 2012/13</title>
+      <link>https://zenodo.org/records/24777534</link>
+      <guid isPermaLink="false">zenodo:24777533</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>zenodo</category>
+      <description>The survey was conducted at 12 stations in the coastal waters of the Maltese Islands over a period of one year between May 2012 and July 2013. Sea water samples were collected at a depth of 5 metres using a Niskin bottle. These were…</description>
+    </item>
+    <item>
+      <title>[Corpus] MEPA Coastal Water Survey - Nutrients in Water Column 2012/13</title>
+      <link>https://zenodo.org/records/24777311</link>
+      <guid isPermaLink="false">zenodo:24777310</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>zenodo</category>
+      <description>The survey was conducted at 26 stations in the coastal waters of the Maltese Islands over a period of one year between May 2012 and July 2013. Sea water samples were collected at 5 metres using a Niskin bottle. Nitrites, nitrates and…</description>
+    </item>
+    <item>
+      <title>[Corpus] Submarine Cables in Maltese Waters</title>
+      <link>https://zenodo.org/records/24776438</link>
+      <guid isPermaLink="false">zenodo:24776437</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>zenodo</category>
+      <description>This data includes the location of submarine cables that originate from or pass through Maltese Waters. - Country of Origin: Malta - Data Volume: N/A MB - Dataset Identifier: c1d7966d-4591-4cc9-9f94-e89686346e4a - Metadata Creation:…</description>
+    </item>
+    <item>
+      <title>[Corpus] MEPA Coastal Water Survey - Physicochemical 2012/13</title>
+      <link>https://zenodo.org/records/24776226</link>
+      <guid isPermaLink="false">zenodo:24776225</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>zenodo</category>
+      <description>The survey was conducted at 26 stations in the coastal waters of the Maltese Islands. Physicochemical parameters were measured at monthly intervals over the period between 30th May 2012 and 24th July 2013. Measurements were made only at a…</description>
+    </item>
+    <item>
+      <title>[Corpus] Turbidity (NTU) data from the LTER-Eastern Ligurian Sea Site (Italy), 2017</title>
+      <link>https://zenodo.org/records/24773188</link>
+      <guid isPermaLink="false">zenodo:24773187</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>zenodo</category>
+      <description>Since 2015, ENEA as coordinator of the Eastern Ligurian Sea site in the Long Term Ecological Research Network (LTER) has collected turbidity data at different depths (Centroid/Representative Coordinates Latitude: 44.002684 Longitude:…</description>
+    </item>
+    <item>
+      <title>[Corpus] Turbidity (NTU) data from the LTER-Eastern Ligurian Sea Site (Italy), 2015</title>
+      <link>https://zenodo.org/records/24773200</link>
+      <guid isPermaLink="false">zenodo:24773199</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>zenodo</category>
+      <description>Since 2015, ENEA as coordinator of the Eastern Ligurian Sea site in the Long Term Ecological Research Network (LTER) has collected turbidity data at different depths (Centroid/Representative Coordinates Latitude: 44.002684 Longitude:…</description>
+    </item>
     <item>
       <title>[Event] GreenAI 2027 : 2nd Symposium on Green Artificial Intelligence</title>
       <link>http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204651</link>
@@ -14,6 +486,14 @@
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>wikicfp</category>
       <description>2nd Symposium on Green Artificial Intelligence</description>
+    </item>
+    <item>
+      <title>[Opportunity] Senior Software Engineer - LLM Ops &amp; Evals</title>
+      <link>https://www.arbeitnow.nl/jobs/companies/datasnipper/senior-software-engineer-llm-ops-evals-amsterdam-263360</link>
+      <guid isPermaLink="false">arbeitnow:senior-software-engineer-llm-ops-evals-amsterdam-263360</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arbeitnow</category>
+      <description>Every AI call in DataSnipper goes through us. Product teams do not talk to model providers directly, they talk to our gateway. We are responsible for how inference is routed, how it fails over, what it costs, and how anyone can tell…</description>
     </item>
     <item>
       <title>[Corpus] DarijaSpeechLab/darija-asr-pseudo-labeled-100h</title>
@@ -32,12 +512,28 @@
       <description></description>
     </item>
     <item>
-      <title>[Opportunity] Senior Software Engineer - LLM Ops &amp; Evals</title>
-      <link>https://www.arbeitnow.nl/jobs/companies/datasnipper/senior-software-engineer-llm-ops-evals-amsterdam-263360</link>
-      <guid isPermaLink="false">arbeitnow:senior-software-engineer-llm-ops-evals-amsterdam-263360</guid>
+      <title>[Opportunity] Senior Applied Scientist, Efficient LLM Inference &amp; Model Optimization</title>
+      <link>https://www.arbeitnow.com/jobs/companies/nebius/senior-applied-scientist-efficient-llm-inference-model-optimization-berlin-222161</link>
+      <guid isPermaLink="false">arbeitnow:senior-applied-scientist-efficient-llm-inference-model-optimization-berlin-222161</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>arbeitnow</category>
-      <description>Every AI call in DataSnipper goes through us. Product teams do not talk to model providers directly, they talk to our gateway. We are responsible for how inference is routed, how it fails over, what it costs, and how anyone can tell…</description>
+      <description>About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production…</description>
+    </item>
+    <item>
+      <title>[Opportunity] Senior Applied Scientist, Efficient LLM Inference &amp; Model Optimization</title>
+      <link>https://www.arbeitnow.ch/jobs/companies/nebius/senior-applied-scientist-efficient-llm-inference-model-optimization-zurich-132228</link>
+      <guid isPermaLink="false">arbeitnow:senior-applied-scientist-efficient-llm-inference-model-optimization-zurich-132228</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arbeitnow</category>
+      <description>About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production…</description>
+    </item>
+    <item>
+      <title>[Tool] phaylali/OmniversifyMaghribFont</title>
+      <link>https://github.com/phaylali/OmniversifyMaghribFont</link>
+      <guid isPermaLink="false">gh:phaylali/omniversifymaghribfont</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>github</category>
+      <description>OmniversifyMaghribFont is a modern multilingual typeface designed to unify the Moroccan culture and scripts. It uniquely combines Latin (English), Arabic (Moroccan/Maghrebi script), and Tamazight (Tifinagh script) into a cohesive font.…</description>
     </item>
     <item>
       <title>[Corpus] willwade/floravox-lexicons</title>
@@ -46,6 +542,22 @@
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>huggingface</category>
       <description>Floravox pronunciation lexicons Pronunciation dictionaries for text to speech, in 167 bundles for 167 languages and varieties, 4,190,723 entries in all. To speak a word, a speech engine needs to know how it is pronounced; the usual way is…</description>
+    </item>
+    <item>
+      <title>[Model] Daniel178452/parakeet-tdt-0.6b-v3-gguf</title>
+      <link>https://huggingface.co/Daniel178452/parakeet-tdt-0.6b-v3-gguf</link>
+      <guid isPermaLink="false">hf:models:Daniel178452/parakeet-tdt-0.6b-v3-gguf</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Daniel178452/parakeet-ultra-gguf</title>
+      <link>https://huggingface.co/Daniel178452/parakeet-ultra-gguf</link>
+      <guid isPermaLink="false">hf:models:Daniel178452/parakeet-ultra-gguf</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
     </item>
     <item>
       <title>[Model] Daniel178452/whisper-large-v3-gguf</title>
@@ -64,9 +576,9 @@
       <description></description>
     </item>
     <item>
-      <title>[Model] loscrossos/drama-3</title>
-      <link>https://huggingface.co/loscrossos/drama-3</link>
-      <guid isPermaLink="false">hf:models:loscrossos/drama-3</guid>
+      <title>[Model] ELEJOAI/Wren-Translate-270M-6L</title>
+      <link>https://huggingface.co/ELEJOAI/Wren-Translate-270M-6L</link>
+      <guid isPermaLink="false">hf:models:ELEJOAI/Wren-Translate-270M-6L</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>huggingface</category>
       <description></description>
@@ -88,33 +600,17 @@
       <description></description>
     </item>
     <item>
-      <title>[Model] ELEJOAI/Wren-Translate-270M-6L</title>
-      <link>https://huggingface.co/ELEJOAI/Wren-Translate-270M-6L</link>
-      <guid isPermaLink="false">hf:models:ELEJOAI/Wren-Translate-270M-6L</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Daniel178452/parakeet-tdt-0.6b-v3-gguf</title>
-      <link>https://huggingface.co/Daniel178452/parakeet-tdt-0.6b-v3-gguf</link>
-      <guid isPermaLink="false">hf:models:Daniel178452/parakeet-tdt-0.6b-v3-gguf</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Daniel178452/parakeet-ultra-gguf</title>
-      <link>https://huggingface.co/Daniel178452/parakeet-ultra-gguf</link>
-      <guid isPermaLink="false">hf:models:Daniel178452/parakeet-ultra-gguf</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
       <title>[Model] ilsvls/parakeet-ultra-adaptive-coreml</title>
       <link>https://huggingface.co/ilsvls/parakeet-ultra-adaptive-coreml</link>
       <guid isPermaLink="false">hf:models:ilsvls/parakeet-ultra-adaptive-coreml</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] loscrossos/drama-3</title>
+      <link>https://huggingface.co/loscrossos/drama-3</link>
+      <guid isPermaLink="false">hf:models:loscrossos/drama-3</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>huggingface</category>
       <description></description>
@@ -128,28 +624,12 @@
       <description></description>
     </item>
     <item>
-      <title>[Tool] phaylali/OmniversifyMaghribFont</title>
-      <link>https://github.com/phaylali/OmniversifyMaghribFont</link>
-      <guid isPermaLink="false">gh:phaylali/omniversifymaghribfont</guid>
+      <title>[Paper] BA: Right Words, Wrong Dialect. Standard Metrics Pick the Wrong Model for Egyptian Arabic Voice Cloning</title>
+      <link>https://arxiv.org/abs/2612.01343</link>
+      <guid isPermaLink="false">arxiv:2612.01343</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>github</category>
-      <description>OmniversifyMaghribFont is a modern multilingual typeface designed to unify the Moroccan culture and scripts. It uniquely combines Latin (English), Arabic (Moroccan/Maghrebi script), and Tamazight (Tifinagh script) into a cohesive font.…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Senior Applied Scientist, Efficient LLM Inference &amp; Model Optimization</title>
-      <link>https://www.arbeitnow.com/jobs/companies/nebius/senior-applied-scientist-efficient-llm-inference-model-optimization-berlin-222161</link>
-      <guid isPermaLink="false">arbeitnow:senior-applied-scientist-efficient-llm-inference-model-optimization-berlin-222161</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>arbeitnow</category>
-      <description>About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Senior Applied Scientist, Efficient LLM Inference &amp; Model Optimization</title>
-      <link>https://www.arbeitnow.ch/jobs/companies/nebius/senior-applied-scientist-efficient-llm-inference-model-optimization-zurich-132228</link>
-      <guid isPermaLink="false">arbeitnow:senior-applied-scientist-efficient-llm-inference-model-optimization-zurich-132228</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>arbeitnow</category>
-      <description>About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production…</description>
+      <category>arxiv</category>
+      <description>Open zero-shot voice-cloning models are chosen on intelligibility (the character error rate, CER, of a speech recogniser), speaker similarity and predicted quality. For a dialect, none of these measures what listeners notice first. We…</description>
     </item>
     <item>
       <title>[Paper] Fundamental groups of berberings of Peano continua</title>
@@ -158,14 +638,6 @@
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
       <description>Eda constructed an embedding of a space $X$ into a space $\mathbb B X$ such that $\mathbb B X$ is not semi-locally simply connected at any point of $X$ and $\mathbb B X\backslash X$ is a null sequence of arcs. We introduce a new approach…</description>
-    </item>
-    <item>
-      <title>[Paper] BA: Right Words, Wrong Dialect. Standard Metrics Pick the Wrong Model for Egyptian Arabic Voice Cloning</title>
-      <link>https://arxiv.org/abs/2612.01343</link>
-      <guid isPermaLink="false">arxiv:2612.01343</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>arxiv</category>
-      <description>Open zero-shot voice-cloning models are chosen on intelligibility (the character error rate, CER, of a speech recogniser), speaker similarity and predicted quality. For a dialect, none of these measures what listeners notice first. We…</description>
     </item>
     <item>
       <title>[Corpus] openeurollm/multilingual-lingsoft-fluency-benchmark</title>
@@ -334,478 +806,6 @@
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
       <description>Instruction-tuned language models refuse a harmful request written in Arabic or Hindi script and answer the same request written in Latin letters. The gap is usually read as safety training being tied to the script, or as the model…</description>
-    </item>
-    <item>
-      <title>[Paper] جدل الكتابة والذاكرة في رواية "بين السماء والأرض" لديهية لويز Gar igenni d tmurt</title>
-      <link>https://dspace.ummto.dz/handle/ummto/32106</link>
-      <guid isPermaLink="false">dspace:ummto:ummto/32106</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>dspace</category>
-      <description>تتناول هذه الدراسة التفاعل بين الكتابة والذاكرة في آخر أعمال الكاتبة الجزائرية ديهيا لويز، رواية "بين السماء والأرض" (بالألمانية: מרורר)، الصادرة عام ٢٠١٦. ويتتبع التحليل، من خلال القراءة والتفسير، آليات السرد في العمل، ومظاهر استحضار…</description>
-    </item>
-    <item>
-      <title>[Tool] ilyesgaoua/Kabyle-vocab-by-ilyes</title>
-      <link>https://github.com/ilyesgaoua/Kabyle-vocab-by-ilyes</link>
-      <guid isPermaLink="false">gh:ilyesgaoua/kabyle-vocab-by-ilyes</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>github</category>
-      <description>An app for learning Kabyle</description>
-    </item>
-    <item>
-      <title>[Tool] karbabsaber-svg/darija-nlp</title>
-      <link>https://github.com/karbabsaber-svg/darija-nlp</link>
-      <guid isPermaLink="false">gh:karbabsaber-svg/darija-nlp</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>github</category>
-      <description>Open-source NLP tools for Moroccan Darija: Arabizi transliteration, normalization, tokenization, language detection</description>
-    </item>
-    <item>
-      <title>[Tool] yulliwasameur/agentcheck</title>
-      <link>https://github.com/yulliwasameur/agentcheck</link>
-      <guid isPermaLink="false">gh:yulliwasameur/agentcheck</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>github</category>
-      <description>AgentCheck: an afternoon security check for the AI agents of small organizations, in their own language (EN/FR/Kabyle). v0.1 demonstrator.</description>
-    </item>
-    <item>
-      <title>[Corpus] TigreGotico/text2spoken-benchmark</title>
-      <link>https://huggingface.co/datasets/TigreGotico/text2spoken-benchmark</link>
-      <guid isPermaLink="false">hf:datasets:TigreGotico/text2spoken-benchmark</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description>text2spoken regression set Cited regression rows for text normalisation: each row is a sentence with a number, a date, a time or a similar form, and the spoken readings that a published rule accepts. Field Content id Stable row ID. New…</description>
-    </item>
-    <item>
-      <title>[Corpus] Transducens/avlizador-synthetic-homographs-ca-va</title>
-      <link>https://huggingface.co/datasets/Transducens/avlizador-synthetic-homographs-ca-va</link>
-      <guid isPermaLink="false">hf:datasets:Transducens/avlizador-synthetic-homographs-ca-va</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description>AVLizador synthetic homograph sentences: Catalan → Valencian 2,780 synthetic sentence pairs (Catalan / Valencian) for the ambiguous words of Catalan → Valencian adaptation: Catalan words that have a Valencian equivalent in only some of…</description>
-    </item>
-    <item>
-      <title>[Corpus] endomorphosis/ipfs_spain_courts</title>
-      <link>https://huggingface.co/datasets/endomorphosis/ipfs_spain_courts</link>
-      <guid isPermaLink="false">hf:datasets:endomorphosis/ipfs_spain_courts</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description>ipfs_spain_courts — Basque Country (Euskadi) court buildings Unofficial copy of the official open-data dataset Edificios judiciales / Órganos judiciales en Euskadi, staged as the seed for a new country repo endomorphosis/ipfs_spain_courts…</description>
-    </item>
-    <item>
-      <title>[Corpus] s7d11/chronicles-vol1-ed6-rules</title>
-      <link>https://huggingface.co/datasets/s7d11/chronicles-vol1-ed6-rules</link>
-      <guid isPermaLink="false">hf:datasets:s7d11/chronicles-vol1-ed6-rules</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description>The Sebeni Chronicle · Vol. I, Edition No. 6: Linguistic Rule Induction &amp; Grounding Dataset &amp; live state repository (s7d11/chronicles-vol1-ed6-rules) for Vol. I · Edition No. 6 of The Sebeni Chronicle. Grounding &amp; Anti-Leakage Contract…</description>
-    </item>
-    <item>
-      <title>[Model] Attahir/AfriEMO-Afriberta-MOE-Script</title>
-      <link>https://huggingface.co/Attahir/AfriEMO-Afriberta-MOE-Script</link>
-      <guid isPermaLink="false">hf:models:Attahir/AfriEMO-Afriberta-MOE-Script</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Attahir/AfriEMO-MOE</title>
-      <link>https://huggingface.co/Attahir/AfriEMO-MOE</link>
-      <guid isPermaLink="false">hf:models:Attahir/AfriEMO-MOE</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Attahir/AfriHate-Afriberta-MOE</title>
-      <link>https://huggingface.co/Attahir/AfriHate-Afriberta-MOE</link>
-      <guid isPermaLink="false">hf:models:Attahir/AfriHate-Afriberta-MOE</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Attahir/AfriSenti-MOE-Model</title>
-      <link>https://huggingface.co/Attahir/AfriSenti-MOE-Model</link>
-      <guid isPermaLink="false">hf:models:Attahir/AfriSenti-MOE-Model</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Attahir/AfribEMO-Multilingual</title>
-      <link>https://huggingface.co/Attahir/AfribEMO-Multilingual</link>
-      <guid isPermaLink="false">hf:models:Attahir/AfribEMO-Multilingual</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Attahir/AfribSenti</title>
-      <link>https://huggingface.co/Attahir/AfribSenti</link>
-      <guid isPermaLink="false">hf:models:Attahir/AfribSenti</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Sabtar2027/whisperkit-darija-coreml</title>
-      <link>https://huggingface.co/Sabtar2027/whisperkit-darija-coreml</link>
-      <guid isPermaLink="false">hf:models:Sabtar2027/whisperkit-darija-coreml</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] ankush13r/Prelude-9b-fc</title>
-      <link>https://huggingface.co/ankush13r/Prelude-9b-fc</link>
-      <guid isPermaLink="false">hf:models:ankush13r/Prelude-9b-fc</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] nagatoquin/nagato-kuyo-anima-base-v6</title>
-      <link>https://huggingface.co/nagatoquin/nagato-kuyo-anima-base-v6</link>
-      <guid isPermaLink="false">hf:models:nagatoquin/nagato-kuyo-anima-base-v6</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] wa3dbk/tune-mt-alexandria-gemma3-12b</title>
-      <link>https://huggingface.co/wa3dbk/tune-mt-alexandria-gemma3-12b</link>
-      <guid isPermaLink="false">hf:models:wa3dbk/tune-mt-alexandria-gemma3-12b</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] wa3dbk/tune-mt-alexandria-gemma3-27b</title>
-      <link>https://huggingface.co/wa3dbk/tune-mt-alexandria-gemma3-27b</link>
-      <guid isPermaLink="false">hf:models:wa3dbk/tune-mt-alexandria-gemma3-27b</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] wa3dbk/tune-mt-alexandria-mistral-24b</title>
-      <link>https://huggingface.co/wa3dbk/tune-mt-alexandria-mistral-24b</link>
-      <guid isPermaLink="false">hf:models:wa3dbk/tune-mt-alexandria-mistral-24b</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] wa3dbk/tune-mt-alexandria-nllb-1.3b-full</title>
-      <link>https://huggingface.co/wa3dbk/tune-mt-alexandria-nllb-1.3b-full</link>
-      <guid isPermaLink="false">hf:models:wa3dbk/tune-mt-alexandria-nllb-1.3b-full</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] wa3dbk/tune-mt-alexandria-nllb-1.3b-lora</title>
-      <link>https://huggingface.co/wa3dbk/tune-mt-alexandria-nllb-1.3b-lora</link>
-      <guid isPermaLink="false">hf:models:wa3dbk/tune-mt-alexandria-nllb-1.3b-lora</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] wa3dbk/tune-mt-alexandria-qwen2.5-14b</title>
-      <link>https://huggingface.co/wa3dbk/tune-mt-alexandria-qwen2.5-14b</link>
-      <guid isPermaLink="false">hf:models:wa3dbk/tune-mt-alexandria-qwen2.5-14b</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] wa3dbk/tune-mt-alexandria-qwen3-14b</title>
-      <link>https://huggingface.co/wa3dbk/tune-mt-alexandria-qwen3-14b</link>
-      <guid isPermaLink="false">hf:models:wa3dbk/tune-mt-alexandria-qwen3-14b</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] wew571/nllb-200-distilled-600M</title>
-      <link>https://huggingface.co/wew571/nllb-200-distilled-600M</link>
-      <guid isPermaLink="false">hf:models:wew571/nllb-200-distilled-600M</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Corpus] maximoai-co/delphi-0</title>
-      <link>https://huggingface.co/datasets/maximoai-co/delphi-0</link>
-      <guid isPermaLink="false">hf:datasets:maximoai-co/delphi-0</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description>DELPHI-0: the tokenization tax on African languages 17 tokenizers × 56 African languages + English, on the same 1,012 sentences. Before a language model reads a sentence, its tokenizer decides how many positions the sentence costs, and so…</description>
-    </item>
-    <item>
-      <title>[Model] MisterAI/madlad400-3b-mt-Q4_K_M-GGUF</title>
-      <link>https://huggingface.co/MisterAI/madlad400-3b-mt-Q4_K_M-GGUF</link>
-      <guid isPermaLink="false">hf:models:MisterAI/madlad400-3b-mt-Q4_K_M-GGUF</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] hoahoang62729/opus-mt-ct2-int8</title>
-      <link>https://huggingface.co/hoahoang62729/opus-mt-ct2-int8</link>
-      <guid isPermaLink="false">hf:models:hoahoang62729/opus-mt-ct2-int8</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Tool] mguiddir/kabyle_accent_model</title>
-      <link>https://github.com/mguiddir/kabyle_accent_model</link>
-      <guid isPermaLink="false">gh:mguiddir/kabyle_accent_model</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>github</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] AI71ai/Sirocco-ASR-v1</title>
-      <link>https://huggingface.co/AI71ai/Sirocco-ASR-v1</link>
-      <guid isPermaLink="false">hf:models:AI71ai/Sirocco-ASR-v1</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Corpus] Plaintext Wikipedia (kab) — Parquet edition</title>
-      <link>https://zenodo.org/records/24194733</link>
-      <guid isPermaLink="false">zenodo:24194732</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>zenodo</category>
-      <description>Plain-text Wikipedia corpus in Kabyle, produced and maintained by cheeseonamonkey/PlainTextWikipedia. Clean article text extracted from Wikimedia dumps and published in Parquet format for NLP research, language modelling, and LLM…</description>
-    </item>
-    <item>
-      <title>[Corpus] LangTech-MT/MATIS-machine-translation-instruction-set</title>
-      <link>https://huggingface.co/datasets/LangTech-MT/MATIS-machine-translation-instruction-set</link>
-      <guid isPermaLink="false">hf:datasets:LangTech-MT/MATIS-machine-translation-instruction-set</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description>Dataset Card for MATIS - MAchine Translation Instruction Set Dataset Summary This is a multilingual instruction-tuning dataset for machine translation and related tasks. This card describes version 1 (v1), which has 586,473 conversations…</description>
-    </item>
-    <item>
-      <title>[Event] NS 2027 : Name Studies 2027</title>
-      <link>http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204610</link>
-      <guid isPermaLink="false">wikicfp:204610</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>wikicfp</category>
-      <description>Name Studies 2027</description>
-    </item>
-    <item>
-      <title>[Paper] المرجعيات الثقافية في رواية "كراف الخطايا" للكاتب عبد الله عيسى لحيلح</title>
-      <link>https://dspace.ummto.dz/handle/ummto/32077</link>
-      <guid isPermaLink="false">dspace:ummto:ummto/32077</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>dspace</category>
-      <description>يُعدّ هذا البَحث دراسة أكاديمية متخصّصة في حقل اللّسانيات الاجتماعية، انطلاقًا من المكانة المِحورية التي تكتسبها اللغة بوصفها عنصرًا أساسيًا في الحفاظ على البِنية الاجتماعية والسّياسية للدول. وقد أولت العديد من الدول ومن بينها الجزائر…</description>
-    </item>
-    <item>
-      <title>[Corpus] harirhm/mmlu_algerian_darija</title>
-      <link>https://huggingface.co/datasets/harirhm/mmlu_algerian_darija</link>
-      <guid isPermaLink="false">hf:datasets:harirhm/mmlu_algerian_darija</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description>MMLU Algerian Darija (harirhm/mmlu_algerian_darija) An Algerian Darija (الدارجة الجزائرية) translation of subsets from the Massive Multitask Language Understanding (MMLU) benchmark. This dataset is designed to evaluate the reasoning,…</description>
-    </item>
-    <item>
-      <title>[Corpus] masterofaudio2077/masri-egyptian-ambiguity-bench</title>
-      <link>https://huggingface.co/datasets/masterofaudio2077/masri-egyptian-ambiguity-bench</link>
-      <guid isPermaLink="false">hf:datasets:masterofaudio2077/masri-egyptian-ambiguity-bench</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description>Masri Egyptian Arabic Contextual Pronunciation Benchmark Egyptian Arabic podcast clips for testing whether a TTS model can choose how to pronounce an unvowelled word from its context. Each spelling group contains at least two distinct…</description>
-    </item>
-    <item>
-      <title>[Model] 2bmade/parakeet-tdt-0.6b-v3-onnx</title>
-      <link>https://huggingface.co/2bmade/parakeet-tdt-0.6b-v3-onnx</link>
-      <guid isPermaLink="false">hf:models:2bmade/parakeet-tdt-0.6b-v3-onnx</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Cis-Labs/wav2vec2-large-robust-24-age-gender</title>
-      <link>https://huggingface.co/Cis-Labs/wav2vec2-large-robust-24-age-gender</link>
-      <guid isPermaLink="false">hf:models:Cis-Labs/wav2vec2-large-robust-24-age-gender</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Magister7/parakeet-tdt-0.6b-v3-int8-perchannel</title>
-      <link>https://huggingface.co/Magister7/parakeet-tdt-0.6b-v3-int8-perchannel</link>
-      <guid isPermaLink="false">hf:models:Magister7/parakeet-tdt-0.6b-v3-int8-perchannel</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] MisterAI/Utter-Project_EuroLLM-1.7B-Instruct-Q4_K_M-GGUF</title>
-      <link>https://huggingface.co/MisterAI/Utter-Project_EuroLLM-1.7B-Instruct-Q4_K_M-GGUF</link>
-      <guid isPermaLink="false">hf:models:MisterAI/Utter-Project_EuroLLM-1.7B-Instruct-Q4_K_M-GGUF</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] OzzyGT/drama_3_diffusers</title>
-      <link>https://huggingface.co/OzzyGT/drama_3_diffusers</link>
-      <guid isPermaLink="false">hf:models:OzzyGT/drama_3_diffusers</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] ZackDev10/qwen2.5-1.5b-darija-support-lora</title>
-      <link>https://huggingface.co/ZackDev10/qwen2.5-1.5b-darija-support-lora</link>
-      <guid isPermaLink="false">hf:models:ZackDev10/qwen2.5-1.5b-darija-support-lora</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] abhishekkaith/OmniVoice</title>
-      <link>https://huggingface.co/abhishekkaith/OmniVoice</link>
-      <guid isPermaLink="false">hf:models:abhishekkaith/OmniVoice</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] litert-community/Hy-MT3-1.8B</title>
-      <link>https://huggingface.co/litert-community/Hy-MT3-1.8B</link>
-      <guid isPermaLink="false">hf:models:litert-community/Hy-MT3-1.8B</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] litert-community/fluid-speech-pro</title>
-      <link>https://huggingface.co/litert-community/fluid-speech-pro</link>
-      <guid isPermaLink="false">hf:models:litert-community/fluid-speech-pro</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] shalomlijo/bublr-translation-models</title>
-      <link>https://huggingface.co/shalomlijo/bublr-translation-models</link>
-      <guid isPermaLink="false">hf:models:shalomlijo/bublr-translation-models</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Tool] fihria/darija-asr-leaderboard</title>
-      <link>https://huggingface.co/spaces/fihria/darija-asr-leaderboard</link>
-      <guid isPermaLink="false">hf:spaces:fihria/darija-asr-leaderboard</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Opportunity] AI Platform Architect – GenAI, LLM &amp; Agentic AI</title>
-      <link>https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/ai-platform-architect-genai-llm-38-agentic-ai-bern-228862</link>
-      <guid isPermaLink="false">arbeitnow:ai-platform-architect-genai-llm-38-agentic-ai-bern-228862</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>arbeitnow</category>
-      <description>Für ein strategisches AI-Architekturprogramm bei einem führenden Schweizer Unternehmen suchen wir 2–4 erfahrene Platform Architects mit Schwerpunkt AI / Generative AI. Im Rahmen eines unternehmensweiten Transformationsprogramms werden…</description>
-    </item>
-    <item>
-      <title>[Tool] ilyesgaoua/Kabyle-francais-B1</title>
-      <link>https://github.com/ilyesgaoua/Kabyle-francais-B1</link>
-      <guid isPermaLink="false">gh:ilyesgaoua/kabyle-francais-b1</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>github</category>
-      <description>Application de révision des mots kabyles pour le niveau B1</description>
-    </item>
-    <item>
-      <title>[Corpus] PatrickBLB/2B_Arabic_english</title>
-      <link>https://huggingface.co/datasets/PatrickBLB/2B_Arabic_english</link>
-      <guid isPermaLink="false">hf:datasets:PatrickBLB/2B_Arabic_english</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description>2B Arabic-English A cleaned bilingual pretraining corpus of about 2 billion tokens, half Arabic (Egyptian and Modern Standard) and half English. It was built to pretrain POPEYE, a ~100M-parameter GPT-style model trained from scratch.…</description>
-    </item>
-    <item>
-      <title>[Corpus] labari-voice/darija-speech-morocco</title>
-      <link>https://huggingface.co/datasets/labari-voice/darija-speech-morocco</link>
-      <guid isPermaLink="false">hf:datasets:labari-voice/darija-speech-morocco</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description>Darija speech dataset Proprietary Darija speech, recorded in Morocco with native speakers under contract. Audio, transcription and translation, licensed for commercial AI use. Request access on labari.dev/dataset/ary-ma Language Darija…</description>
-    </item>
-    <item>
-      <title>[Corpus] labari-voice/egyptian-arabic-speech</title>
-      <link>https://huggingface.co/datasets/labari-voice/egyptian-arabic-speech</link>
-      <guid isPermaLink="false">hf:datasets:labari-voice/egyptian-arabic-speech</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description>Egyptian Arabic speech dataset Proprietary Egyptian Arabic speech, recorded in Egypt with native speakers under contract. Audio, transcription and translation, licensed for commercial AI use. Request access on labari.dev/dataset/arz-eg…</description>
-    </item>
-    <item>
-      <title>[Corpus] labari-voice/tunisian-arabic-speech</title>
-      <link>https://huggingface.co/datasets/labari-voice/tunisian-arabic-speech</link>
-      <guid isPermaLink="false">hf:datasets:labari-voice/tunisian-arabic-speech</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description>Tunisian Arabic speech dataset Proprietary Tunisian Arabic speech, recorded in Tunisia with native speakers under contract. Audio, transcription and translation, licensed for commercial AI use. Request access on labari.dev/dataset/aeb-tn…</description>
-    </item>
-    <item>
-      <title>[Model] 17slever17/Nemotron-3.5-ForcedAligner-Ultra</title>
-      <link>https://huggingface.co/17slever17/Nemotron-3.5-ForcedAligner-Ultra</link>
-      <guid isPermaLink="false">hf:models:17slever17/Nemotron-3.5-ForcedAligner-Ultra</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Cis-Labs/omniasr-ctc-300m-forced-aligner</title>
-      <link>https://huggingface.co/Cis-Labs/omniasr-ctc-300m-forced-aligner</link>
-      <guid isPermaLink="false">hf:models:Cis-Labs/omniasr-ctc-300m-forced-aligner</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Etherll/Fluid-Speech-Pro-GGUF</title>
-      <link>https://huggingface.co/Etherll/Fluid-Speech-Pro-GGUF</link>
-      <guid isPermaLink="false">hf:models:Etherll/Fluid-Speech-Pro-GGUF</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] RainKeyApp/rainkey-parakeet-tdt-v3-dkm4bit-coreml</title>
-      <link>https://huggingface.co/RainKeyApp/rainkey-parakeet-tdt-v3-dkm4bit-coreml</link>
-      <guid isPermaLink="false">hf:models:RainKeyApp/rainkey-parakeet-tdt-v3-dkm4bit-coreml</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] alkove-ai/alkove-lex-1</title>
-      <link>https://huggingface.co/alkove-ai/alkove-lex-1</link>
-      <guid isPermaLink="false">hf:models:alkove-ai/alkove-lex-1</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] alkove-ai/alkove-spot-1</title>
-      <link>https://huggingface.co/alkove-ai/alkove-spot-1</link>
-      <guid isPermaLink="false">hf:models:alkove-ai/alkove-spot-1</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
     </item>
   </channel>
 </rss>

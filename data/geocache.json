@@ -26,6 +26,11 @@
   "lng": 30.5291,
   "label": "Afyon Kocatepe Üniversitesi Ahmet Necdet Sezer Kampüsü"
  },
+ "agilent technologies": {
+  "lat": 53.3809,
+  "lng": -2.2225,
+  "label": "Agilent Technologies"
+ },
  "ahwaz": {
   "lat": 31.3231,
   "lng": 48.6793,
@@ -63,6 +68,11 @@
   "lat": 41.3503,
   "lng": 69.2376,
   "label": "Aniq va ijtimoiy fanlar universiteti"
+ },
+ "antenor orrego private university": {
+  "lat": -8.1145,
+  "lng": -79.0467,
+  "label": "UPAO Antenor Orrego Private University"
  },
  "ap-hp, pitié-salpêtrière hospital, institute of myology, paris, france": null,
  "argonne national laboratory": {
@@ -392,6 +402,7 @@
  "department of applied chemistry and chemical engineering, university of rajshahi, rajshahi, bangladesh": null,
  "department of bioengineering, northeastern university, boston, ma 02115, usa": null,
  "department of biomedical technologies, university of siena": null,
+ "department of biotechnology, college of life sciences and biotechnology, korea university, seoul, republic of korea": null,
  "department of chemistry and biochemistry, university of california san diego": null,
  "department of civil and environmental engineering, monash university": null,
  "department of data science, cheongju university, cheongju, republic of korea": null,
@@ -474,6 +485,8 @@
   "label": "France"
  },
  "fraunhofer institute for algorithms and scientific computing scai": null,
+ "fraunhofer institute for applied information technology fit": null,
+ "friedrich-alexander-universität erlangen-nürnberg": null,
  "fudan university": {
   "lat": 31.3012,
   "lng": 121.4975,
@@ -499,6 +512,7 @@
   "lng": 6.1466,
   "label": "Genève"
  },
+ "georgian national university seu": null,
  "germany": {
   "lat": 51.1638,
   "lng": 10.4478,
@@ -756,6 +770,10 @@
  "gh:kuxiaowo": {
   "location": null,
   "name": "kuxiaowo"
+ },
+ "gh:l0k1ngg": {
+  "location": null,
+  "name": "Kewei"
  },
  "gh:lacquerflaky83": {
   "location": null,
@@ -1089,6 +1107,10 @@
   "location": null,
   "name": "WquGuru"
  },
+ "gh:wzc520pyfm": {
+  "location": "hangzhou",
+  "name": "wzc520pyfm"
+ },
  "gh:xingchen-agi": {
   "location": null,
   "name": "XingChen-AGI"
@@ -1186,6 +1208,11 @@
   "lat": 48.3182,
   "lng": 11.7445,
   "label": "Hallbergmoos"
+ },
+ "hangzhou": {
+  "lat": 30.249,
+  "lng": 120.2052,
+  "label": "Hangzhou"
  },
  "hangzhou, china": {
   "lat": 30.249,
@@ -1323,6 +1350,9 @@
  },
  "hf:amine-khelif": null,
  "hf:amitness": null,
+ "hf:amx-community": {
+  "fullname": "AMX Community"
+ },
  "hf:anas0079": null,
  "hf:andrea86": null,
  "hf:andrewarkadie21": null,
@@ -1352,12 +1382,18 @@
  "hf:ash3241": null,
  "hf:ashbuk": null,
  "hf:asmae78": null,
+ "hf:asrflywheeltest": {
+  "fullname": "asr_flywheel_test"
+ },
  "hf:astroware": {
   "fullname": "Astroware Labs"
  },
  "hf:astutu": null,
  "hf:atelasi": null,
  "hf:athaze": null,
+ "hf:atlantica": {
+  "fullname": "Atlantica"
+ },
  "hf:atomic-germ": null,
  "hf:atomicchat": {
   "fullname": "Atomic Chat"
@@ -1371,6 +1407,7 @@
  "hf:avericaai": {
   "fullname": "Averica"
  },
+ "hf:avion23": null,
  "hf:axion1-0": {
   "fullname": "Axion"
  },
@@ -1407,6 +1444,9 @@
  },
  "hf:bigcode": {
   "fullname": "BigCode"
+ },
+ "hf:bineric": {
+  "fullname": "Bineric AI"
  },
  "hf:biosontoriyama": null,
  "hf:biox2": null,
@@ -1450,6 +1490,9 @@
  },
  "hf:ccop": null,
  "hf:ccore": null,
+ "hf:celarvel": {
+  "fullname": "Celarvel"
+ },
  "hf:cfahlgren1": null,
  "hf:chaimaehde": null,
  "hf:chaimandala": null,
@@ -1548,6 +1591,7 @@
  "hf:digitaluz": {
   "fullname": "The Ministry of Digital Technologies of the Republic of Uzbekistan"
  },
+ "hf:dimq1": null,
  "hf:dionis79": null,
  "hf:djamelrb4": null,
  "hf:dksibbs": null,
@@ -1653,6 +1697,7 @@
  "hf:ggghv": null,
  "hf:ghaythmahadin": null,
  "hf:giantdev": null,
+ "hf:gilbert2324": null,
  "hf:glif-loradex-trainer": {
   "fullname": "Glif Loradex Trainer"
  },
@@ -1681,6 +1726,9 @@
  "hf:hajili": null,
  "hf:hammedalmodel": null,
  "hf:hamzaweb3": null,
+ "hf:handy-computer": {
+  "fullname": "Handy"
+ },
  "hf:hannahbillo": null,
  "hf:hansda": null,
  "hf:hapnoid": null,
@@ -1743,6 +1791,7 @@
   "fullname": "Hyperbots Inc"
  },
  "hf:hyuki5": null,
+ "hf:iam-marigold06": null,
  "hf:ibm-granite": {
   "fullname": "IBM Granite"
  },
@@ -1914,6 +1963,7 @@
  "hf:lovartai": {
   "fullname": "Lovart AI"
  },
+ "hf:lrq3000": null,
  "hf:luca-949": null,
  "hf:lucasgitguy-co": null,
  "hf:luispoveda93": null,
@@ -1976,6 +2026,7 @@
  "hf:miguelgp-13": null,
  "hf:mihaipopa-1": null,
  "hf:mijuanlo": null,
+ "hf:mikwiseman": null,
  "hf:mimech011": null,
  "hf:minddex": {
   "fullname": "MindDex"
@@ -1984,6 +2035,9 @@
   "fullname": "MineAI Technology"
  },
  "hf:minhtandangtt": null,
+ "hf:minimalabs": {
+  "fullname": "Minima Labs"
+ },
  "hf:minimaxai": {
   "fullname": "MiniMax"
  },
@@ -2034,6 +2088,7 @@
   "fullname": "MultiSynt"
  },
  "hf:muntasirelagami": null,
+ "hf:musahyderr": null,
  "hf:myecoria": null,
  "hf:mykor": {
   "fullname": "My Korean Language Models"
@@ -2096,6 +2151,9 @@
  "hf:openai": {
   "fullname": "OpenAI"
  },
+ "hf:openbmb": {
+  "fullname": "OpenBMB"
+ },
  "hf:openeurollm": {
   "fullname": "OpenEuroLLM"
  },
@@ -2134,11 +2192,15 @@
  "hf:padas-lab": {
   "fullname": "Chair of Data Science, University of Passau"
  },
+ "hf:paddlepaddle": {
+  "fullname": "PaddlePaddle"
+ },
  "hf:pageecho": null,
  "hf:paincupid": null,
  "hf:pakitaki": null,
  "hf:pakphum": null,
  "hf:panga-azazia": null,
+ "hf:patimweb": null,
  "hf:pauhmolins": null,
  "hf:pauhu": {
   "fullname": "Pauhu AI"
@@ -2186,6 +2248,9 @@
   "fullname": "pyannote"
  },
  "hf:quiho": null,
+ "hf:quran-lab": {
+  "fullname": "Quran Lab"
+ },
  "hf:qwen": {
   "fullname": "Qwen"
  },
@@ -2195,15 +2260,24 @@
  },
  "hf:rail70": null,
  "hf:rainkeyapp": null,
+ "hf:rapidata": {
+  "fullname": "Rapidata"
+ },
  "hf:raptormetal97": null,
  "hf:rassmos": null,
  "hf:rattyc": null,
  "hf:raymondchins": null,
  "hf:rebego": null,
+ "hf:recursivesi": {
+  "fullname": "Recursive Superintelligence, Inc."
+ },
  "hf:redhatai": {
   "fullname": "Red Hat AI"
  },
  "hf:redonelach": null,
+ "hf:reflection": {
+  "fullname": "Reflection"
+ },
  "hf:remydrescarlet": null,
  "hf:reson8": {
   "fullname": "Reson8"
@@ -2223,6 +2297,7 @@
  },
  "hf:rosany": null,
  "hf:rozabel": null,
+ "hf:rpgforgeai": null,
  "hf:rshoemake": null,
  "hf:rudrakshrakeshzodage": null,
  "hf:ruoqu": null,
@@ -2303,6 +2378,9 @@
  },
  "hf:somanon": null,
  "hf:sonoale": null,
+ "hf:sonojot": {
+  "fullname": "SonoJot"
+ },
  "hf:speakleash": {
   "fullname": "SpeakLeash | Spichlerz"
  },
@@ -2361,6 +2439,9 @@
  "hf:teratts": {
   "fullname": "TeraSpace TTS"
  },
+ "hf:tervel-ai": {
+  "fullname": "Tervel"
+ },
  "hf:thandieao": null,
  "hf:theagenticdatacompany": {
   "fullname": "The Agentic Data Company"
@@ -2412,6 +2493,9 @@
  "hf:tuttoin94": null,
  "hf:tvcat": null,
  "hf:twmht": null,
+ "hf:typicaai": {
+  "fullname": "typica.ai"
+ },
  "hf:ucrelnlp": {
   "fullname": "UCREL NLP Research Group"
  },
@@ -2551,6 +2635,7 @@
   "label": "Hong Kong"
  },
  "ideaconsult ltd": null,
+ "ieee independent researcher": null,
  "ikerbasque": {
   "lat": 43.3056,
   "lng": -2.008,
@@ -2628,6 +2713,11 @@
   "lat": 41.0204,
   "lng": 28.6873,
   "label": "İstanbul Esenyurt Üniversitesi"
+ },
+ "i̇zmir university of economics": {
+  "lat": 38.3885,
+  "lng": 27.0446,
+  "label": "Université d’économie d’Izmir"
  },
  "japan": {
   "lat": 36.5748,
@@ -2772,6 +2862,11 @@
   "lng": 8.9512,
   "label": "Lugano"
  },
+ "lviv polytechnic national university": {
+  "lat": 49.8359,
+  "lng": 24.0145,
+  "label": "Université nationale polytechnique de Lviv"
+ },
  "lyon 1": {
   "lat": 33.608,
   "lng": -117.8301,
@@ -2822,6 +2917,11 @@
  "master's student at termez  university of economics and service": null,
  "master's student, department of foreign  language and literature chirchik state pedagogical university": null,
  "master's student, department of foreign language and literature chirchik state pedagogical university": null,
+ "max planck institute for demographic research": {
+  "lat": 54.094,
+  "lng": 12.1111,
+  "label": "Max Planck-Institut für demografische Forschung"
+ },
  "medical experimental center, jieyang people's hospital": null,
  "metacognition institute": null,
  "michigan technological university": {
@@ -2835,6 +2935,7 @@
   "lng": 115.8219,
   "label": "Minderoo Foundation"
  },
+ "mindland consulting": null,
  "mines saint-étienne": {
   "lat": 45.4222,
   "lng": 4.4085,
@@ -3063,6 +3164,11 @@
   "lng": 11.0452,
   "label": "Rovereto"
  },
+ "ruhr university bochum": {
+  "lat": 51.4442,
+  "lng": 7.261,
+  "label": "Ruhr-Universität Bochum"
+ },
  "rwth aachen university": {
   "lat": 50.7792,
   "lng": 6.0689,
@@ -3128,6 +3234,11 @@
   "lat": -7.2827,
   "lng": 112.7957,
   "label": "Institut Teknologi Sepuluh Nopember"
+ },
+ "shandong university": {
+  "lat": 36.3689,
+  "lng": 120.6738,
+  "label": "山东大学"
  },
  "shanghai maritime university": {
   "lat": 30.877,
@@ -3212,6 +3323,7 @@
   "label": "Stazione zoologica Anton Dohrn"
  },
  "student of uzbekistan state university of world languages": null,
+ "student, faculty of english philology №3, uzbekistan state world languages university tashkent, uzbekistan orcid: 0009-0000-0507-5667": null,
  "stuttgart": {
   "lat": 48.7784,
   "lng": 9.18,
@@ -3274,6 +3386,11 @@
   "lat": 32.7768,
   "lng": 35.0225,
   "label": "הטכניון - מכון טכנולוגי לישראל"
+ },
+ "technische universität berlin": {
+  "lat": 52.511,
+  "lng": 13.327,
+  "label": "Technische Universität Berlin"
  },
  "termez state university, uzbekistan": {
   "lat": 37.2397,
@@ -3385,6 +3502,11 @@
   "lng": 32.4924,
   "label": "Konya"
  },
+ "udayana university": {
+  "lat": -8.7947,
+  "lng": 115.1739,
+  "label": "Universitas Udayana"
+ },
  "uit the arctic university of norway": null,
  "ukraine": {
   "lat": 49.4872,
@@ -3491,6 +3613,11 @@
   "lat": -7.0216,
   "lng": 110.4617,
   "label": "Universitas Muhammadiyah Semarang"
+ },
+ "universitas negeri jakarta": {
+  "lat": -6.1948,
+  "lng": 106.8782,
+  "label": "Universitas Negeri Jakarta"
  },
  "universitat de valència": {
   "lat": 39.4605,
@@ -3627,6 +3754,7 @@
   "lng": -106.6202,
   "label": "University of New Mexico"
  },
+ "university of north carolina at charlotte": null,
  "university of north texas": {
   "lat": 33.2099,
   "lng": -97.1515,
@@ -3643,6 +3771,11 @@
   "label": "University of Nottingham"
  },
  "university of novi sad, faculty of technical sciences, novi sad, serbia": null,
+ "university of oxford": {
+  "lat": 33.6505,
+  "lng": -117.8271,
+  "label": "Oxford"
+ },
  "university of pavia": {
   "lat": 45.1869,
   "lng": 9.1569,
@@ -3883,6 +4016,7 @@
   "label": "Université Washington de Saint-Louis"
  },
  "wd:ai-ling.publia.org": null,
+ "wd:arbeitnow.ch": null,
  "wd:bop.unibe.ch": {
   "lat": 46.84,
   "lng": 7.6,
@@ -4031,6 +4165,7 @@
  "wdn:allinsama": null,
  "wdn:almanach inria": null,
  "wdn:alphaedgeai": null,
+ "wdn:amx community": null,
  "wdn:apple": {
   "lat": 37.3175,
   "lng": -122.0419,
@@ -4039,7 +4174,9 @@
   "geo_source": "Wikidata · Apple"
  },
  "wdn:applied intelligence data analysis universidad polit cnica de madrid": null,
+ "wdn:asr flywheel test": null,
  "wdn:astroware labs": null,
+ "wdn:atlantica": null,
  "wdn:atomic chat": null,
  "wdn:averica": null,
  "wdn:axion": null,
@@ -4055,6 +4192,7 @@
  "wdn:basis": null,
  "wdn:biblissima textes": null,
  "wdn:bigcode": null,
+ "wdn:bineric ai": null,
  "wdn:bretagne": {
   "lat": 47.5953,
   "lng": 6.9978,
@@ -4067,6 +4205,7 @@
  "wdn:builderhelm ai": null,
  "wdn:cactus compute inc": null,
  "wdn:caveman": null,
+ "wdn:celarvel": null,
  "wdn:center for ai safety": {
   "lat": 37.775,
   "lng": -122.4194,
@@ -4142,6 +4281,7 @@
  },
  "wdn:guardion": null,
  "wdn:hackai 2026": null,
+ "wdn:handy": null,
  "wdn:harness hub": null,
  "wdn:hausanlp": null,
  "wdn:hbb community": null,
@@ -4211,6 +4351,7 @@
  },
  "wdn:minddex": null,
  "wdn:mineai technology": null,
+ "wdn:minima labs": null,
  "wdn:minimax": {
   "lat": 31.2325,
   "lng": 121.4692,
@@ -4256,6 +4397,7 @@
   "region": "États-Unis",
   "geo_source": "Wikidata · OpenAI"
  },
+ "wdn:openbmb": null,
  "wdn:openeurollm": null,
  "wdn:openflowlm": null,
  "wdn:openindex": null,
@@ -4266,6 +4408,7 @@
  "wdn:organisation participant 27": null,
  "wdn:orphera ai": null,
  "wdn:ovhai llm": null,
+ "wdn:paddlepaddle": null,
  "wdn:pauhu ai": null,
  "wdn:pentesterflow": null,
  "wdn:phoonnx": null,
@@ -4277,9 +4420,13 @@
  "wdn:pruna ai": null,
  "wdn:pyannote": null,
  "wdn:quants by featherless ai": null,
+ "wdn:quran lab": null,
  "wdn:qwen": null,
  "wdn:radixark": null,
+ "wdn:rapidata": null,
+ "wdn:recursive superintelligence inc": null,
  "wdn:red hat ai": null,
+ "wdn:reflection": null,
  "wdn:reson8": {
   "lat": 45.7364,
   "lng": 4.7636,
@@ -4309,6 +4456,7 @@
  "wdn:small models for glam": null,
  "wdn:social and language technology lab": null,
  "wdn:software mansion ai labs": null,
+ "wdn:sonojot": null,
  "wdn:speakleash spichlerz": null,
  "wdn:struan assembly llc": null,
  "wdn:sunbird ai": {
@@ -4334,6 +4482,13 @@
  },
  "wdn:tensorblock": null,
  "wdn:teraspace tts": null,
+ "wdn:tervel": {
+  "lat": 43.7333,
+  "lng": 27.35,
+  "city": "Tervel",
+  "region": "Bulgarie",
+  "geo_source": "Wikidata · Tervel"
+ },
  "wdn:text to speech for all": null,
  "wdn:the agentic data company": null,
  "wdn:the high satanic church": null,
@@ -4346,6 +4501,7 @@
  "wdn:trelis": null,
  "wdn:tts omnivoice": null,
  "wdn:turkunlp research group": null,
+ "wdn:typica ai": null,
  "wdn:ucrel nlp research group": null,
  "wdn:umuteam": null,
  "wdn:universal dependencies": null,
@@ -4375,6 +4531,11 @@
  "wdn:zarnite": null,
  "wdn:zubr ai community developer": null,
  "wdn:zyphra": null,
+ "weill cornell medicine, new york, ny": {
+  "lat": 40.767,
+  "lng": -73.9547,
+  "label": "Weill Cornell Medicine"
+ },
  "worldly knowledge publishing centre": null,
  "wrocław university of science and technology": {
   "lat": 51.1089,
@@ -4392,6 +4553,11 @@
   "lat": 56.8382,
   "lng": 60.6008,
   "label": "Iekaterinbourg"
+ },
+ "yeungnam university": {
+  "lat": 35.8366,
+  "lng": 128.7536,
+  "label": "영남대"
  },
  "zhejiang university": {
   "lat": 30.5216,
