@@ -26,6 +26,7 @@
   "lng": 54.3774,
   "label": "Abou Dabi"
  },
+ "affiliation: independent researcher,  bukhara state university (buxdu),  uzbekistan corresponding author": null,
  "afyon kocatepe university": {
   "lat": 38.8323,
   "lng": 30.5291,
@@ -269,6 +270,7 @@
   "lng": 51.439,
   "label": "Carnegie Mellon University in Qatar"
  },
+ "centre for ai and big data, namal university, mianwali, pakistan; department of electrical engineering, namal university, mianwali, pakistan": null,
  "centre hospitalier universitaire de reims": null,
  "centre national de la recherche scientifique": {
   "lat": 45.7805,
@@ -447,6 +449,7 @@
  "digital ether computing llc": null,
  "division of science, new york university abu dhabi, abu dhabi, united arab emirates": null,
  "doctor of philological sciences (dsc),         associate professor of uzbekistan state        \t\t\t\t\t\t\t      world languages university": null,
+ "doctor of philosophy (phd) in philological sciences,  associate professor, department of applied english disciplines no. 2, uzbekistan state world languages university,  tashkent, uzbekistan": null,
  "doctorate student, termez state university": null,
  "donostia-san sebastián": {
   "lat": 43.3224,
@@ -535,6 +538,7 @@
   "lng": 6.1466,
   "label": "Genève"
  },
+ "geoai alignment, inc.; kyungpook national university": null,
  "georgian national university seu": null,
  "germany": {
   "lat": 51.1638,
@@ -794,6 +798,10 @@
   "location": "Australia",
   "name": "Ken Kai"
  },
+ "gh:kivanow": {
+  "location": null,
+  "name": "Kristiyan Ivanov"
+ },
  "gh:koelony": {
   "location": "Hong Kong",
   "name": "Koelony"
@@ -886,6 +894,10 @@
   "location": null,
   "name": "Arvind Arya"
  },
+ "gh:oathbreaker-ai": {
+  "location": "United States of America",
+  "name": "Oathbreaker AI"
+ },
  "gh:okimesem1983": {
   "location": null,
   "name": "okimesem1983"
@@ -929,6 +941,10 @@
  "gh:rinbayconra1977": {
   "location": null,
   "name": "rinbayconra1977"
+ },
+ "gh:rrishav48": {
+  "location": null,
+  "name": "rrishav48"
  },
  "gh:runanywhereai": {
   "location": "United States of America",
@@ -1014,9 +1030,17 @@
   "location": null,
   "name": "tejedabrayan024-ship-it"
  },
+ "gh:thetahealth": {
+  "location": "United States of America",
+  "name": "Theta Health"
+ },
  "gh:third-intelligence": {
   "location": null,
   "name": "third-intelligence"
+ },
+ "gh:tiborequiem": {
+  "location": null,
+  "name": "tibo"
  },
  "gh:tiger-ai-lab": {
   "location": "Canada",
@@ -1363,6 +1387,7 @@
  "hf:akynovaaigul": null,
  "hf:alegiuliano": null,
  "hf:alejandro-rodriguez": null,
+ "hf:alekringtonnn-ai": null,
  "hf:aleph-alpha": {
   "fullname": "Aleph Alpha"
  },
@@ -1506,6 +1531,7 @@
  "hf:black-forest-labs": {
   "fullname": "Black Forest Labs"
  },
+ "hf:blackfrost-ai": null,
  "hf:bltlab": {
   "fullname": "Broadening Linguistic Technologies Lab (BLT Lab)"
  },
@@ -1567,6 +1593,12 @@
   "fullname": "CLARIN-PL"
  },
  "hf:clarusc64": null,
+ "hf:clickup": {
+  "fullname": "Clickup"
+ },
+ "hf:close180": {
+  "fullname": "Close180"
+ },
  "hf:cloudflare": {
   "fullname": "Cloudflare"
  },
@@ -1655,6 +1687,7 @@
  "hf:dionis79": null,
  "hf:djamelrb4": null,
  "hf:dksibbs": null,
+ "hf:dkxkwpkhqc50w": null,
  "hf:doannv": null,
  "hf:doxi-ai": {
   "fullname": "Doxi AI"
@@ -1703,6 +1736,9 @@
  "hf:etherll": null,
  "hf:evanslur": null,
  "hf:exaistudio": null,
+ "hf:exclusivemoviesofficial": {
+  "fullname": "Exclusive Movies LTD"
+ },
  "hf:extraplus": null,
  "hf:ezequiel-andrade": null,
  "hf:ezzdev": null,
@@ -1752,6 +1788,9 @@
  "hf:gamallo": null,
  "hf:garret2k2": null,
  "hf:gdacciaro": null,
+ "hf:gedroots": {
+  "fullname": "GEDRoots"
+ },
  "hf:generalanalysis": {
   "fullname": "General Analysis"
  },
@@ -1759,6 +1798,9 @@
  "hf:ggaaaga": null,
  "hf:ggghv": null,
  "hf:ghaythmahadin": null,
+ "hf:ghostwriter-app": {
+  "fullname": "Ghostwriter"
+ },
  "hf:giantdev": null,
  "hf:gilbert2324": null,
  "hf:glif-loradex-trainer": {
@@ -1947,6 +1989,7 @@
  "hf:julienp79": null,
  "hf:justmeeandy": null,
  "hf:kaitemoreau": null,
+ "hf:kantahayashiai": null,
  "hf:kaptionai": null,
  "hf:karim12129": null,
  "hf:kataguru": null,
@@ -2058,6 +2101,7 @@
  },
  "hf:marcbrun": null,
  "hf:marouaneoa": null,
+ "hf:marwan237": null,
  "hf:marxx01": null,
  "hf:mashbox-labs": {
   "fullname": "MASHBOX Labs"
@@ -2359,6 +2403,9 @@
  },
  "hf:reubencf": null,
  "hf:reza2140": null,
+ "hf:rhasspy": {
+  "fullname": "Rhasspy"
+ },
  "hf:richarderkhov": null,
  "hf:rifailabs": {
   "fullname": "rifai"
@@ -2445,6 +2492,7 @@
  "hf:sioq": null,
  "hf:skilledu": null,
  "hf:slimanerebouh83": null,
+ "hf:slipwave": null,
  "hf:small-models-for-glam": {
   "fullname": "Small Models for GLAM"
  },
@@ -2487,6 +2535,7 @@
  "hf:swinliq-ain-2": {
   "fullname": "SwinliQ-AI"
  },
+ "hf:swunicorn": null,
  "hf:syncster-data": null,
  "hf:syntriq": {
   "fullname": "Syntriq"
@@ -2685,6 +2734,9 @@
  "hf:yuiti-ara": null,
  "hf:yurun-chen": null,
  "hf:zackdev10": null,
+ "hf:zai-org": {
+  "fullname": "Z.ai"
+ },
  "hf:zakaria013": null,
  "hf:zakariaelaoufi": null,
  "hf:zarnite": {
@@ -2753,6 +2805,7 @@
  "institute for chemical research, kyoto university, uji, kyoto 611-0011, japan": null,
  "institute for scientific interchange": null,
  "institute of humanities, sungkyunkwan university": null,
+ "institute of software systems of the national academy of sciences of ukraine": null,
  "instituto federal de educação, ciência e tecnologia do ceará": null,
  "instituto universitario de investigación en lingüística aplicada, universidad de cádiz": null,
  "international institute of information technology, hyderabad": {
@@ -2997,6 +3050,7 @@
  "master student, school of postgraduate studies,linguistik (s2),  universitas pendidikan indonesia": null,
  "master student, study program linguistik (s2), universitas pendidikan indonesia": null,
  "master's student at termez  university of economics and service": null,
+ "master's student, department of english philology asia international university, bukhara, uzbekistan": null,
  "master's student, department of foreign  language and literature chirchik state pedagogical university": null,
  "master's student, department of foreign language and literature chirchik state pedagogical university": null,
  "max planck institute for demographic research": {
@@ -3228,6 +3282,7 @@
   "lng": -98.0,
   "label": "Puebla"
  },
+ "quantum aleph algorithms institute": null,
  "redmond, wa": {
   "lat": 47.6694,
   "lng": -122.1239,
@@ -3701,6 +3756,11 @@
   "lng": 110.2261,
   "label": "Universitas Muhammadiyah Magelang"
  },
+ "universitas muhammadiyah malang": {
+  "lat": -7.9209,
+  "lng": 112.5972,
+  "label": "Universitas Muhammadiyah Malang"
+ },
  "universitas muhammadiyah semarang": {
   "lat": -7.0216,
   "lng": 110.4617,
@@ -3904,6 +3964,11 @@
   "lat": 34.0219,
   "lng": -118.2859,
   "label": "University of Southern California"
+ },
+ "university of sulaimani": {
+  "lat": 35.5781,
+  "lng": 45.3609,
+  "label": "زانکۆی سلێمانی"
  },
  "university of texas at austin": {
   "lat": 30.2851,
@@ -4334,6 +4399,14 @@
  "wdn:cis labs": null,
  "wdn:cis lmu munich": null,
  "wdn:clarin pl": null,
+ "wdn:clickup": {
+  "lat": 32.715,
+  "lng": -117.1625,
+  "city": "San Diego",
+  "region": "États-Unis",
+  "geo_source": "Wikidata · ClickUp"
+ },
+ "wdn:close180": null,
  "wdn:cloudflare": {
   "lat": 37.775,
   "lng": -122.4194,
@@ -4379,6 +4452,7 @@
  "wdn:empiriolabs ai": null,
  "wdn:epfl machine learning and optimization laboratory": null,
  "wdn:espnet": null,
+ "wdn:exclusive movies ltd": null,
  "wdn:finedata": null,
  "wdn:fineenvs": null,
  "wdn:fluidvoice": null,
@@ -4387,7 +4461,9 @@
  "wdn:french datasets": null,
  "wdn:french open data": null,
  "wdn:gaia": null,
+ "wdn:gedroots": null,
  "wdn:general analysis": null,
+ "wdn:ghostwriter": null,
  "wdn:glif loradex trainer": null,
  "wdn:glimpse dictation": null,
  "wdn:google": {
@@ -4555,6 +4631,7 @@
   "region": "France",
   "geo_source": "Wikidata · Reson8"
  },
+ "wdn:rhasspy": null,
  "wdn:rifai": null,
  "wdn:ropedia": null,
  "wdn:sand ai": null,
@@ -4649,6 +4726,7 @@
  "wdn:xiaomi mimo": null,
  "wdn:xingchen agi": null,
  "wdn:xylolabs inc": null,
+ "wdn:z ai": null,
  "wdn:zarnite": null,
  "wdn:zubr ai community developer": null,
  "wdn:zyphra": null,
