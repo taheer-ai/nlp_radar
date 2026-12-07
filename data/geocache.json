@@ -133,6 +133,7 @@
   "lng": -1.9348,
   "label": "Azti"
  },
+ "bachelor's degree student, samarkand state institute of foreign languages": null,
  "bakırçay üniversitesi": {
   "lat": 38.5811,
   "lng": 26.9634,
@@ -374,6 +375,11 @@
   "lng": 78.6677,
   "label": "Inde"
  },
+ "country:it": {
+  "lat": 42.6384,
+  "lng": 12.6743,
+  "label": "Italie"
+ },
  "country:kr": {
   "lat": 36.6384,
   "lng": 127.6961,
@@ -398,6 +404,11 @@
   "lat": 33.8439,
   "lng": 9.4001,
   "label": "Tunisie"
+ },
+ "country:tr": {
+  "lat": 39.2941,
+  "lng": 35.2317,
+  "label": "Turquie"
  },
  "country:us": {
   "lat": 39.7837,
@@ -428,6 +439,7 @@
  "department of biotechnology, college of life sciences and biotechnology, korea university, seoul, republic of korea": null,
  "department of chemistry and biochemistry, university of california san diego": null,
  "department of civil and environmental engineering, monash university": null,
+ "department of computational linguistics, university of zurich": null,
  "department of data science, cheongju university, cheongju, republic of korea": null,
  "department of ecology, faculty of science, charles university, prague, czechia; institute of microbiology of the czech academy of sciences, prague, czechia": null,
  "department of education, university of oxford": null,
@@ -439,6 +451,7 @@
  "department of plant sciences, university of cambridge, uk": null,
  "department of radiological sciences, gunma prefectural college of health sciences, maebashi, japan": null,
  "department of respiratory physiopathology, medical university of białystok, poland": null,
+ "department of software engineering, telkom university, purwokerto, indonesia": null,
  "department of veterinary integrative data analytics, wageningen bioveterinary research, wageningen university & research, lelystad, the netherlands": null,
  "department of zoology, university of granada, granada, spain": null,
  "dhaka, bangladesh": {
@@ -511,6 +524,7 @@
  },
  "fraunhofer institute for algorithms and scientific computing scai": null,
  "fraunhofer institute for applied information technology fit": null,
+ "french national center for scientific research (head office)": null,
  "friedrich schiller university jena": null,
  "friedrich-alexander-universität erlangen-nürnberg": null,
  "fudan university": {
@@ -601,6 +615,10 @@
   "location": null,
   "name": "Animan"
  },
+ "gh:aporiafox": {
+  "location": null,
+  "name": "Gaojiankun"
+ },
  "gh:arnepeine": {
   "location": "Aachen",
   "name": "Arne Peine"
@@ -653,6 +671,10 @@
   "location": "China",
   "name": "cdc"
  },
+ "gh:chengqing198-lang": {
+  "location": null,
+  "name": "chengqing198-lang"
+ },
  "gh:closure5573": {
   "location": null,
   "name": "closure5573"
@@ -680,6 +702,10 @@
  "gh:dodaios": {
   "location": null,
   "name": "dodaios"
+ },
+ "gh:el4cteo": {
+  "location": null,
+  "name": "el4cteo"
  },
  "gh:eliasbiondo": {
   "location": "São Paulo, Brazil",
@@ -734,6 +760,10 @@
   "name": "Heshan Sanjuka"
  },
  "gh:hitkeeen": null,
+ "gh:hkuds": {
+  "location": "Hong Kong",
+  "name": "✨Data Intelligence Lab@HKU✨"
+ },
  "gh:hodmanmusa": {
   "location": "Türkiye, Konya",
   "name": "Musa Hodman"
@@ -818,6 +848,10 @@
   "location": null,
   "name": "lacquerflaky83"
  },
+ "gh:liebridunin1973": {
+  "location": null,
+  "name": "liebridunin1973"
+ },
  "gh:liuda30201": {
   "location": null,
   "name": "May leo"
@@ -857,6 +891,10 @@
  "gh:memtensor": {
   "location": null,
   "name": "OpenMem"
+ },
+ "gh:meshkati": {
+  "location": null,
+  "name": "Seyed Mostafa Meshkati"
  },
  "gh:microsoft": {
   "location": "Redmond, WA",
@@ -1230,6 +1268,10 @@
   "location": null,
   "name": "Guoxu Zhao"
  },
+ "gh:zjmdong": {
+  "location": "Shanghai, China",
+  "name": "Jerry Z"
+ },
  "gh:zmxhot": {
   "location": null,
   "name": "wuxin"
@@ -1268,6 +1310,11 @@
   "lat": 22.8001,
   "lng": 108.3472,
   "label": "广西医科大学"
+ },
+ "gulf university for science & technology": {
+  "lat": 29.2742,
+  "lng": 48.0528,
+  "label": "Gulf University for Science & Technology"
  },
  "gwangju, south korea": {
   "lat": 35.1558,
@@ -1368,6 +1415,9 @@
  "hf:ai-sage": {
   "fullname": "ai-sage"
  },
+ "hf:ai4bharat": {
+  "fullname": "AI4Bharat"
+ },
  "hf:aida-upm": {
   "fullname": "Applied Intelligence & Data Analysis - Universidad Politécnica de Madrid"
  },
@@ -1380,6 +1430,7 @@
  "hf:ajmcclary": null,
  "hf:akashpb13": null,
  "hf:akhaliq": null,
+ "hf:akhilaaa3": null,
  "hf:akhzam-775": null,
  "hf:akmalmanggala": null,
  "hf:akoksal": null,
@@ -1484,6 +1535,9 @@
   "fullname": "Averica"
  },
  "hf:avion23": null,
+ "hf:axiomiclabs": {
+  "fullname": "Axiomic Labs"
+ },
  "hf:axion1-0": {
   "fullname": "Axion"
  },
@@ -1512,6 +1566,7 @@
   "fullname": "Basis"
  },
  "hf:basquelabs": null,
+ "hf:basquete-leo": null,
  "hf:beardedmonster": null,
  "hf:belhaddadmohamed": null,
  "hf:bezzam": null,
@@ -1612,6 +1667,9 @@
   "fullname": "CodePawl"
  },
  "hf:coder543": null,
+ "hf:coherelabs": {
+  "fullname": "Cohere Labs"
+ },
  "hf:cointegrated": null,
  "hf:collectionstudio": null,
  "hf:collinear-ai": {
@@ -1631,6 +1689,9 @@
  },
  "hf:commoncrawl": {
   "fullname": "Common Crawl Foundation"
+ },
+ "hf:commonglot": {
+  "fullname": "CommonGlot Foundation"
  },
  "hf:compiwerai": null,
  "hf:conwayresearch": {
@@ -1665,6 +1726,7 @@
  "hf:datoricai": null,
  "hf:davidau": null,
  "hf:davidheineman": null,
+ "hf:dealignai": null,
  "hf:deepseek-ai": {
   "fullname": "DeepSeek"
  },
@@ -1693,6 +1755,7 @@
   "fullname": "Doxi AI"
  },
  "hf:draconiticlabs": null,
+ "hf:dranxx": null,
  "hf:dreambeltech": {
   "fullname": "Dreambel Tech"
  },
@@ -1719,6 +1782,7 @@
  "hf:elohimdavid": null,
  "hf:emerald7664": null,
  "hf:emergic": null,
+ "hf:emillykkegrann": null,
  "hf:emogheneakpomedaye": null,
  "hf:empiriolabsai": {
   "fullname": "EmpirioLabs AI"
@@ -1795,6 +1859,9 @@
   "fullname": "General Analysis"
  },
  "hf:genistudioofficial": null,
+ "hf:getroundhouse": {
+  "fullname": "Roundhouse"
+ },
  "hf:ggaaaga": null,
  "hf:ggghv": null,
  "hf:ghaythmahadin": null,
@@ -1855,6 +1922,7 @@
  "hf:herald-dictation": {
   "fullname": "Herald"
  },
+ "hf:herimor": null,
  "hf:hf-audio": {
   "fullname": "Hugging Face for Audio"
  },
@@ -1997,6 +2065,7 @@
  "hf:kefranabg": null,
  "hf:keremtt": null,
  "hf:kevinbalistreri": null,
+ "hf:kevinhermawan": null,
  "hf:key0303": null,
  "hf:khdidij": null,
  "hf:kimchaelin": null,
@@ -2073,6 +2142,7 @@
  "hf:lovartai": {
   "fullname": "Lovart AI"
  },
+ "hf:lpfchan": null,
  "hf:lrq3000": null,
  "hf:luca-949": null,
  "hf:lucasgitguy-co": null,
@@ -2128,6 +2198,9 @@
  "hf:mesozoicmetallurgist": null,
  "hf:meta-llama": {
   "fullname": "Meta Llama"
+ },
+ "hf:metacreation": {
+  "fullname": "Metacreation Lab"
  },
  "hf:michsethowusu": null,
  "hf:microguy1": null,
@@ -2412,6 +2485,7 @@
  },
  "hf:rigau": null,
  "hf:robertbschuette": null,
+ "hf:rociourquijo": null,
  "hf:rodrigoflorencio": null,
  "hf:roneneldan": null,
  "hf:ropedia-ai": {
@@ -2779,6 +2853,7 @@
  "independent researcher in linguistics mumbai, india": null,
  "independent researcher, anaheim, california, usa": null,
  "independent researcher, brno, czech republic": null,
+ "independent researcher, department of uzbek literature, nukus state pedagogical institute, nukus, uzbekistan": null,
  "independent researcher, washington, dc, united states of america": null,
  "independent software developer and proprietary commercial intellectual property owner.": null,
  "indian institute of technology delhi": {
@@ -2847,6 +2922,11 @@
   "lat": 41.0204,
   "lng": 28.6873,
   "label": "İstanbul Esenyurt Üniversitesi"
+ },
+ "i̇zmir demokrasi üniversitesi": {
+  "lat": 38.3935,
+  "lng": 27.0736,
+  "label": "İzmir Demokrasi Üniversitesi"
  },
  "i̇zmir university of economics": {
   "lat": 38.3885,
@@ -3047,8 +3127,10 @@
   "lng": 8.4673,
   "label": "Mannheim"
  },
+ "master student of faculty of foreign philology,  university of applied and social science": null,
  "master student, school of postgraduate studies,linguistik (s2),  universitas pendidikan indonesia": null,
  "master student, study program linguistik (s2), universitas pendidikan indonesia": null,
+ "master's degree  student of faculty of foreign philology,  university of applied and social science": null,
  "master's student at termez  university of economics and service": null,
  "master's student, department of english philology asia international university, bukhara, uzbekistan": null,
  "master's student, department of foreign  language and literature chirchik state pedagogical university": null,
@@ -3066,6 +3148,7 @@
   "label": "Michigan Technological University"
  },
  "mila - université de montréal": null,
+ "military institute of information and communication technologies and communications head of the air defense department": null,
  "minderoo foundation": {
   "lat": -31.9757,
   "lng": 115.8219,
@@ -3113,6 +3196,16 @@
   "lng": 6.1834,
   "label": "Nancy"
  },
+ "nanjing university of aeronautics and astronautics": {
+  "lat": 32.0374,
+  "lng": 118.8154,
+  "label": "南京航空航天大学(明故宫校区)"
+ },
+ "nanjing university of chinese medicine": {
+  "lat": 32.103,
+  "lng": 118.9389,
+  "label": "南京中医药大学仙林校区"
+ },
  "nantes université": {
   "lat": 47.2455,
   "lng": -1.552,
@@ -3120,6 +3213,11 @@
  },
  "nanyang business school, nanyang technological university": null,
  "national institute for basic biology": null,
+ "national taiwan normal university": {
+  "lat": 25.0248,
+  "lng": 121.528,
+  "label": "臺灣師範大學(浦城街)"
+ },
  "national university of trujillo": {
   "lat": -8.1146,
   "lng": -79.0386,
@@ -3184,6 +3282,11 @@
   "lat": 47.9027,
   "lng": 1.9086,
   "label": "Orléans"
+ },
+ "otaru university of commerce": {
+  "lat": 43.1912,
+  "lng": 140.9795,
+  "label": "小樽商科大学"
  },
  "palacký university olomouc": null,
  "paris": {
@@ -3321,6 +3424,7 @@
   "lng": 106.7727,
   "label": "Saigon International University"
  },
+ "samarkand state institute of foreign languages, faculty of english philology and translation studies": null,
  "samsifl faculty of  english foreign language and literature specialization 2-year student": null,
  "san francisco": {
   "lat": 37.7879,
@@ -3345,6 +3449,7 @@
  "school of chinese language and literature, lanzhou university": null,
  "school of computer and network engineering, shanxi datong university, datong, shanxi, china": null,
  "school of electronic and computer engineering, peking university, shenzhen, china": null,
+ "scientific supervisor:": null,
  "scripps research institute": {
   "lat": 32.8985,
   "lng": -117.2429,
@@ -3381,6 +3486,11 @@
   "lat": 30.877,
   "lng": 121.9002,
   "label": "上海海事大学（临港校区）"
+ },
+ "shanghai, china": {
+  "lat": 31.2313,
+  "lng": 121.47,
+  "label": "Shanghaï"
  },
  "shenzhen": {
   "lat": 22.5446,
@@ -3491,6 +3601,7 @@
   "lng": 91.9045,
   "label": "Sylhet Engineering College"
  },
+ "systems engineering laboratory (lages), hassania school of public works (ehtp), casablanca, morocco": null,
  "széchenyi istván university": {
   "lat": 47.6942,
   "lng": 17.6274,
@@ -3543,6 +3654,16 @@
   "lat": 37.2397,
   "lng": 67.3122,
   "label": "Termiz davlat muhandislik va agrotexnalogiyalar universiteti"
+ },
+ "texas a&m university": {
+  "lat": 30.6109,
+  "lng": -96.3521,
+  "label": "Texas A&M University"
+ },
+ "the george washington university": {
+  "lat": 38.8995,
+  "lng": -77.0482,
+  "label": "The George Washington University"
  },
  "the hebrew university of jerusalem": null,
  "the second xiangya hospital, central south university": null,
@@ -3939,6 +4060,7 @@
   "lng": -117.8271,
   "label": "Oxford"
  },
+ "university of passau; university of ferrara": null,
  "university of pavia": {
   "lat": 45.1869,
   "lng": 9.1569,
@@ -4352,6 +4474,7 @@
  "wdn:atlantica": null,
  "wdn:atomic chat": null,
  "wdn:averica": null,
+ "wdn:axiomic labs": null,
  "wdn:axion": null,
  "wdn:ayai team organization": null,
  "wdn:baidu": {
@@ -4418,11 +4541,13 @@
  "wdn:codebucket solutions": null,
  "wdn:codepawl": null,
  "wdn:cognitive machine learning ens": null,
+ "wdn:cohere labs": null,
  "wdn:collinear ai": null,
  "wdn:comet": null,
  "wdn:comfy org": null,
  "wdn:common crawl foundation": null,
  "wdn:common pile": null,
+ "wdn:commonglot foundation": null,
  "wdn:conway": {
   "lat": 33.8381,
   "lng": -79.0561,
@@ -4538,6 +4663,7 @@
  "wdn:maxwell model": null,
  "wdn:memtensor": null,
  "wdn:meta llama": null,
+ "wdn:metacreation lab": null,
  "wdn:microsoft": {
   "lat": 47.6694,
   "lng": -122.1239,
@@ -4634,6 +4760,13 @@
  "wdn:rhasspy": null,
  "wdn:rifai": null,
  "wdn:ropedia": null,
+ "wdn:roundhouse": {
+  "lat": 51.5432,
+  "lng": -0.1519,
+  "city": "Roundhouse",
+  "region": "Royaume-Uni",
+  "geo_source": "Wikidata · Roundhouse"
+ },
  "wdn:sand ai": null,
  "wdn:sandflow": null,
  "wdn:scale ai": {
