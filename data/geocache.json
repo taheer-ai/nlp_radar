@@ -1,5 +1,7 @@
 {
+ "\"xavfsiz shahar\" tizimlarini rivojlantirish markazi axboorot xavfsizligi bo'lim boshlig'i.": null,
  "1st year master's student, linguistics, asian university of technologies": null,
+ "1st-year master's degree student asia international university": null,
  "9th-grade student at wisdom school": null,
  "@icra": {
   "lat": 41.9274,
@@ -68,6 +70,11 @@
   "lng": 4.8925,
   "label": "Amsterdam"
  },
+ "amsterdam, the netherlands": {
+  "lat": 52.3731,
+  "lng": 4.8925,
+  "label": "Amsterdam"
+ },
  "andijan state university, faculty of artificial intelligence and digital technologies associate professor of the department of computer engineering, ph.d.": null,
  "andijon davlat chet tillari instituti 2-bosqich talabasi, filologiya va tillarni o'qitish, nemis tili": null,
  "aniq va ijtimoiy fanlar universiteti": {
@@ -86,6 +93,7 @@
   "lng": -87.9786,
   "label": "Argonne National Laboratory"
  },
+ "arizona state university; institute for advanced study": null,
  "armenia": {
   "lat": 4.492,
   "lng": -75.7414,
@@ -227,6 +235,11 @@
   "label": "Binus University"
  },
  "biogipuzkoa health research institute": null,
+ "boku university": {
+  "lat": 48.2373,
+  "lng": 16.3327,
+  "label": "BOKU Wien, Türkenschanze"
+ },
  "bolzano/bozen, italy": {
   "lat": 46.499,
   "lng": 11.3121,
@@ -325,6 +338,7 @@
   "lng": 10.952,
   "label": "Hochschule für angewandte Wissenschaften Coburg"
  },
+ "college of biotechnology and bioengineering, zhejiang university of technology, hangzhou 310032, zhejiang, p. r. china": null,
  "college of civil aviation, nanjing university of aeronautics and astronautics": null,
  "college of computer engineering, university of technology-iraq, baghdad, iraq": null,
  "college of computer science & information systems, pacific states university, los angeles, ca, usa": null,
@@ -400,6 +414,11 @@
   "lng": 97.7453,
   "label": "Russie"
  },
+ "country:se": {
+  "lat": 59.675,
+  "lng": 14.5209,
+  "label": "Suède"
+ },
  "country:tn": {
   "lat": 33.8439,
   "lng": 9.4001,
@@ -432,6 +451,7 @@
  },
  "data science core, chiba university, chiba, japan": null,
  "data science core, chiba university, chiba, japan; soujoudata inc., tokyo, japan": null,
+ "data science lab, university of bern": null,
  "departamento de ingeniería en computación, universidad de magallanes": null,
  "department of applied chemistry and chemical engineering, university of rajshahi, rajshahi, bangladesh": null,
  "department of bioengineering, northeastern university, boston, ma 02115, usa": null,
@@ -623,6 +643,14 @@
   "location": "Aachen",
   "name": "Arne Peine"
  },
+ "gh:artem-kornilov-pro": {
+  "location": null,
+  "name": "Артемий"
+ },
+ "gh:aryan2006-singh": {
+  "location": null,
+  "name": "aryan2006-singh"
+ },
  "gh:banan1cee": {
   "location": "北京",
   "name": "高晨阳"
@@ -682,6 +710,10 @@
  "gh:cxcscmu": {
   "location": null,
   "name": "cxcscmu"
+ },
+ "gh:d3xvn": {
+  "location": "Amsterdam, The Netherlands",
+  "name": "Deven Joshi"
  },
  "gh:davimatosms": {
   "location": "SP",
@@ -932,6 +964,10 @@
   "location": null,
   "name": "Arvind Arya"
  },
+ "gh:nvlabs": {
+  "location": null,
+  "name": "NVIDIA Research Projects"
+ },
  "gh:oathbreaker-ai": {
   "location": "United States of America",
   "name": "Oathbreaker AI"
@@ -943,6 +979,10 @@
  "gh:omnijev": {
   "location": "Singapore",
   "name": "OmniJev"
+ },
+ "gh:openformosa": {
+  "location": "Taiwan",
+  "name": "OpenFormosa"
  },
  "gh:opensetlabs": {
   "location": null,
@@ -1091,6 +1131,10 @@
  "gh:titanshieldravine": {
   "location": null,
   "name": "titanshieldravine"
+ },
+ "gh:tobywang1996": {
+  "location": null,
+  "name": "Toby Wang "
  },
  "gh:tonephorepair": {
   "location": null,
@@ -1396,10 +1440,14 @@
  "hf:abraham42": null,
  "hf:abrahammg": null,
  "hf:abu-dju": null,
+ "hf:actava": {
+  "fullname": "ACTAVA"
+ },
  "hf:ad019el": null,
  "hf:adammabrouk25": null,
  "hf:adegier": null,
  "hf:adieyal": null,
+ "hf:adil3131": null,
  "hf:adithyanai": null,
  "hf:aeryx-ai": {
   "fullname": "Aeryx AI"
@@ -1431,6 +1479,7 @@
  "hf:akashpb13": null,
  "hf:akhaliq": null,
  "hf:akhilaaa3": null,
+ "hf:akhilvarsh": null,
  "hf:akhzam-775": null,
  "hf:akmalmanggala": null,
  "hf:akoksal": null,
@@ -1484,6 +1533,7 @@
  "hf:andrea86": null,
  "hf:andrewarkadie21": null,
  "hf:angais": null,
+ "hf:animaslabs": null,
  "hf:anirdari": null,
  "hf:ankush13r": null,
  "hf:anonlion1": null,
@@ -1572,6 +1622,9 @@
  "hf:bezzam": null,
  "hf:biblissima-textes": {
   "fullname": "Biblissima Textes"
+ },
+ "hf:bidirlm": {
+  "fullname": "BidirLM (Decoder To Encoder)"
  },
  "hf:bigcode": {
   "fullname": "BigCode"
@@ -1727,6 +1780,9 @@
  "hf:davidau": null,
  "hf:davidheineman": null,
  "hf:dealignai": null,
+ "hf:decagon-ai": {
+  "fullname": "Decagon"
+ },
  "hf:deepseek-ai": {
   "fullname": "DeepSeek"
  },
@@ -1737,6 +1793,7 @@
  "hf:dev-vinod": null,
  "hf:devilloots": null,
  "hf:dgurgurov": null,
+ "hf:dhikraa": null,
  "hf:dhyeye": null,
  "hf:dictionlabs": {
   "fullname": "Diction Labs"
@@ -1926,6 +1983,7 @@
  "hf:hf-audio": {
   "fullname": "Hugging Face for Audio"
  },
+ "hf:hikaridawn": null,
  "hf:hillal-titouh": null,
  "hf:himanshu9636": null,
  "hf:hinimdou": null,
@@ -2138,6 +2196,7 @@
  },
  "hf:lodrick-the-lafted": null,
  "hf:lopatnov": null,
+ "hf:lorneluo": null,
  "hf:loscrossos": null,
  "hf:lovartai": {
   "fullname": "Lovart AI"
@@ -2190,6 +2249,7 @@
  "hf:meituan-longcat": {
   "fullname": "LongCat"
  },
+ "hf:melissapan": null,
  "hf:memtensor": {
   "fullname": "MemTensor"
  },
@@ -2241,6 +2301,9 @@
  "hf:mlnomad": null,
  "hf:mlrs": {
   "fullname": "Maltese Language Resource Server"
+ },
+ "hf:mlsftwrs": {
+  "fullname": "ml.sftwrs"
  },
  "hf:mlx-community": {
   "fullname": "MLX Community"
@@ -2295,6 +2358,7 @@
  "hf:neuronix12314585": null,
  "hf:neweret": null,
  "hf:nicolassuez": null,
+ "hf:niconates": null,
  "hf:nlp-rise": {
   "fullname": "NLP @ RISE"
  },
@@ -2356,6 +2420,9 @@
  "hf:openvoiceos": {
   "fullname": "OpenVoiceOS"
  },
+ "hf:openwhispr": {
+  "fullname": "OpenWhispr"
+ },
  "hf:operateur": null,
  "hf:oracomputing": {
   "fullname": "Ora Computing"
@@ -2415,6 +2482,9 @@
   "fullname": "Platzi Community"
  },
  "hf:plutonupv": null,
+ "hf:polyai": {
+  "fullname": "PolyAI"
+ },
  "hf:polydata5": null,
  "hf:polystation": null,
  "hf:poseljacob": null,
@@ -2680,6 +2750,9 @@
  "hf:tremulo": null,
  "hf:trimux": null,
  "hf:tryambientai": null,
+ "hf:tryll": {
+  "fullname": "Tryll Engine Inc"
+ },
  "hf:tts-omnivoice": {
   "fullname": "tts-omnivoice"
  },
@@ -2917,6 +2990,11 @@
   "lat": 38.5811,
   "lng": 26.9634,
   "label": "İzmir Bakırçay Üniversitesi"
+ },
+ "izmir institute of technology": {
+  "lat": 38.3227,
+  "lng": 26.6377,
+  "label": "İzmir Yüksek Teknoloji Enstitüsü"
  },
  "i̇stanbul esenyurt üniversitesi": {
   "lat": 41.0204,
@@ -3425,6 +3503,7 @@
   "label": "Saigon International University"
  },
  "samarkand state institute of foreign languages, faculty of english philology and translation studies": null,
+ "samarkand state institute of foreign languages, faculty of english, 2nd year student majoring in foreign language and literature": null,
  "samsifl faculty of  english foreign language and literature specialization 2-year student": null,
  "san francisco": {
   "lat": 37.7879,
@@ -3569,6 +3648,7 @@
   "lng": 14.2353,
   "label": "Stazione zoologica Anton Dohrn"
  },
+ "student of samarkand state institute of foreign languages": null,
  "student of uzbekistan state university of world languages": null,
  "student, faculty of english philology №3, uzbekistan state world languages university tashkent, uzbekistan orcid: 0009-0000-0507-5667": null,
  "stuttgart": {
@@ -3617,6 +3697,11 @@
   "lat": 24.4855,
   "lng": 39.5428,
   "label": "جامعة طيبة"
+ },
+ "taiwan": {
+  "lat": 23.5983,
+  "lng": 120.8354,
+  "label": "Taïwan"
  },
  "tampere university": {
   "lat": 61.4947,
@@ -3830,6 +3915,7 @@
   "lng": -74.0649,
   "label": "Universidad de los Andes"
  },
+ "universidad del pais vasco/euskal herriko unibertsitatea": null,
  "universidad nacional del sur": {
   "lat": -38.6943,
   "lng": -62.2472,
@@ -4001,6 +4087,11 @@
   "lat": 47.69,
   "lng": 9.1883,
   "label": "Université de Constance"
+ },
+ "university of kurdistan hewler": {
+  "lat": 36.1434,
+  "lng": 44.017,
+  "label": "Library & Cultural Center of Erbil Polytechnic University"
  },
  "university of manchester": {
   "lat": 53.466,
@@ -4238,6 +4329,11 @@
   "label": "Uppsala"
  },
  "ut southwestern medical center": null,
+ "utrecht university": {
+  "lat": 52.0942,
+  "lng": 5.1212,
+  "label": "Hogeschool voor de Kunsten Utrecht"
+ },
  "uzbekistan": {
   "lat": 41.3237,
   "lng": 63.9528,
@@ -4441,6 +4537,7 @@
  "wdn:3dcodefactory": null,
  "wdn:3dcodeverse": null,
  "wdn:aavola": null,
+ "wdn:actava": null,
  "wdn:aeryx ai": null,
  "wdn:afrispeech": null,
  "wdn:ai at meta": null,
@@ -4487,6 +4584,7 @@
  "wdn:baobab tech": null,
  "wdn:basis": null,
  "wdn:biblissima textes": null,
+ "wdn:bidirlm decoder to encoder": null,
  "wdn:bigcode": null,
  "wdn:bineric ai": null,
  "wdn:black forest labs": {
@@ -4560,6 +4658,7 @@
  "wdn:data gouv community": null,
  "wdn:datapoint ai": null,
  "wdn:datoric": null,
+ "wdn:decagon": null,
  "wdn:deepseek": {
   "lat": 30.25,
   "lng": 120.1675,
@@ -4684,6 +4783,7 @@
  "wdn:minish": null,
  "wdn:minist re de l ia de la transformation num rique et de la r forme de l administration": null,
  "wdn:mistral": null,
+ "wdn:ml sftwrs": null,
  "wdn:mlx community": null,
  "wdn:molinx": null,
  "wdn:moonmath ai": null,
@@ -4725,6 +4825,7 @@
  "wdn:openindex": null,
  "wdn:openmoss": null,
  "wdn:openvoiceos": null,
+ "wdn:openwhispr": null,
  "wdn:ora computing": null,
  "wdn:orcarouter": null,
  "wdn:organisation participant 27": null,
@@ -4735,6 +4836,7 @@
  "wdn:pentesterflow": null,
  "wdn:phoonnx": null,
  "wdn:platzi community": null,
+ "wdn:polyai": null,
  "wdn:pozdnekov labs": null,
  "wdn:prism ml": null,
  "wdn:projecte aina": null,
@@ -4830,6 +4932,7 @@
  "wdn:tornadolabs": null,
  "wdn:translated": null,
  "wdn:trelis": null,
+ "wdn:tryll engine inc": null,
  "wdn:tts omnivoice": null,
  "wdn:turkunlp research group": null,
  "wdn:typica ai": null,
