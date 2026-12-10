@@ -137,6 +137,11 @@
   "lng": 134.755,
   "label": "Australie"
  },
+ "australian national university": {
+  "lat": -35.2813,
+  "lng": 149.1172,
+  "label": "Australian National University"
+ },
  "avature": {
   "lat": 40.4198,
   "lng": -3.6972,
@@ -205,6 +210,7 @@
   "lng": 75.0471,
   "label": "Bathinda"
  },
+ "bcmaterials, basque center for materials, applications and nanostructures; university of the basque country upv/ehu": null,
  "bellinzona": {
   "lat": 46.1921,
   "lng": 9.0206,
@@ -430,6 +436,11 @@
   "lng": 14.5209,
   "label": "Suède"
  },
+ "country:si": {
+  "lat": 46.1199,
+  "lng": 14.8153,
+  "label": "Slovénie"
+ },
  "country:tn": {
   "lat": 33.8439,
   "lng": 9.4001,
@@ -455,6 +466,11 @@
   "lng": 2.0756,
   "label": "CY Cergy Paris Université - Les Chênes"
  },
+ "córdoba, spain": {
+  "lat": 37.8846,
+  "lng": -4.776,
+  "label": "Cordoue"
+ },
  "dalhousie university": {
   "lat": 44.6362,
   "lng": -63.592,
@@ -468,6 +484,7 @@
  "department of bioengineering, northeastern university, boston, ma 02115, usa": null,
  "department of biomedical technologies, university of siena": null,
  "department of biotechnology, college of life sciences and biotechnology, korea university, seoul, republic of korea": null,
+ "department of chemical engineering, northeastern university, boston, ma, usa": null,
  "department of chemistry and biochemistry, university of california san diego": null,
  "department of civil and environmental engineering, monash university": null,
  "department of clinical laboratory, xianning central hospital, the first affiliated hospital of hubei university of science and technology, xianning 437100, pr china": null,
@@ -523,6 +540,7 @@
   "lng": 105.7852,
   "label": "Trường Đại học Điện lực"
  },
+ "english language teacher at alfraganus university, independent researcher at chirchik state pedagogical university": null,
  "english language teacher at school no. 1,  jondor district, bukhara region": null,
  "english language teacher, university of economics and pedagogy  (samarkand campus)": null,
  "european commission, joint research centre, ispra, italy": null,
@@ -590,6 +608,10 @@
   "lat": 51.1638,
   "lng": 10.4478,
   "label": "Allemagne"
+ },
+ "gh:51bodila": {
+  "location": null,
+  "name": "bodila"
  },
  "gh:aa1143": {
   "location": "shenzhen",
@@ -723,6 +745,10 @@
   "location": null,
   "name": "closure5573"
  },
+ "gh:codewithnitish01": {
+  "location": null,
+  "name": "codewithnitish01"
+ },
  "gh:cxcscmu": {
   "location": null,
   "name": "cxcscmu"
@@ -763,6 +789,10 @@
   "location": "São Paulo, Brazil",
   "name": "Elias Biondo"
  },
+ "gh:enwove": {
+  "location": null,
+  "name": "enwove"
+ },
  "gh:erkamyaman": {
   "location": "Istanbul 🇹🇷",
   "name": "erKam"
@@ -802,6 +832,10 @@
  "gh:haruhi764": {
   "location": "中國四川",
   "name": "Haruhi涼宮"
+ },
+ "gh:hazrat-ali9": {
+  "location": null,
+  "name": "Hazrat Ali"
  },
  "gh:hellduskaurora": {
   "location": "Yekaterinburg, Russia",
@@ -1015,6 +1049,10 @@
  "gh:outcrawlai": {
   "location": null,
   "name": "Outcrawl"
+ },
+ "gh:paxalabs": {
+  "location": null,
+  "name": "Paxa Labs"
  },
  "gh:pedromarinhodev": {
   "location": "Sweden",
@@ -2182,6 +2220,7 @@
  },
  "hf:kkrishnan90": null,
  "hf:kmerakeb": null,
+ "hf:kngcu": null,
  "hf:konstbet": null,
  "hf:koptev": null,
  "hf:kormo-vl": {
@@ -2242,6 +2281,7 @@
  "hf:lmaana": {
   "fullname": "Lmaana"
  },
+ "hf:loa-press": null,
  "hf:lodrick-the-lafted": null,
  "hf:lopatnov": null,
  "hf:lorneluo": null,
@@ -2409,6 +2449,9 @@
  "hf:nemya9066": null,
  "hf:neuronix12314585": null,
  "hf:neweret": null,
+ "hf:nex-agi": {
+  "fullname": "Nex AGI"
+ },
  "hf:nical21": null,
  "hf:nicolassuez": null,
  "hf:niconates": null,
@@ -2532,6 +2575,7 @@
  "hf:pisar": {
   "fullname": "Pozdnekov Labs"
  },
+ "hf:pixelnile-ai": null,
  "hf:platzi": {
   "fullname": "Platzi Community"
  },
@@ -2587,6 +2631,7 @@
  "hf:recursivesi": {
   "fullname": "Recursive Superintelligence, Inc."
  },
+ "hf:redenbacher": null,
  "hf:redhatai": {
   "fullname": "Red Hat AI"
  },
@@ -2603,6 +2648,9 @@
  "hf:rhasspy": {
   "fullname": "Rhasspy"
  },
+ "hf:rhizomeresearch": {
+  "fullname": "Rhizome Labs"
+ },
  "hf:richarderkhov": null,
  "hf:rifailabs": {
   "fullname": "rifai"
@@ -2616,6 +2664,7 @@
   "fullname": "Ropedia"
  },
  "hf:rosany": null,
+ "hf:rosen99": null,
  "hf:rozabel": null,
  "hf:rpgforgeai": null,
  "hf:rshoemake": null,
@@ -2627,6 +2676,9 @@
  "hf:s7d11": null,
  "hf:sadikulfahim247": null,
  "hf:saidutta69": null,
+ "hf:sairaph-official": {
+  "fullname": "Sairaph"
+ },
  "hf:salahuddin1234": null,
  "hf:salman-elhaddadi": null,
  "hf:salollaexperience": null,
@@ -2775,6 +2827,7 @@
   "fullname": "The Agentic Data Company"
  },
  "hf:theavenger": null,
+ "hf:theg4br": null,
  "hf:thejagstudio": null,
  "hf:theoracleguy": null,
  "hf:thinkingmachines": {
@@ -2833,6 +2886,7 @@
  "hf:uiafuqhfi": null,
  "hf:ukar": null,
  "hf:ukrbublik": null,
+ "hf:umairriaz321": null,
  "hf:umuteam": {
   "fullname": "UMUTeam"
  },
@@ -2938,6 +2992,8 @@
   "fullname": "Xylolabs Inc."
  },
  "hf:yama01tgt665": null,
+ "hf:yaracostas": null,
+ "hf:yipyany": null,
  "hf:yosef0h4": null,
  "hf:yrrhall": null,
  "hf:yuiti-ara": null,
@@ -2970,6 +3026,11 @@
   "lat": 22.3492,
   "lng": 114.1858,
   "label": "Hong Kong"
+ },
+ "hongik university": {
+  "lat": 37.5504,
+  "lng": 126.9254,
+  "label": "홍익대학교 서울캠퍼스"
  },
  "humboldt-universität zu berlin": {
   "lat": 52.5183,
@@ -3111,6 +3172,11 @@
   "lng": 32.6584,
   "label": "Karabük Üniversitesi"
  },
+ "kazusa dna research institute": {
+  "lat": 35.3298,
+  "lng": 139.9905,
+  "label": "かずさDNA研究所"
+ },
  "kennesaw state university": {
   "lat": 34.0383,
   "lng": -84.5831,
@@ -3126,6 +3192,11 @@
   "lat": 24.7571,
   "lng": 46.8572,
   "label": "KSAU-HS"
+ },
+ "king's college london": {
+  "lat": 51.5031,
+  "lng": -0.09,
+  "label": "Hodgkin Building"
  },
  "kokand university andijan branch. department of foreign languages., orcid: https://orcid.org/0009-0002-7273-0750": null,
  "korea electronics technology institute": null,
@@ -3176,6 +3247,7 @@
   "lng": 5.7919,
   "label": "Leuvarde"
  },
+ "leibniz institute for the german language": null,
  "leipzig university": {
   "lat": 51.3274,
   "lng": 12.3909,
@@ -3395,6 +3467,11 @@
   "lng": 5.6343,
   "label": "Pays-Bas"
  },
+ "new york university": {
+  "lat": 40.7292,
+  "lng": -73.995,
+  "label": "Université de New York"
+ },
  "new zealand institute of language, brain and behaviour": null,
  "nguyen tat thanh university": {
   "lat": 10.7611,
@@ -3454,6 +3531,11 @@
   "lat": 43.1912,
   "lng": 140.9795,
   "label": "小樽商科大学"
+ },
+ "pacific northwest national laboratory": {
+  "lat": 38.8851,
+  "lng": -77.0249,
+  "label": "PNNL - Washington, DC Office"
  },
  "palacký university olomouc": null,
  "paris": {
@@ -3519,6 +3601,11 @@
   "lat": 52.2159,
   "lng": 19.1344,
   "label": "Pologne"
+ },
+ "politecnico di milano": {
+  "lat": 45.0469,
+  "lng": 9.7031,
+  "label": "Politecnico Di Milano"
  },
  "politecnico di torino; eurecom": null,
  "pontifícia universidade católica do rio grande do sul (pucrs)": null,
@@ -3594,6 +3681,7 @@
   "lng": 106.7727,
   "label": "Saigon International University"
  },
+ "samarkand state institute of foreign languages 2nd-year student, faculty of foreign languages and literature": null,
  "samarkand state institute of foreign languages, faculty of english philology and translation studies": null,
  "samarkand state institute of foreign languages, faculty of english, 2nd year student majoring in foreign language and literature": null,
  "samsifl faculty of  english foreign language and literature specialization 2-year student": null,
@@ -3624,6 +3712,7 @@
  },
  "school of chinese language and literature, lanzhou university": null,
  "school of computer and network engineering, shanxi datong university, datong, shanxi, china": null,
+ "school of computer science, university of birmingham, uk": null,
  "school of electronic and computer engineering, peking university, shenzhen, china": null,
  "scientific supervisor:": null,
  "scripps research institute": {
@@ -3735,6 +3824,7 @@
   "lng": 80.045,
   "label": "SRM Institute of Science and Technology"
  },
+ "srødingr aps": null,
  "st petersburg university": {
   "lat": 59.9407,
   "lng": 30.2965,
@@ -3752,6 +3842,11 @@
   "lat": 48.7784,
   "lng": 9.18,
   "label": "Stuttgart"
+ },
+ "sunchon national university": {
+  "lat": 34.9682,
+  "lng": 127.4805,
+  "label": "국립순천대학교"
  },
  "sunnyvale, ca": {
   "lat": 37.3688,
@@ -4017,6 +4112,11 @@
   "lng": -74.0649,
   "label": "Universidad de los Andes"
  },
+ "universidad del norte": {
+  "lat": 11.0191,
+  "lng": -74.8508,
+  "label": "Universidad del Norte"
+ },
  "universidad del pais vasco/euskal herriko unibertsitatea": null,
  "universidad nacional del sur": {
   "lat": -38.6943,
@@ -4101,10 +4201,20 @@
   "lng": 2.1335,
   "label": "Universitat Ramon Llull"
  },
+ "universiti sains malaysia": {
+  "lat": 5.3574,
+  "lng": 100.3036,
+  "label": "Universiti Sains Malaysia"
+ },
  "university mohamed v (rabat)": {
   "lat": 34.0074,
   "lng": -6.838,
   "label": "Université Mohamed 5 Rabat"
+ },
+ "university of al-qadisiyah": {
+  "lat": 32.0024,
+  "lng": 44.8802,
+  "label": "جامعة القادسية"
  },
  "university of alicante": {
   "lat": 32.8609,
@@ -4168,6 +4278,11 @@
   "lat": 29.6412,
   "lng": -82.3562,
   "label": "University of Florida"
+ },
+ "university of freiburg": {
+  "lat": 48.007,
+  "lng": 7.8373,
+  "label": "Universitätsklinikum Freiburg"
  },
  "university of hassan ii casablanca": null,
  "university of helsinki": {
@@ -4916,6 +5031,7 @@
  "wdn:naija ai": null,
  "wdn:nanbeige llm lab": null,
  "wdn:nari labs": null,
+ "wdn:nex agi": null,
  "wdn:nlp ai korea university": null,
  "wdn:nlp rise": null,
  "wdn:nokkela ai": null,
@@ -4978,6 +5094,7 @@
   "geo_source": "Wikidata · Reson8"
  },
  "wdn:rhasspy": null,
+ "wdn:rhizome labs": null,
  "wdn:rifai": null,
  "wdn:ropedia": null,
  "wdn:roundhouse": {
@@ -4987,6 +5104,7 @@
   "region": "Royaume-Uni",
   "geo_source": "Wikidata · Roundhouse"
  },
+ "wdn:sairaph": null,
  "wdn:sand ai": null,
  "wdn:sandflow": null,
  "wdn:scale ai": {
@@ -5090,6 +5208,11 @@
   "lat": 40.767,
   "lng": -73.9547,
   "label": "Weill Cornell Medicine"
+ },
+ "witten/herdecke university": {
+  "lat": 51.4522,
+  "lng": 7.3571,
+  "label": "Universität Witten/Herdecke"
  },
  "worldly knowledge publishing centre": null,
  "wrocław university of science and technology": {
