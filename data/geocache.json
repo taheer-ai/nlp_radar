@@ -49,6 +49,7 @@
   "lng": 48.6793,
   "label": "Ahvaz"
  },
+ "aibiomed lab, taipei medical university, taipei, 110, taiwan": null,
  "aix-marseille": {
   "lat": 43.3056,
   "lng": 5.3786,
@@ -231,6 +232,11 @@
   "lng": 13.3951,
   "label": "Berlin"
  },
+ "berlin / helsinki": {
+  "lat": 60.2043,
+  "lng": 24.9739,
+  "label": "Berliininkatu"
+ },
  "bern": {
   "lat": 46.9485,
   "lng": 7.4522,
@@ -396,6 +402,11 @@
   "lng": 10.4478,
   "label": "Allemagne"
  },
+ "country:fi": {
+  "lat": 63.2468,
+  "lng": 25.9209,
+  "label": "Finlande"
+ },
  "country:fr": {
   "lat": 46.6034,
   "lng": 1.8883,
@@ -508,6 +519,7 @@
   "lng": 90.389,
   "label": "Dacca"
  },
+ "di ens, ens, psl university, cnrs, inria": null,
  "digital ether computing llc": null,
  "division of science, new york university abu dhabi, abu dhabi, united arab emirates": null,
  "doctor of philological sciences (dsc),         associate professor of uzbekistan state        \t\t\t\t\t\t\t      world languages university": null,
@@ -526,6 +538,11 @@
   "label": "Édimbourg"
  },
  "effat university": {
+  "lat": 21.4785,
+  "lng": 39.2114,
+  "label": "جامعة عفت"
+ },
+ "effat university, saudi arabia": {
   "lat": 21.4785,
   "lng": 39.2114,
   "label": "جامعة عفت"
@@ -604,6 +621,11 @@
  },
  "geoai alignment, inc.; kyungpook national university": null,
  "georgian national university seu": null,
+ "german centre for integrative biodiversity research": {
+  "lat": 51.3181,
+  "lng": 12.3958,
+  "label": "Deutsches Zentrum für integrative Biodiversitätsforschung (iDiv)"
+ },
  "germany": {
   "lat": 51.1638,
   "lng": 10.4478,
@@ -765,6 +787,10 @@
   "location": null,
   "name": "deemo0666"
  },
+ "gh:dicseek": {
+  "location": null,
+  "name": "DicSeek"
+ },
  "gh:dilrabonu": {
   "location": "Uzbekistan",
   "name": "Dilrabo Khidirova"
@@ -780,6 +806,10 @@
  "gh:dodaios": {
   "location": null,
   "name": "dodaios"
+ },
+ "gh:egotv": {
+  "location": null,
+  "name": "ego"
  },
  "gh:el4cteo": {
   "location": null,
@@ -1177,6 +1207,10 @@
  "gh:thetahealth": {
   "location": "United States of America",
   "name": "Theta Health"
+ },
+ "gh:thinkoffapp": {
+  "location": "Berlin / Helsinki",
+  "name": "Petrus Pennanen"
  },
  "gh:third-intelligence": {
   "location": null,
@@ -1613,6 +1647,7 @@
  "hf:andrea86": null,
  "hf:andrewarkadie21": null,
  "hf:angais": null,
+ "hf:aniketpawardesai": null,
  "hf:animaslabs": null,
  "hf:anirdari": null,
  "hf:ankush13r": null,
@@ -1709,6 +1744,9 @@
  },
  "hf:bigcode": {
   "fullname": "BigCode"
+ },
+ "hf:biglam": {
+  "fullname": "BigLAM: BigScience Libraries, Archives and Museums"
  },
  "hf:bineric": {
   "fullname": "Bineric AI"
@@ -2141,6 +2179,7 @@
  "hf:interhuman": {
   "fullname": "Interhuman"
  },
+ "hf:intissar123": null,
  "hf:iparramartin": null,
  "hf:irlab-udc": {
   "fullname": "Information Retrieval Lab @ University of A Coruña"
@@ -2153,6 +2192,7 @@
  "hf:ista-daslab": {
   "fullname": "IST Austria Distributed Algorithms and Systems Lab"
  },
+ "hf:isumiai": null,
  "hf:itgorn": null,
  "hf:itspeet": null,
  "hf:iukocha": null,
@@ -2194,6 +2234,7 @@
  "hf:jscreatorpro": {
   "fullname": "JSCreatorPro Pte. Ltd."
  },
+ "hf:jth01": null,
  "hf:ju-esperantisto": null,
  "hf:julienp79": null,
  "hf:justmeeandy": null,
@@ -2350,6 +2391,7 @@
  "hf:metacreation": {
   "fullname": "Metacreation Lab"
  },
+ "hf:mhmdkb": null,
  "hf:michsethowusu": null,
  "hf:microguy1": null,
  "hf:microsoft": {
@@ -2397,6 +2439,7 @@
   "fullname": "MLX Community"
  },
  "hf:mng-dev-ai": null,
+ "hf:moaffnoh": null,
  "hf:modrill": null,
  "hf:mohamedsaousaou": null,
  "hf:mohsaid": null,
@@ -2553,6 +2596,9 @@
  "hf:pakitaki": null,
  "hf:pakphum": null,
  "hf:panga-azazia": null,
+ "hf:parseh": {
+  "fullname": "parseh-io"
+ },
  "hf:patimweb": null,
  "hf:pauhmolins": null,
  "hf:pauhu": {
@@ -2724,6 +2770,7 @@
  "hf:sharifeh-fadaei": null,
  "hf:shashankholla3": null,
  "hf:shields": null,
+ "hf:shinmegamiboson": null,
  "hf:shoutmon": null,
  "hf:showlab": {
   "fullname": "Show Lab"
@@ -2750,6 +2797,9 @@
  "hf:smkrv": null,
  "hf:software-mansion": {
   "fullname": "Software Mansion AI Labs"
+ },
+ "hf:solfird": {
+  "fullname": "Solfird"
  },
  "hf:somanon": null,
  "hf:sonoale": null,
@@ -3227,6 +3277,11 @@
   "label": "الجامعة الأمريكية في الكويت"
  },
  "kuwait university; cairo university": null,
+ "kyoto, japan": {
+  "lat": 35.0116,
+  "lng": 135.7681,
+  "label": "Kyoto"
+ },
  "kyung hee university": {
   "lat": 37.5971,
   "lng": 127.052,
@@ -3917,6 +3972,11 @@
   "lng": 35.0225,
   "label": "הטכניון - מכון טכנולוגי לישראל"
  },
+ "technische informationsbibliothek (tib)": {
+  "lat": 52.3814,
+  "lng": 9.7201,
+  "label": "Technische Informationsbibliothek und Universitätsbibliothek Hannover"
+ },
  "technische universität berlin": {
   "lat": 52.511,
   "lng": 13.327,
@@ -4011,6 +4071,7 @@
   "lng": 0.6889,
   "label": "Tours"
  },
+ "transylvania university of brașov": null,
  "trinity college dublin": {
   "lat": 53.3437,
   "lng": -6.2544,
@@ -4301,6 +4362,11 @@
   "lng": -88.2233,
   "label": "University of Illinois Urbana-Champaign"
  },
+ "university of jeddah": {
+  "lat": 21.9033,
+  "lng": 39.2581,
+  "label": "جامعة جدة"
+ },
  "university of konstanz": {
   "lat": 47.69,
   "lng": 9.1883,
@@ -4423,6 +4489,7 @@
  },
  "university of the basque country (upv/ehu)": null,
  "university of the basque country (upv/ehu); universidad técnica particular de loja": null,
+ "university of the basque country, faculty of chemistry": null,
  "university of the thai chamber of commerce": null,
  "university of turku": {
   "lat": 60.4561,
@@ -4772,6 +4839,7 @@
  "wdn:ai at meta": null,
  "wdn:ai institute applied intelligence": null,
  "wdn:ai sage": null,
+ "wdn:ai4bharat": null,
  "wdn:aiox labs": null,
  "wdn:aleph alpha": {
   "lat": 49.4094,
@@ -4817,6 +4885,7 @@
  "wdn:biblissima textes": null,
  "wdn:bidirlm decoder to encoder": null,
  "wdn:bigcode": null,
+ "wdn:biglam bigscience libraries archives and museums": null,
  "wdn:bineric ai": null,
  "wdn:black forest labs": {
   "lat": 47.995,
@@ -5066,6 +5135,7 @@
  "wdn:orphera ai": null,
  "wdn:ovhai llm": null,
  "wdn:paddlepaddle": null,
+ "wdn:parseh io": null,
  "wdn:pauhu ai": null,
  "wdn:pentesterflow": null,
  "wdn:phoonnx": null,
@@ -5125,6 +5195,7 @@
  "wdn:small models for glam": null,
  "wdn:social and language technology lab": null,
  "wdn:software mansion ai labs": null,
+ "wdn:solfird": null,
  "wdn:sonojot": null,
  "wdn:speakleash spichlerz": null,
  "wdn:struan assembly llc": null,
@@ -5242,6 +5313,7 @@
   "lng": 120.7195,
   "label": "浙江大学（海宁校区）"
  },
+ "zju-uiuc institute, zhejiang university, haining, zhejiang 314400, china": null,
  "zug": {
   "lat": 47.1486,
   "lng": 8.5539,
