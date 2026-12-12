@@ -6,7 +6,159 @@
     <atom:link href="https://omnital.github.io/data/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Nouvelles ressources en traitement automatique des langues (arXiv, HAL, Hugging Face, GitHub, WikiCFP).</description>
     <language>fr</language>
-    <lastBuildDate>Fri, 11 Dec 2026 23:16:54 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 22:04:34 +0000</lastBuildDate>
+    <item>
+      <title>[Corpus] abosif/marianta-syrian-turkish-sample</title>
+      <link>https://huggingface.co/datasets/abosif/marianta-syrian-turkish-sample</link>
+      <guid isPermaLink="false">hf:datasets:abosif/marianta-syrian-turkish-sample</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description>Marianta Parallel – Emotional Syrian Arabic ↔ Turkish speech Two voices, one meaning. Dialect speech data by Marianta. Emotional, expressive speech: Syrian (North Levantine) Arabic paired with the matching Turkish line from the same scene…</description>
+    </item>
+    <item>
+      <title>[Model] NeuralCodecs/OmniVoice-ONNX</title>
+      <link>https://huggingface.co/NeuralCodecs/OmniVoice-ONNX</link>
+      <guid isPermaLink="false">hf:models:NeuralCodecs/OmniVoice-ONNX</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] miquel-t/F5-CaTTS-vocab-reconstructed</title>
+      <link>https://huggingface.co/miquel-t/F5-CaTTS-vocab-reconstructed</link>
+      <guid isPermaLink="false">hf:models:miquel-t/F5-CaTTS-vocab-reconstructed</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] AxonPod/voxalign-mms-300m</title>
+      <link>https://huggingface.co/AxonPod/voxalign-mms-300m</link>
+      <guid isPermaLink="false">hf:models:AxonPod/voxalign-mms-300m</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] nounou567/lingua-rag-e5-ar-ft</title>
+      <link>https://huggingface.co/nounou567/lingua-rag-e5-ar-ft</link>
+      <guid isPermaLink="false">hf:models:nounou567/lingua-rag-e5-ar-ft</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] nounou567/lingua-rag-e5-fr-ft</title>
+      <link>https://huggingface.co/nounou567/lingua-rag-e5-fr-ft</link>
+      <guid isPermaLink="false">hf:models:nounou567/lingua-rag-e5-fr-ft</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] cometadata/funding-extraction-inkling-2-mini-grpo-mixed-reward-multiformat-multilingual-ct1</title>
+      <link>https://huggingface.co/cometadata/funding-extraction-inkling-2-mini-grpo-mixed-reward-multiformat-multilingual-ct1</link>
+      <guid isPermaLink="false">hf:models:cometadata/funding-extraction-inkling-2-mini-grpo-mixed-reward-multiformat-multilingual-ct1</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] cometadata/funding-extraction-inkling-2-mini-grpo-mixed-reward-multiformat-multilingual-fast</title>
+      <link>https://huggingface.co/cometadata/funding-extraction-inkling-2-mini-grpo-mixed-reward-multiformat-multilingual-fast</link>
+      <guid isPermaLink="false">hf:models:cometadata/funding-extraction-inkling-2-mini-grpo-mixed-reward-multiformat-multilingual-fast</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] dilit/VoXtream3-MLX</title>
+      <link>https://huggingface.co/dilit/VoXtream3-MLX</link>
+      <guid isPermaLink="false">hf:models:dilit/VoXtream3-MLX</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] sairaph-official/whisper-tiny-9d0bc31</title>
+      <link>https://huggingface.co/sairaph-official/whisper-tiny-9d0bc31</link>
+      <guid isPermaLink="false">hf:models:sairaph-official/whisper-tiny-9d0bc31</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] andrzejmontano/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-mlx-8bit</title>
+      <link>https://huggingface.co/andrzejmontano/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-mlx-8bit</link>
+      <guid isPermaLink="false">hf:models:andrzejmontano/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-mlx-8bit</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] andrzejmontano/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-mlx-6bit</title>
+      <link>https://huggingface.co/andrzejmontano/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-mlx-6bit</link>
+      <guid isPermaLink="false">hf:models:andrzejmontano/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-mlx-6bit</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] andrzejmontano/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-mlx-4bit</title>
+      <link>https://huggingface.co/andrzejmontano/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-mlx-4bit</link>
+      <guid isPermaLink="false">hf:models:andrzejmontano/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-mlx-4bit</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] ChaouiKhalil/darija-arat5v2-summarizer</title>
+      <link>https://huggingface.co/ChaouiKhalil/darija-arat5v2-summarizer</link>
+      <guid isPermaLink="false">hf:models:ChaouiKhalil/darija-arat5v2-summarizer</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Tool] ChaouiKhalil/darija-summarizer</title>
+      <link>https://huggingface.co/spaces/ChaouiKhalil/darija-summarizer</link>
+      <guid isPermaLink="false">hf:spaces:ChaouiKhalil/darija-summarizer</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Tool] janaelessili/MasriNLP</title>
+      <link>https://github.com/janaelessili/MasriNLP</link>
+      <guid isPermaLink="false">gh:janaelessili/masrinlp</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>github</category>
+      <description>MasriNLP — Egyptian Arabic &amp; Franco Language Understanding System</description>
+    </item>
+    <item>
+      <title>[Tool] salahbekkari/smartcitygate</title>
+      <link>https://github.com/salahbekkari/smartcitygate</link>
+      <guid isPermaLink="false">gh:salahbekkari/smartcitygate</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>github</category>
+      <description>"Portail Smart City officiel de Tanger (tanger.ma) accessible en 5 langues (AR, Tifinagh, FR, EN, ES) et conforme WCAG 2.1 AAA. Il centralise les e-Services citoyens, le signalement urbain géolocalisé, les indicateurs IoT en temps réel,</description>
+    </item>
+    <item>
+      <title>[Tool] baendito/guardrail-bench-es</title>
+      <link>https://github.com/baendito/guardrail-bench-es</link>
+      <guid isPermaLink="false">gh:baendito/guardrail-bench-es</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>github</category>
+      <description>Public numbers on how content-moderation systems behave in Spanish: false positives &amp; negatives across domains and varieties (es-ES, LatAm, Spanglish, Catalan, Galician).</description>
+    </item>
+    <item>
+      <title>[Corpus] cmutesa2/halo-lowres-open-datasets-v6</title>
+      <link>https://huggingface.co/datasets/cmutesa2/halo-lowres-open-datasets-v6</link>
+      <guid isPermaLink="false">hf:datasets:cmutesa2/halo-lowres-open-datasets-v6</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description>Halo-LowRes Open Training Datasets v6 Created for the White Circle Halo Competition. This repository is the frozen training-data release behind the Vernacular submission to the Halo Competition (track: ft-gemma, model…</description>
+    </item>
     <item>
       <title>[Event] ParaCL 2027 : The First Workshop on Prosodic and Paralinguistic Understanding and Generation</title>
       <link>http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204815</link>
@@ -16,28 +168,36 @@
       <description>The First Workshop on Prosodic and Paralinguistic Understanding and Generation</description>
     </item>
     <item>
-      <title>[Paper] Right Answer, Wrong Register: Evaluating Frontier LLMs on Code-Switched Moroccan Darija</title>
-      <link>https://arxiv.org/abs/2612.15506</link>
-      <guid isPermaLink="false">arxiv:2612.15506</guid>
+      <title>[Opportunity] English to German (Switzerland) Review Lead for UI, Marketing &amp; Product Content</title>
+      <link>https://www.arbeitnow.ch/jobs/companies/welo-global/english-to-german-switzerland-review-lead-for-ui-marketing-product-content-zurich-switzerland-261542</link>
+      <guid isPermaLink="false">arbeitnow:english-to-german-switzerland-review-lead-for-ui-marketing-product-content-zurich-switzerland-261542</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>arxiv</category>
-      <description>Published benchmarks for Moroccan Arabic (Darija) evaluate large language models (LLMs) on clean, single-register input: a prompt written wholly in Darija, wholly in Modern Standard Arabic (MSA), or wholly in Latin-script Arabizi. Real…</description>
+      <category>arbeitnow</category>
+      <description>About Welo Global Welo Global is a leader in multilingual AI, technology, and content solutions serving over 2,000 clients in 300 languages. The company combines globally scaled multilingual infrastructure, including a network of over…</description>
     </item>
     <item>
-      <title>[Paper] Darija Transformer: A From-Scratch Transformer Encoder for Algerian Dialect Sentiment Classification</title>
-      <link>https://arxiv.org/abs/2612.15576</link>
-      <guid isPermaLink="false">arxiv:2612.15576</guid>
+      <title>[Opportunity] Software Engineering Manager - Search Relevance - Elasticsearch</title>
+      <link>https://www.arbeitnow.ch/jobs/companies/elastic/software-engineering-manager-search-relevance-elasticsearch-448623</link>
+      <guid isPermaLink="false">arbeitnow:software-engineering-manager-search-relevance-elasticsearch-448623</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>arxiv</category>
-      <description>Algerian Darija is a low-resource language for NLP: it has no standardized orthography and is written with a constant mix of Arabic script, French, and arabizi (Latin-script Arabic with digits standing in for letters), often within a…</description>
+      <category>arbeitnow</category>
+      <description>Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the…</description>
     </item>
     <item>
-      <title>[Corpus] DocSlurp/SlurpBench-2K</title>
-      <link>https://huggingface.co/datasets/DocSlurp/SlurpBench-2K</link>
-      <guid isPermaLink="false">hf:datasets:DocSlurp/SlurpBench-2K</guid>
+      <title>[Tool] Hossam-elsabbagh/masri-nlu-cross-script</title>
+      <link>https://github.com/Hossam-elsabbagh/masri-nlu-cross-script</link>
+      <guid isPermaLink="false">gh:hossam-elsabbagh/masri-nlu-cross-script</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description>SlurpBench-2K · Release candidate 1 2,141 distinct reference pages across 290 files. Measure how well document parsers preserve text, reading order, tables, charts and equations. All documents are synthetic and licensed under CC BY 4.0.…</description>
+      <category>github</category>
+      <description>Egyptian Arabic NLP for intent classification and slot filling across Arabic script, Arabizi, and Arabic-English code-switching, with transformer models, reproducible experiments, and evaluation.</description>
+    </item>
+    <item>
+      <title>[Tool] REDH0C/guardrail-bench-es</title>
+      <link>https://github.com/REDH0C/guardrail-bench-es</link>
+      <guid isPermaLink="false">gh:redh0c/guardrail-bench-es</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>github</category>
+      <description>Public numbers on how content-moderation systems behave in Spanish: false positives &amp; negatives across domains and varieties (es-ES, LatAm, Spanglish, Catalan, Galician).</description>
     </item>
     <item>
       <title>[Corpus] BSC-LT/pref_spain_multi_safety_hmm_ca</title>
@@ -48,6 +208,14 @@
       <description>BSC Catalan Red Teaming Preferences Dataset Summary This dataset contains 950 safety preference pairs from red-teaming conversations in Catalan. The Barcelona Supercomputing Center (BSC) annotation team wrote the user prompts and…</description>
     </item>
     <item>
+      <title>[Corpus] DocSlurp/SlurpBench-2K</title>
+      <link>https://huggingface.co/datasets/DocSlurp/SlurpBench-2K</link>
+      <guid isPermaLink="false">hf:datasets:DocSlurp/SlurpBench-2K</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description>SlurpBench-2K · Release candidate 1 2,141 distinct reference pages across 290 files. Measure how well document parsers preserve text, reading order, tables, charts and equations. All documents are synthetic and licensed under CC BY 4.0.…</description>
+    </item>
+    <item>
       <title>[Corpus] Helsinki-NLP/OpenSubtitles2024-paragraphs-devtest</title>
       <link>https://huggingface.co/datasets/Helsinki-NLP/OpenSubtitles2024-paragraphs-devtest</link>
       <guid isPermaLink="false">hf:datasets:Helsinki-NLP/OpenSubtitles2024-paragraphs-devtest</guid>
@@ -56,33 +224,25 @@
       <description>OpenSubtitles2024 paragraph-level dev and test sets Paragraph-level version of the OpenSubtitles2024 test and development sets (OpenSubtitles-devtest). The sentence alignments of each movie / series episode are grouped into longer aligned…</description>
     </item>
     <item>
-      <title>[Model] parseh/opus-mt-roa-en</title>
-      <link>https://huggingface.co/parseh/opus-mt-roa-en</link>
-      <guid isPermaLink="false">hf:models:parseh/opus-mt-roa-en</guid>
+      <title>[Model] 17slever17/Nemotron-3.5-ForcedAligner-Ultra-V2</title>
+      <link>https://huggingface.co/17slever17/Nemotron-3.5-ForcedAligner-Ultra-V2</link>
+      <guid isPermaLink="false">hf:models:17slever17/Nemotron-3.5-ForcedAligner-Ultra-V2</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>huggingface</category>
       <description></description>
     </item>
     <item>
-      <title>[Model] parseh/opus-mt-deu_eng_fra_por_spa-itc</title>
-      <link>https://huggingface.co/parseh/opus-mt-deu_eng_fra_por_spa-itc</link>
-      <guid isPermaLink="false">hf:models:parseh/opus-mt-deu_eng_fra_por_spa-itc</guid>
+      <title>[Model] BuilderHelm/Cadence-Masubi-V2-Multilingual-CoreML</title>
+      <link>https://huggingface.co/BuilderHelm/Cadence-Masubi-V2-Multilingual-CoreML</link>
+      <guid isPermaLink="false">hf:models:BuilderHelm/Cadence-Masubi-V2-Multilingual-CoreML</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>huggingface</category>
       <description></description>
     </item>
     <item>
-      <title>[Model] ghostwriter-app/whisper-tiny-gguf</title>
-      <link>https://huggingface.co/ghostwriter-app/whisper-tiny-gguf</link>
-      <guid isPermaLink="false">hf:models:ghostwriter-app/whisper-tiny-gguf</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] ghostwriter-app/whisper-large-v3-turbo-gguf</title>
-      <link>https://huggingface.co/ghostwriter-app/whisper-large-v3-turbo-gguf</link>
-      <guid isPermaLink="false">hf:models:ghostwriter-app/whisper-large-v3-turbo-gguf</guid>
+      <title>[Model] Emerald7664/sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8</title>
+      <link>https://huggingface.co/Emerald7664/sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8</link>
+      <guid isPermaLink="false">hf:models:Emerald7664/sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>huggingface</category>
       <description></description>
@@ -104,9 +264,41 @@
       <description></description>
     </item>
     <item>
-      <title>[Model] BuilderHelm/Cadence-Masubi-V2-Multilingual-CoreML</title>
-      <link>https://huggingface.co/BuilderHelm/Cadence-Masubi-V2-Multilingual-CoreML</link>
-      <guid isPermaLink="false">hf:models:BuilderHelm/Cadence-Masubi-V2-Multilingual-CoreML</guid>
+      <title>[Model] ghostwriter-app/whisper-large-v3-turbo-gguf</title>
+      <link>https://huggingface.co/ghostwriter-app/whisper-large-v3-turbo-gguf</link>
+      <guid isPermaLink="false">hf:models:ghostwriter-app/whisper-large-v3-turbo-gguf</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] ghostwriter-app/whisper-tiny-gguf</title>
+      <link>https://huggingface.co/ghostwriter-app/whisper-tiny-gguf</link>
+      <guid isPermaLink="false">hf:models:ghostwriter-app/whisper-tiny-gguf</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] intissar123/whisper-small-darija-ggml</title>
+      <link>https://huggingface.co/intissar123/whisper-small-darija-ggml</link>
+      <guid isPermaLink="false">hf:models:intissar123/whisper-small-darija-ggml</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] jth01/parakeet-ultra</title>
+      <link>https://huggingface.co/jth01/parakeet-ultra</link>
+      <guid isPermaLink="false">hf:models:jth01/parakeet-ultra</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] mhmdkb/whisper-large-v3-turbo-lebanese</title>
+      <link>https://huggingface.co/mhmdkb/whisper-large-v3-turbo-lebanese</link>
+      <guid isPermaLink="false">hf:models:mhmdkb/whisper-large-v3-turbo-lebanese</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>huggingface</category>
       <description></description>
@@ -115,6 +307,30 @@
       <title>[Model] niconates/Huihui-Mistral-Large-4-1T-A52B-abliterated-GGUF</title>
       <link>https://huggingface.co/niconates/Huihui-Mistral-Large-4-1T-A52B-abliterated-GGUF</link>
       <guid isPermaLink="false">hf:models:niconates/Huihui-Mistral-Large-4-1T-A52B-abliterated-GGUF</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] parseh/opus-mt-deu_eng_fra_por_spa-itc</title>
+      <link>https://huggingface.co/parseh/opus-mt-deu_eng_fra_por_spa-itc</link>
+      <guid isPermaLink="false">hf:models:parseh/opus-mt-deu_eng_fra_por_spa-itc</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] parseh/opus-mt-roa-en</title>
+      <link>https://huggingface.co/parseh/opus-mt-roa-en</link>
+      <guid isPermaLink="false">hf:models:parseh/opus-mt-roa-en</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] solfird/Solfird-Translate-EU-7A1B</title>
+      <link>https://huggingface.co/solfird/Solfird-Translate-EU-7A1B</link>
+      <guid isPermaLink="false">hf:models:solfird/Solfird-Translate-EU-7A1B</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>huggingface</category>
       <description></description>
@@ -136,105 +352,9 @@
       <description></description>
     </item>
     <item>
-      <title>[Model] solfird/Solfird-Translate-EU-7A1B</title>
-      <link>https://huggingface.co/solfird/Solfird-Translate-EU-7A1B</link>
-      <guid isPermaLink="false">hf:models:solfird/Solfird-Translate-EU-7A1B</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] jth01/parakeet-ultra</title>
-      <link>https://huggingface.co/jth01/parakeet-ultra</link>
-      <guid isPermaLink="false">hf:models:jth01/parakeet-ultra</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] 17slever17/Nemotron-3.5-ForcedAligner-Ultra-V2</title>
-      <link>https://huggingface.co/17slever17/Nemotron-3.5-ForcedAligner-Ultra-V2</link>
-      <guid isPermaLink="false">hf:models:17slever17/Nemotron-3.5-ForcedAligner-Ultra-V2</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Emerald7664/sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8</title>
-      <link>https://huggingface.co/Emerald7664/sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8</link>
-      <guid isPermaLink="false">hf:models:Emerald7664/sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] mhmdkb/whisper-large-v3-turbo-lebanese</title>
-      <link>https://huggingface.co/mhmdkb/whisper-large-v3-turbo-lebanese</link>
-      <guid isPermaLink="false">hf:models:mhmdkb/whisper-large-v3-turbo-lebanese</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] intissar123/whisper-small-darija-ggml</title>
-      <link>https://huggingface.co/intissar123/whisper-small-darija-ggml</link>
-      <guid isPermaLink="false">hf:models:intissar123/whisper-small-darija-ggml</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
       <title>[Tool] moaffnoh/darija-studio</title>
       <link>https://huggingface.co/spaces/moaffnoh/darija-studio</link>
       <guid isPermaLink="false">hf:spaces:moaffnoh/darija-studio</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Tool] REDH0C/guardrail-bench-es</title>
-      <link>https://github.com/REDH0C/guardrail-bench-es</link>
-      <guid isPermaLink="false">gh:redh0c/guardrail-bench-es</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>github</category>
-      <description>Public numbers on how content-moderation systems behave in Spanish: false positives &amp; negatives across domains and varieties (es-ES, LatAm, Spanglish, Catalan, Galician).</description>
-    </item>
-    <item>
-      <title>[Tool] Hossam-elsabbagh/masri-nlu-cross-script</title>
-      <link>https://github.com/Hossam-elsabbagh/masri-nlu-cross-script</link>
-      <guid isPermaLink="false">gh:hossam-elsabbagh/masri-nlu-cross-script</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>github</category>
-      <description>Egyptian Arabic NLP for intent classification and slot filling across Arabic script, Arabizi, and Arabic-English code-switching, with transformer models, reproducible experiments, and evaluation.</description>
-    </item>
-    <item>
-      <title>[Opportunity] English to German (Switzerland) Review Lead for UI, Marketing &amp; Product Content</title>
-      <link>https://www.arbeitnow.ch/jobs/companies/welo-global/english-to-german-switzerland-review-lead-for-ui-marketing-product-content-zurich-switzerland-261542</link>
-      <guid isPermaLink="false">arbeitnow:english-to-german-switzerland-review-lead-for-ui-marketing-product-content-zurich-switzerland-261542</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>arbeitnow</category>
-      <description>About Welo Global Welo Global is a leader in multilingual AI, technology, and content solutions serving over 2,000 clients in 300 languages. The company combines globally scaled multilingual infrastructure, including a network of over…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Software Engineering Manager - Search Relevance - Elasticsearch</title>
-      <link>https://www.arbeitnow.ch/jobs/companies/elastic/software-engineering-manager-search-relevance-elasticsearch-448623</link>
-      <guid isPermaLink="false">arbeitnow:software-engineering-manager-search-relevance-elasticsearch-448623</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>arbeitnow</category>
-      <description>Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale — unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the…</description>
-    </item>
-    <item>
-      <title>[Model] wa3dbk/tune-mt-alexandria-gemma4-31b</title>
-      <link>https://huggingface.co/wa3dbk/tune-mt-alexandria-gemma4-31b</link>
-      <guid isPermaLink="false">hf:models:wa3dbk/tune-mt-alexandria-gemma4-31b</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] wa3dbk/tune-mt-alexandria-gemma4-26b-a4b</title>
-      <link>https://huggingface.co/wa3dbk/tune-mt-alexandria-gemma4-26b-a4b</link>
-      <guid isPermaLink="false">hf:models:wa3dbk/tune-mt-alexandria-gemma4-26b-a4b</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>huggingface</category>
       <description></description>
@@ -248,9 +368,17 @@
       <description></description>
     </item>
     <item>
-      <title>[Model] minishlab/shimmer-multilingual</title>
-      <link>https://huggingface.co/minishlab/shimmer-multilingual</link>
-      <guid isPermaLink="false">hf:models:minishlab/shimmer-multilingual</guid>
+      <title>[Model] wa3dbk/tune-mt-alexandria-gemma4-26b-a4b</title>
+      <link>https://huggingface.co/wa3dbk/tune-mt-alexandria-gemma4-26b-a4b</link>
+      <guid isPermaLink="false">hf:models:wa3dbk/tune-mt-alexandria-gemma4-26b-a4b</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] wa3dbk/tune-mt-alexandria-gemma4-31b</title>
+      <link>https://huggingface.co/wa3dbk/tune-mt-alexandria-gemma4-31b</link>
+      <guid isPermaLink="false">hf:models:wa3dbk/tune-mt-alexandria-gemma4-31b</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>huggingface</category>
       <description></description>
@@ -259,6 +387,14 @@
       <title>[Model] DilWeb4Agency/dilweb-ai-local-v4-expert-darija</title>
       <link>https://huggingface.co/DilWeb4Agency/dilweb-ai-local-v4-expert-darija</link>
       <guid isPermaLink="false">hf:models:DilWeb4Agency/dilweb-ai-local-v4-expert-darija</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] minishlab/shimmer-multilingual</title>
+      <link>https://huggingface.co/minishlab/shimmer-multilingual</link>
+      <guid isPermaLink="false">hf:models:minishlab/shimmer-multilingual</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>huggingface</category>
       <description></description>
@@ -280,12 +416,20 @@
       <description></description>
     </item>
     <item>
+      <title>[Paper] Darija Transformer: A From-Scratch Transformer Encoder for Algerian Dialect Sentiment Classification</title>
+      <link>https://arxiv.org/abs/2612.15576</link>
+      <guid isPermaLink="false">arxiv:2612.15576</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Algerian Darija is a low-resource language for NLP: it has no standardized orthography and is written with a constant mix of Arabic script, French, and arabizi (Latin-script Arabic with digits standing in for letters), often within a…</description>
+    </item>
+    <item>
       <title>[Corpus] CommonGlot/udhr_plus</title>
       <link>https://huggingface.co/datasets/CommonGlot/udhr_plus</link>
       <guid isPermaLink="false">hf:datasets:CommonGlot/udhr_plus</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>huggingface</category>
-      <description>UDHR+ The most complete parallel text collection of the Universal Declaration of Human Rights (UDHR). 685 translations. 567 languages, 56 scripts. 531 translations from the Unicode UDHR collection (unicode.org/udhr). 66 translations from…</description>
+      <description>UDHR+ The most complete parallel text collection of the Universal Declaration of Human Rights (UDHR). 689 translations. 568 languages, 59 scripts. 531 translations from the Unicode UDHR collection (unicode.org/udhr). 66 translations from…</description>
     </item>
     <item>
       <title>[Model] davidheineman/r1-1.5b-teacher-catalan-number-mod</title>
@@ -294,6 +438,14 @@
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>huggingface</category>
       <description></description>
+    </item>
+    <item>
+      <title>[Paper] Right Answer, Wrong Register: Evaluating Frontier LLMs on Code-Switched Moroccan Darija</title>
+      <link>https://arxiv.org/abs/2612.15506</link>
+      <guid isPermaLink="false">arxiv:2612.15506</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Published benchmarks for Moroccan Arabic (Darija) evaluate large language models (LLMs) on clean, single-register input: a prompt written wholly in Darija, wholly in Modern Standard Arabic (MSA), or wholly in Latin-script Arabizi. Real…</description>
     </item>
     <item>
       <title>[Event] GAI 2027 : The Second International Summer School on Generative AI</title>
@@ -652,158 +804,6 @@
       <link>https://huggingface.co/olaverse/YellowMIST-Decoder-15M-EU</link>
       <guid isPermaLink="false">hf:models:olaverse/YellowMIST-Decoder-15M-EU</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] olaverse/YellowMIST-Decoder-15M-WA</title>
-      <link>https://huggingface.co/olaverse/YellowMIST-Decoder-15M-WA</link>
-      <guid isPermaLink="false">hf:models:olaverse/YellowMIST-Decoder-15M-WA</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Hillal-titouh/orpheus-kabyle-male-voice</title>
-      <link>https://huggingface.co/Hillal-titouh/orpheus-kabyle-male-voice</link>
-      <guid isPermaLink="false">hf:models:Hillal-titouh/orpheus-kabyle-male-voice</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Event] IberLEF 2027 : [IberLEF 2027] Second Call for Task Proposals</title>
-      <link>http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204804</link>
-      <guid isPermaLink="false">wikicfp:204804</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>wikicfp</category>
-      <description>[IberLEF 2027] Second Call for Task Proposals</description>
-    </item>
-    <item>
-      <title>[Corpus] AltaySec/altaybench</title>
-      <link>https://huggingface.co/datasets/AltaySec/altaybench</link>
-      <guid isPermaLink="false">hf:datasets:AltaySec/altaybench</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description>AltayBench Does your AI guardrail stop attacks, and how often does it block normal users? AltayBench measures both on about 100,000 realistic requests in 47 languages: chat messages, emails, tool results, retrieved documents and model…</description>
-    </item>
-    <item>
-      <title>[Corpus] apindex/public-tenders-samples</title>
-      <link>https://huggingface.co/datasets/apindex/public-tenders-samples</link>
-      <guid isPermaLink="false">hf:datasets:apindex/public-tenders-samples</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description>Apindex – Public tenders and contract awards (free samples) From free sample to full data These are free samples; the links below lead to the full data. Filtered queries, updated daily: public tenders and contracts API on Apify, or by…</description>
-    </item>
-    <item>
-      <title>[Corpus] nielskv/eu_debates</title>
-      <link>https://huggingface.co/datasets/nielskv/eu_debates</link>
-      <guid isPermaLink="false">hf:datasets:nielskv/eu_debates</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description>Dataset Description This dataset is a conversion of the original coastalcph/eu_debates dataset released by Chalkidis and Brandl (2024). The goal of this repository is to provide the same underlying data without a Python loading script, in…</description>
-    </item>
-    <item>
-      <title>[Corpus] tawkilt/MonoKab-1.0-open</title>
-      <link>https://huggingface.co/datasets/tawkilt/MonoKab-1.0-open</link>
-      <guid isPermaLink="false">hf:datasets:tawkilt/MonoKab-1.0-open</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Corpus] tawkilt/ParaKab-1.0-open</title>
-      <link>https://huggingface.co/datasets/tawkilt/ParaKab-1.0-open</link>
-      <guid isPermaLink="false">hf:datasets:tawkilt/ParaKab-1.0-open</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Corpus] vocabradar/VocabPhoneticMap</title>
-      <link>https://huggingface.co/datasets/vocabradar/VocabPhoneticMap</link>
-      <guid isPermaLink="false">hf:datasets:vocabradar/VocabPhoneticMap</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description>Pronunciation Maps / 43 语词频表注音映射 About VocabRadar This dataset is a VocabRadar project — the vocabulary radar. The VocabRadar browser extension marks up words you do not know yet while you watch videos or browse the web: definitions in…</description>
-    </item>
-    <item>
-      <title>[Model] 17slever17/translate-plamo-3-sub-0.8b</title>
-      <link>https://huggingface.co/17slever17/translate-plamo-3-sub-0.8b</link>
-      <guid isPermaLink="false">hf:models:17slever17/translate-plamo-3-sub-0.8b</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] 17slever17/translate-plamo-3-sub-0.8b-GGUF</title>
-      <link>https://huggingface.co/17slever17/translate-plamo-3-sub-0.8b-GGUF</link>
-      <guid isPermaLink="false">hf:models:17slever17/translate-plamo-3-sub-0.8b-GGUF</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] ExclusiveMoviesOfficial/xlm-roberta-base</title>
-      <link>https://huggingface.co/ExclusiveMoviesOfficial/xlm-roberta-base</link>
-      <guid isPermaLink="false">hf:models:ExclusiveMoviesOfficial/xlm-roberta-base</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Nical21/cat-s100p-hbm</title>
-      <link>https://huggingface.co/Nical21/cat-s100p-hbm</link>
-      <guid isPermaLink="false">hf:models:Nical21/cat-s100p-hbm</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] SAIN0/carbo-darija-1.7b</title>
-      <link>https://huggingface.co/SAIN0/carbo-darija-1.7b</link>
-      <guid isPermaLink="false">hf:models:SAIN0/carbo-darija-1.7b</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Transducens/nllb-1.3b-en-va</title>
-      <link>https://huggingface.co/Transducens/nllb-1.3b-en-va</link>
-      <guid isPermaLink="false">hf:models:Transducens/nllb-1.3b-en-va</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Transducens/nllb-1.3b-es-va</title>
-      <link>https://huggingface.co/Transducens/nllb-1.3b-es-va</link>
-      <guid isPermaLink="false">hf:models:Transducens/nllb-1.3b-es-va</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Transducens/nllb-3.3b-en-va</title>
-      <link>https://huggingface.co/Transducens/nllb-3.3b-en-va</link>
-      <guid isPermaLink="false">hf:models:Transducens/nllb-3.3b-en-va</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Transducens/nllb-3.3b-es-va</title>
-      <link>https://huggingface.co/Transducens/nllb-3.3b-es-va</link>
-      <guid isPermaLink="false">hf:models:Transducens/nllb-3.3b-es-va</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Transducens/nllb-600m-en-va</title>
-      <link>https://huggingface.co/Transducens/nllb-600m-en-va</link>
-      <guid isPermaLink="false">hf:models:Transducens/nllb-600m-en-va</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
       <category>huggingface</category>
       <description></description>
     </item>

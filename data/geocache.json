@@ -258,6 +258,7 @@
   "label": "Binus University"
  },
  "biogipuzkoa health research institute": null,
+ "biological data science lab, department of computer engineering, hacettepe university, ankara, turkey": null,
  "boku university": {
   "lat": 48.2373,
   "lng": 16.3327,
@@ -287,6 +288,7 @@
   "label": "Academia de Studii Economice"
  },
  "bukhara state universiti phd student": null,
+ "bukhara state university, field of study: philology and language teaching (russian language)": null,
  "bursa uludag university": {
   "lat": 40.239,
   "lng": 28.8698,
@@ -500,6 +502,7 @@
  "department of civil and environmental engineering, monash university": null,
  "department of clinical laboratory, xianning central hospital, the first affiliated hospital of hubei university of science and technology, xianning 437100, pr china": null,
  "department of computational linguistics, university of zurich": null,
+ "department of computer science, khmelnytskyi national university, ukraine": null,
  "department of data science, cheongju university, cheongju, republic of korea": null,
  "department of ecology, faculty of science, charles university, prague, czechia; institute of microbiology of the czech academy of sciences, prague, czechia": null,
  "department of education, university of oxford": null,
@@ -859,6 +862,10 @@
   "location": "Skopje, North Macedonia",
   "name": "Gilbert Fowler"
  },
+ "gh:gogoymh": {
+  "location": "Seoul, Korea",
+  "name": "Minhyeong Yu"
+ },
  "gh:haruhi764": {
   "location": "中國四川",
   "name": "Haruhi涼宮"
@@ -1151,6 +1158,10 @@
  "gh:shalini-2020": {
   "location": null,
   "name": "shalini-2020"
+ },
+ "gh:sherwinvishesh": {
+  "location": "San Francisco Bay Area, CA, US",
+  "name": "Sherwin Vishesh Jathanna"
  },
  "gh:shivensharma2006": {
   "location": null,
@@ -1545,6 +1556,9 @@
  "hf:abraham42": null,
  "hf:abrahammg": null,
  "hf:abu-dju": null,
+ "hf:ace-music": {
+  "fullname": "ACE Music"
+ },
  "hf:acerobotics": {
   "fullname": "ACE Robotics"
  },
@@ -1646,6 +1660,7 @@
  "hf:anas0079": null,
  "hf:andrea86": null,
  "hf:andrewarkadie21": null,
+ "hf:andrzejmontano": null,
  "hf:angais": null,
  "hf:aniketpawardesai": null,
  "hf:animaslabs": null,
@@ -1706,6 +1721,9 @@
  "hf:axion1-0": {
   "fullname": "Axion"
  },
+ "hf:axonpod": {
+  "fullname": "AxonPod"
+ },
  "hf:ayai2team": {
   "fullname": "AyAI_Team_Organization"
  },
@@ -1747,6 +1765,9 @@
  },
  "hf:biglam": {
   "fullname": "BigLAM: BigScience Libraries, Archives and Museums"
+ },
+ "hf:bilgem-ai": {
+  "fullname": "TÜBİTAK BİLGEM"
  },
  "hf:bineric": {
   "fullname": "Bineric AI"
@@ -1805,6 +1826,7 @@
  "hf:chaimandala": null,
  "hf:chandocchi": null,
  "hf:chao0524": null,
+ "hf:chaouikhalil": null,
  "hf:chatrlabs": {
   "fullname": "Chatr Labs"
  },
@@ -1921,6 +1943,7 @@
  "hf:digitaluz": {
   "fullname": "The Ministry of Digital Technologies of the Republic of Uzbekistan"
  },
+ "hf:dilit": null,
  "hf:dimq1": null,
  "hf:dionis79": null,
  "hf:djamelrb4": null,
@@ -2005,6 +2028,9 @@
  },
  "hf:forithmus": {
   "fullname": "forithmus"
+ },
+ "hf:foursquare": {
+  "fullname": "Foursquare Labs, Inc."
  },
  "hf:fpadovani": null,
  "hf:fpuentes": null,
@@ -2490,6 +2516,7 @@
  "hf:nasrellahkharroubi": null,
  "hf:neginb": null,
  "hf:nemya9066": null,
+ "hf:neuralcodecs": null,
  "hf:neuronix12314585": null,
  "hf:neweret": null,
  "hf:nex-agi": {
@@ -2512,6 +2539,7 @@
  },
  "hf:nordinb": null,
  "hf:nostraempire": null,
+ "hf:nounou567": null,
  "hf:nousresearch": {
   "fullname": "NousResearch"
  },
@@ -2935,6 +2963,7 @@
  },
  "hf:uiafuqhfi": null,
  "hf:ukar": null,
+ "hf:ukisai": null,
  "hf:ukrbublik": null,
  "hf:umairriaz321": null,
  "hf:umuteam": {
@@ -3072,6 +3101,11 @@
   "lng": 106.7166,
   "label": "Hô Chi Minh-Ville"
  },
+ "ho chi minh city university of technology and engineering": {
+  "lat": 10.8528,
+  "lng": 106.7726,
+  "label": "Trường Đại học Công nghệ Kỹ thuật Thành phố Hồ Chí Minh"
+ },
  "hong kong": {
   "lat": 22.3492,
   "lng": 114.1858,
@@ -3094,6 +3128,7 @@
   "lng": -2.008,
   "label": "Ikerbasque"
  },
+ "independent interdisciplinary researcher–scholar | founder, fair + d canon (india, 2025)": null,
  "independent researcher": null,
  "independent researcher in linguistics and translation studies": null,
  "independent researcher in linguistics mumbai, india": null,
@@ -3111,6 +3146,11 @@
   "lat": -6.8612,
   "lng": 107.5917,
   "label": "Universitas Pendidikan Indonesia"
+ },
+ "inner mongolia university": {
+  "lat": 40.7564,
+  "lng": 111.6802,
+  "label": "内蒙古大学玉泉校区"
  },
  "institució catalana de recerca i estudis avançats": null,
  "institut national polytechnique félix houphouët-boigny": {
@@ -3138,6 +3178,11 @@
   "lat": 22.4952,
   "lng": 91.7244,
   "label": "International Islamic University Chittagong"
+ },
+ "international islamic university, islamabad": {
+  "lat": 33.6636,
+  "lng": 73.0266,
+  "label": "بین الاقوامی اسلامی یونیورسٹی"
  },
  "ionian university": {
   "lat": 37.7659,
@@ -3221,6 +3266,11 @@
   "lat": 41.2073,
   "lng": 32.6584,
   "label": "Karabük Üniversitesi"
+ },
+ "karlsruhe institute of technology": {
+  "lat": 49.1019,
+  "lng": 8.4331,
+  "label": "Institut de technologie de Karlsruhe"
  },
  "kazusa dna research institute": {
   "lat": 35.3298,
@@ -3539,6 +3589,7 @@
   "label": "Nieuwegein"
  },
  "ningxia medical university, school of international education": null,
+ "nizomiy nomidagi o'zbekiston milliy  pedagogika universiteti, ingliz til  nazariyasi va metodikasi kafedrasi dotsent v.b.": null,
  "normandie": {
   "lat": 49.0678,
   "lng": 0.3139,
@@ -3736,6 +3787,11 @@
   "lng": 106.7727,
   "label": "Saigon International University"
  },
+ "sakarya university": {
+  "lat": 40.7421,
+  "lng": 30.331,
+  "label": "Sakarya Üniversitesi"
+ },
  "samarkand state institute of foreign languages 2nd-year student, faculty of foreign languages and literature": null,
  "samarkand state institute of foreign languages, faculty of english philology and translation studies": null,
  "samarkand state institute of foreign languages, faculty of english, 2nd year student majoring in foreign language and literature": null,
@@ -3744,6 +3800,11 @@
   "lat": 37.7879,
   "lng": -122.4075,
   "label": "San Francisco"
+ },
+ "san francisco bay area, ca, us": {
+  "lat": 37.7885,
+  "lng": -122.3558,
+  "label": "San Francisco Bay Area"
  },
  "san francisco, california, united states": {
   "lat": 37.7879,
@@ -3767,6 +3828,7 @@
  },
  "school of chinese language and literature, lanzhou university": null,
  "school of computer and network engineering, shanxi datong university, datong, shanxi, china": null,
+ "school of computer engineering, iran university of science and technology": null,
  "school of computer science, university of birmingham, uk": null,
  "school of electronic and computer engineering, peking university, shenzhen, china": null,
  "scientific supervisor:": null,
@@ -3781,6 +3843,7 @@
   "label": "Seattle"
  },
  "selçuk university, ilgın vocational school, department of computer technologies": null,
+ "senior lecturer of the department of biological chemistry, andijan state medical institute.": null,
  "senior lecturer, department of foreign languages philology, andijan state university, phd in philological sciences": null,
  "senior lecturer, uzbekistan state university  of physical education and sport": null,
  "senior teacher, department of applied  sciences of the english language no. 1,  english faculty no. 1, uzbekistan state world languages  university, tashkent, uzbekistan": null,
@@ -3791,6 +3854,11 @@
   "lat": 37.467,
   "lng": 126.9491,
   "label": "서울대학교"
+ },
+ "seoul, korea": {
+  "lat": 37.5667,
+  "lng": 126.9783,
+  "label": "Séoul"
  },
  "sepuluh nopember institute of technology": {
   "lat": -7.2827,
@@ -4832,6 +4900,7 @@
  "wdn:3dcodefactory": null,
  "wdn:3dcodeverse": null,
  "wdn:aavola": null,
+ "wdn:ace music": null,
  "wdn:ace robotics": null,
  "wdn:actava": null,
  "wdn:aeryx ai": null,
@@ -4872,6 +4941,7 @@
  "wdn:averica": null,
  "wdn:axiomic labs": null,
  "wdn:axion": null,
+ "wdn:axonpod": null,
  "wdn:ayai team organization": null,
  "wdn:baidu": {
   "lat": 39.904,
@@ -5212,6 +5282,7 @@
  "wdn:swinliq ai": null,
  "wdn:syntriq": null,
  "wdn:syzygy ai": null,
+ "wdn:t bi tak bi lgem": null,
  "wdn:tamarillo labs": null,
  "wdn:teamflaxia": null,
  "wdn:tencent": {
