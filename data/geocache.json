@@ -2,6 +2,7 @@
  "\"xavfsiz shahar\" tizimlarini rivojlantirish markazi axboorot xavfsizligi bo'lim boshlig'i.": null,
  "1st year master's student, linguistics, asian university of technologies": null,
  "1st-year master's degree student asia international university": null,
+ "4th-year student, department of english philology , turan international university namangan, uzbekistan": null,
  "9th-grade student at wisdom school": null,
  "@icra": {
   "lat": 41.9274,
@@ -274,6 +275,11 @@
   "lat": 44.8412,
   "lng": -0.58,
   "label": "Bordeaux"
+ },
+ "brac university": {
+  "lat": 23.7731,
+  "lng": 90.4245,
+  "label": "Brac university"
  },
  "british association of sport and exercise medicine": null,
  "broad institute of mit and harvard": null,
@@ -1741,6 +1747,9 @@
   "fullname": "BAIDU"
  },
  "hf:bakrianoo": null,
+ "hf:balidea-ai-lab": {
+  "fullname": "Balidea AI Lab"
+ },
  "hf:baobabtech": {
   "fullname": "Baobab Tech"
  },
@@ -1961,6 +1970,7 @@
  "hf:drishtisharma": null,
  "hf:drko999": null,
  "hf:dsa1": null,
+ "hf:dsffgfg456": null,
  "hf:ec5ug": null,
  "hf:edge0": {
   "fullname": "Edge0"
@@ -2117,6 +2127,9 @@
   "fullname": "HBB Community"
  },
  "hf:hbouqssi": null,
+ "hf:helmcode": {
+  "fullname": "Helmcode S.L"
+ },
  "hf:helsinki-nlp": {
   "fullname": "Helsinki-NLP Research Group"
  },
@@ -2534,6 +2547,9 @@
  },
  "hf:noeflandre": null,
  "hf:noerror": null,
+ "hf:nokeepai": {
+  "fullname": "nokeep AI"
+ },
  "hf:nokkela-ai": {
   "fullname": "Nokkela.AI"
  },
@@ -2559,6 +2575,7 @@
  "hf:olaverse": {
   "fullname": "Olaverse Lab"
  },
+ "hf:omohm": null,
  "hf:onashia": null,
  "hf:onemira": {
   "fullname": "onemira"
@@ -2587,6 +2604,9 @@
  "hf:openuncensored": null,
  "hf:openvoiceos": {
   "fullname": "OpenVoiceOS"
+ },
+ "hf:openvoiceos-model-exports": {
+  "fullname": "OpenVoiceOS Model Exports"
  },
  "hf:openwhispr": {
   "fullname": "OpenWhispr"
@@ -2646,9 +2666,13 @@
  },
  "hf:piccolastella": null,
  "hf:pilabs-dev": null,
+ "hf:pipit-ai": {
+  "fullname": "Pipit"
+ },
  "hf:pisar": {
   "fullname": "Pozdnekov Labs"
  },
+ "hf:pitcany": null,
  "hf:pixelnile-ai": null,
  "hf:platzi": {
   "fullname": "Platzi Community"
@@ -2768,6 +2792,9 @@
  },
  "hf:sandflow": {
   "fullname": "Sandflow"
+ },
+ "hf:sapiensinteticos": {
+  "fullname": "Sapiens Sinteticos"
  },
  "hf:savial": null,
  "hf:sc117": null,
@@ -2949,6 +2976,7 @@
  "hf:tts4all": {
   "fullname": "Text To Speech For All"
  },
+ "hf:tuann2k5": null,
  "hf:turkunlp": {
   "fullname": "TurkuNLP Research Group"
  },
@@ -3106,6 +3134,11 @@
   "lng": 106.7726,
   "label": "Trường Đại học Công nghệ Kỹ thuật Thành phố Hồ Chí Minh"
  },
+ "hochschule hannover": {
+  "lat": 52.3798,
+  "lng": 9.673,
+  "label": "Hochschule Hannover"
+ },
  "hong kong": {
   "lat": 22.3492,
   "lng": 114.1858,
@@ -3165,6 +3198,7 @@
  },
  "institute for chemical research, kyoto university, uji, kyoto 611-0011, japan": null,
  "institute for scientific interchange": null,
+ "institute of geology and geophysics, chinese academy of sciences": null,
  "institute of humanities, sungkyunkwan university": null,
  "institute of software systems of the national academy of sciences of ukraine": null,
  "instituto federal de educação, ciência e tecnologia do ceará": null,
@@ -3251,6 +3285,11 @@
   "label": "전북대학교 전주캠퍼스"
  },
  "jilin provincial key laboratory of hydrological monitoring and water security, northeast institute of geography and agroecology, chinese academy of sciences, changchun 130102, china": null,
+ "johns hopkins university": {
+  "lat": 39.3302,
+  "lng": -76.6219,
+  "label": "Johns Hopkins University"
+ },
  "jönköping university": {
   "lat": 57.778,
   "lng": 14.1621,
@@ -3505,6 +3544,7 @@
  },
  "mohamed i university": null,
  "mohammed v university in rabat": null,
+ "mpes, direction générale déléguée à la science, centre national de la recherche scientifique (cnrs)": null,
  "msida": {
   "lat": 35.8957,
   "lng": 14.4892,
@@ -3588,6 +3628,7 @@
   "lng": 5.0929,
   "label": "Nieuwegein"
  },
+ "ningbo medical center lihuili hospital": null,
  "ningxia medical university, school of international education": null,
  "nizomiy nomidagi o'zbekiston milliy  pedagogika universiteti, ingliz til  nazariyasi va metodikasi kafedrasi dotsent v.b.": null,
  "normandie": {
@@ -3829,6 +3870,7 @@
  "school of chinese language and literature, lanzhou university": null,
  "school of computer and network engineering, shanxi datong university, datong, shanxi, china": null,
  "school of computer engineering, iran university of science and technology": null,
+ "school of computer science and technology, beijing institute of technology, beijing, china": null,
  "school of computer science, university of birmingham, uk": null,
  "school of electronic and computer engineering, peking university, shenzhen, china": null,
  "scientific supervisor:": null,
@@ -4261,6 +4303,11 @@
   "lat": 40.4292,
   "lng": -3.713,
   "label": "Universidad Nebrija - Campus de Madrid-Princesa"
+ },
+ "universidad privada antenor orrego": {
+  "lat": -5.1682,
+  "lng": -80.6292,
+  "label": "Universidad Privada Antenor Orrego"
  },
  "universidad técnica estatal de quevedo": {
   "lat": -1.0845,
@@ -4950,6 +4997,7 @@
   "region": "République populaire de Chine",
   "geo_source": "Wikidata · Baidu"
  },
+ "wdn:balidea ai lab": null,
  "wdn:baobab tech": null,
  "wdn:basis": null,
  "wdn:biblissima textes": null,
@@ -5073,6 +5121,7 @@
  "wdn:harness hub": null,
  "wdn:hausanlp": null,
  "wdn:hbb community": null,
+ "wdn:helmcode s l": null,
  "wdn:helsinki nlp research group": null,
  "wdn:herald": null,
  "wdn:hitz zentroa": {
@@ -5173,6 +5222,7 @@
  "wdn:nex agi": null,
  "wdn:nlp ai korea university": null,
  "wdn:nlp rise": null,
+ "wdn:nokeep ai": null,
  "wdn:nokkela ai": null,
  "wdn:nousresearch": null,
  "wdn:nvidia": {
@@ -5198,6 +5248,7 @@
  "wdn:openindex": null,
  "wdn:openmoss": null,
  "wdn:openvoiceos": null,
+ "wdn:openvoiceos model exports": null,
  "wdn:openwhispr": null,
  "wdn:ora computing": null,
  "wdn:orcarouter": null,
@@ -5209,6 +5260,7 @@
  "wdn:pauhu ai": null,
  "wdn:pentesterflow": null,
  "wdn:phoonnx": null,
+ "wdn:pipit": null,
  "wdn:platzi community": null,
  "wdn:polyai": null,
  "wdn:pozdnekov labs": null,
