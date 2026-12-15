@@ -300,6 +300,11 @@
   "lng": 28.8698,
   "label": "Bursa Uludağ Üniversitesi"
  },
+ "bursa uludağ üni̇versi̇tesi̇": {
+  "lat": 40.239,
+  "lng": 28.8698,
+  "label": "Bursa Uludağ Üniversitesi"
+ },
  "cambridge, ma": {
   "lat": 42.3656,
   "lng": -71.104,
@@ -510,6 +515,7 @@
  "department of computational linguistics, university of zurich": null,
  "department of computer science, khmelnytskyi national university, ukraine": null,
  "department of data science, cheongju university, cheongju, republic of korea": null,
+ "department of diagnostic and interventional radiology, lausanne university hospital and university of lausanne, lausanne, switzerland": null,
  "department of ecology, faculty of science, charles university, prague, czechia; institute of microbiology of the czech academy of sciences, prague, czechia": null,
  "department of education, university of oxford": null,
  "department of language teaching in medicine,  andijan branch of kokand university, uzbekistan": null,
@@ -570,6 +576,7 @@
  "english language teacher at school no. 1,  jondor district, bukhara region": null,
  "english language teacher, university of economics and pedagogy  (samarkand campus)": null,
  "european commission, joint research centre, ispra, italy": null,
+ "european molecular biology laboratory, european bioinformatics institute (embl-ebi), wellcome genome campus, hinxton, cambridge, cb10 1sd, uk": null,
  "euskal herriko unibertsitatea": {
   "lat": 43.3092,
   "lng": -2.0108,
@@ -772,6 +779,10 @@
   "location": null,
   "name": "chengqing198-lang"
  },
+ "gh:clipy-recorder": {
+  "location": null,
+  "name": "Clipy"
+ },
  "gh:closure5573": {
   "location": null,
   "name": "closure5573"
@@ -871,6 +882,10 @@
  "gh:gogoymh": {
   "location": "Seoul, Korea",
   "name": "Minhyeong Yu"
+ },
+ "gh:gradiated": {
+  "location": null,
+  "name": "Gradiated"
  },
  "gh:haruhi764": {
   "location": "中國四川",
@@ -1201,6 +1216,10 @@
   "location": null,
   "name": "StaysUp"
  },
+ "gh:superj0107": {
+  "location": null,
+  "name": "Aatrox"
+ },
  "gh:suyashkumar05": {
   "location": null,
   "name": "suyashkumar05"
@@ -1252,6 +1271,10 @@
  "gh:tobywang1996": {
   "location": null,
   "name": "Toby Wang "
+ },
+ "gh:tokayye": {
+  "location": null,
+  "name": "Tokay_"
  },
  "gh:tonephorepair": {
   "location": null,
@@ -1332,6 +1355,10 @@
  "gh:vortexhostfeel": {
   "location": null,
   "name": "vortexhostfeel"
+ },
+ "gh:voxnexusai": {
+  "location": null,
+  "name": "VoxNexusAI"
  },
  "gh:w01fb0ss": {
   "location": null,
@@ -1577,6 +1604,7 @@
  "hf:adieyal": null,
  "hf:adil3131": null,
  "hf:adithyanai": null,
+ "hf:adnaneahr": null,
  "hf:aeryx-ai": {
   "fullname": "Aeryx AI"
  },
@@ -1815,6 +1843,7 @@
  "hf:cactus-compute": {
   "fullname": "Cactus Compute, Inc."
  },
+ "hf:cagataydev": null,
  "hf:cais": {
   "fullname": "Center for AI Safety"
  },
@@ -1977,6 +2006,9 @@
  },
  "hf:edvv1n": null,
  "hf:egekocabas": null,
+ "hf:ego-ai": {
+  "fullname": "ego"
+ },
  "hf:eidora": {
   "fullname": "eidora.org"
  },
@@ -2108,6 +2140,7 @@
  "hf:hailun-core": null,
  "hf:haitam03": null,
  "hf:hajili": null,
+ "hf:half-a-revolution": null,
  "hf:hammedalmodel": null,
  "hf:hamzaweb3": null,
  "hf:handy-computer": {
@@ -2188,6 +2221,7 @@
  "hf:ibrahimizem": null,
  "hf:icaruana": null,
  "hf:idavidrein": null,
+ "hf:idrisdrias": null,
  "hf:ifm": {
   "fullname": "Institute of Foundation Models"
  },
@@ -2621,11 +2655,13 @@
  "hf:organisation-participant-27": {
   "fullname": "organisation-participant-27"
  },
+ "hf:orozaboza": null,
  "hf:orpheraai": {
   "fullname": "Orphera AI"
  },
  "hf:os-software": null,
  "hf:otavio-lemos": null,
+ "hf:otemiz": null,
  "hf:oumayma03": null,
  "hf:oussamamaat": null,
  "hf:ovhaillm": {
@@ -2710,6 +2746,9 @@
   "fullname": "Qwen"
  },
  "hf:r3v01t": null,
+ "hf:racai": {
+  "fullname": "Research Institute for Artificial Intelligence “Mihai Drăgănescu”"
+ },
  "hf:radixark": {
   "fullname": "RadixArk"
  },
@@ -2866,6 +2905,9 @@
  },
  "hf:st192011": null,
  "hf:steja": null,
+ "hf:strangelab": {
+  "fullname": "Strange Lab"
+ },
  "hf:strata-engine": null,
  "hf:straylight-dev": null,
  "hf:struan-assembly": {
@@ -3027,6 +3069,7 @@
  },
  "hf:vimal082": null,
  "hf:vinyeh": null,
+ "hf:vip4ul4": null,
  "hf:vittoriosotgiu": null,
  "hf:vnahata": null,
  "hf:voiceforever": {
@@ -3295,6 +3338,11 @@
   "lng": 14.1621,
   "label": "Högskolan i Jönköping"
  },
+ "kaist": {
+  "lat": 36.3703,
+  "lng": 127.362,
+  "label": "한국과학기술원"
+ },
  "kanazawa seiryo university": null,
  "kangwon national university": {
   "lat": 37.8673,
@@ -3542,6 +3590,7 @@
   "lng": -88.7943,
   "label": "Mississippi State University"
  },
+ "mit critical data": null,
  "mohamed i university": null,
  "mohammed v university in rabat": null,
  "mpes, direction générale déléguée à la science, centre national de la recherche scientifique (cnrs)": null,
@@ -3607,6 +3656,7 @@
   "lng": -79.0386,
   "label": "Universidad Nacional de Trujillo"
  },
+ "natural language processing and knowledge discovery research group, faculty of information technology, ton duc thang university, ho chi minh city, vietnam": null,
  "netherlands": {
   "lat": 52.2435,
   "lng": 5.6343,
@@ -3761,6 +3811,11 @@
   "lng": -8.6103,
   "label": "Porto"
  },
+ "poznań university of technology": {
+  "lat": 52.4016,
+  "lng": 16.9514,
+  "label": "Kampus Piotrowo PP"
+ },
  "prague": {
   "lat": 50.0875,
   "lng": 14.4213,
@@ -3787,6 +3842,11 @@
   "lat": 18.8333,
   "lng": -98.0,
   "label": "Puebla"
+ },
+ "pusan national university": {
+  "lat": 35.2343,
+  "lng": 129.0784,
+  "label": "부산대학교"
  },
  "quantum aleph algorithms institute": null,
  "range cattle research and education center, institute of food and agricultural sciences, university of florida": null,
@@ -3832,6 +3892,11 @@
   "lat": 40.7421,
   "lng": 30.331,
   "label": "Sakarya Üniversitesi"
+ },
+ "samarkand state institute of foreign languages": {
+  "lat": 39.6522,
+  "lng": 66.9634,
+  "label": "Samarqand davlat chet tillari instituti"
  },
  "samarkand state institute of foreign languages 2nd-year student, faculty of foreign languages and literature": null,
  "samarkand state institute of foreign languages, faculty of english philology and translation studies": null,
@@ -3886,6 +3951,7 @@
  },
  "selçuk university, ilgın vocational school, department of computer technologies": null,
  "senior lecturer of the department of biological chemistry, andijan state medical institute.": null,
+ "senior lecturer, department of \"exact and technical sciences\", angren university, independent researcher, chirchik state pedagogical university": null,
  "senior lecturer, department of foreign languages philology, andijan state university, phd in philological sciences": null,
  "senior lecturer, uzbekistan state university  of physical education and sport": null,
  "senior teacher, department of applied  sciences of the english language no. 1,  english faculty no. 1, uzbekistan state world languages  university, tashkent, uzbekistan": null,
@@ -4278,6 +4344,11 @@
   "lng": -103.4293,
   "label": "Universidad de La Laguna"
  },
+ "universidad de la rioja": {
+  "lat": 42.4648,
+  "lng": -2.4264,
+  "label": "Universidad de La Rioja"
+ },
  "universidad de los andes": {
   "lat": 4.6014,
   "lng": -74.0649,
@@ -4289,6 +4360,11 @@
   "label": "Universidad del Norte"
  },
  "universidad del pais vasco/euskal herriko unibertsitatea": null,
+ "universidad nacional de educación a distancia": {
+  "lat": 19.4291,
+  "lng": -99.1581,
+  "label": "Universidad Nacional de Educación a Distancia"
+ },
  "universidad nacional del sur": {
   "lat": -38.6943,
   "lng": -62.2472,
@@ -4329,6 +4405,7 @@
   "lng": -46.7126,
   "label": "Universidade de São Paulo (Portaria 1)"
  },
+ "universidade do porto faculdade de letras": null,
  "universidade estadual de campinas (unicamp)": null,
  "universidade federal de pernambuco": {
   "lat": -8.0524,
@@ -4355,6 +4432,11 @@
   "lat": -6.1948,
   "lng": 106.8782,
   "label": "Universitas Negeri Jakarta"
+ },
+ "universitas pendidikan ganesha": {
+  "lat": -8.1189,
+  "lng": 115.0884,
+  "label": "Universitas Pendidikan Ganesha"
  },
  "universitat de valència": {
   "lat": 39.4605,
@@ -4556,6 +4638,11 @@
   "lng": 9.1569,
   "label": "Università degli Studi di Pavia"
  },
+ "university of potsdam, germany": {
+  "lat": 52.389,
+  "lng": 13.1176,
+  "label": "German University of Digital Science"
+ },
  "university of puerto rico-mayaguez": {
   "lat": 18.2138,
   "lng": -67.1426,
@@ -4576,6 +4663,11 @@
   "lat": 32.0728,
   "lng": 72.6842,
   "label": "University of Sargodha"
+ },
+ "university of somalia": {
+  "lat": 2.0459,
+  "lng": 45.327,
+  "label": "University Of Somalia"
  },
  "university of southern california": {
   "lat": 34.0219,
@@ -5089,6 +5181,7 @@
  "wdn:doxi ai": null,
  "wdn:dreambel tech": null,
  "wdn:edge0": null,
+ "wdn:ego": null,
  "wdn:eidora org": null,
  "wdn:elejoai": null,
  "wdn:empiriolabs ai": null,
@@ -5278,6 +5371,7 @@
  "wdn:recursive superintelligence inc": null,
  "wdn:red hat ai": null,
  "wdn:reflection": null,
+ "wdn:research institute for artificial intelligence mihai dr g nescu": null,
  "wdn:reson8": {
   "lat": 45.7364,
   "lng": 4.7636,
@@ -5320,6 +5414,7 @@
  "wdn:solfird": null,
  "wdn:sonojot": null,
  "wdn:speakleash spichlerz": null,
+ "wdn:strange lab": null,
  "wdn:struan assembly llc": null,
  "wdn:sunbird ai": {
   "lat": 35.5311,
