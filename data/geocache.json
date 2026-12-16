@@ -292,6 +292,11 @@
   "lng": -0.58,
   "label": "Bordeaux"
  },
+ "bordeaux 3": {
+  "lat": 44.8499,
+  "lng": -0.6146,
+  "label": "Bordeaux-3"
+ },
  "brac university": {
   "lat": 23.7731,
   "lng": 90.4245,
@@ -311,6 +316,11 @@
  },
  "bukhara state universiti phd student": null,
  "bukhara state university, field of study: philology and language teaching (russian language)": null,
+ "bukidnon state university": {
+  "lat": 8.3011,
+  "lng": 125.0091,
+  "label": "Bukidnon State University"
+ },
  "bursa uludag university": {
   "lat": 40.239,
   "lng": 28.8698,
@@ -335,6 +345,11 @@
   "lat": 25.3159,
   "lng": 51.439,
   "label": "Carnegie Mellon University in Qatar"
+ },
+ "central china normal university": {
+  "lat": 30.5204,
+  "lng": 114.3563,
+  "label": "华中师范大学"
  },
  "centre for ai and big data, namal university, mianwali, pakistan; department of electrical engineering, namal university, mianwali, pakistan": null,
  "centre for social data science, university of helsinki": null,
@@ -437,6 +452,11 @@
   "lng": 10.4478,
   "label": "Allemagne"
  },
+ "country:dz": {
+  "lat": 28.0,
+  "lng": 3.0,
+  "label": "Algérie"
+ },
  "country:fi": {
   "lat": 63.2468,
   "lng": 25.9209,
@@ -446,6 +466,11 @@
   "lat": 46.6034,
   "lng": 1.8883,
   "label": "France"
+ },
+ "country:gb": {
+  "lat": 54.7024,
+  "lng": -3.2766,
+  "label": "Royaume-Uni"
  },
  "country:in": {
   "lat": 22.3511,
@@ -627,6 +652,7 @@
  "first-year master's student, faculty of philology,  specialization in uzbek language and literature": null,
  "first-year student,english filology faculty of uzbekistan  state world languages university": null,
  "flux-frontiers": null,
+ "forth institute of molecular biology and biotechnology": null,
  "france": {
   "lat": 46.6034,
   "lng": 1.8883,
@@ -1082,6 +1108,10 @@
  "gh:milkteatw1": {
   "location": null,
   "name": "milkteatw1"
+ },
+ "gh:mirabase": {
+  "location": null,
+  "name": "mirabase"
  },
  "gh:miri-labs": {
   "location": null,
@@ -1595,6 +1625,11 @@
   "lng": 38.8204,
   "label": "Harran Üniversitesi Eyyübiye Kampüsü"
  },
+ "hatfield": {
+  "lat": 51.7635,
+  "lng": -0.2259,
+  "label": "Hatfield"
+ },
  "hec montréal": {
   "lat": 45.5028,
   "lng": -73.5646,
@@ -1829,6 +1864,7 @@
  "hf:balidea-ai-lab": {
   "fullname": "Balidea AI Lab"
  },
+ "hf:banyohavlusu23": null,
  "hf:baobabtech": {
   "fullname": "Baobab Tech"
  },
@@ -2053,6 +2089,7 @@
  "hf:drko999": null,
  "hf:dsa1": null,
  "hf:dsffgfg456": null,
+ "hf:ducha2": null,
  "hf:dyfcalid": null,
  "hf:ec5ug": null,
  "hf:edge0": {
@@ -2089,6 +2126,9 @@
  },
  "hf:erenyeager-1": null,
  "hf:eripsa": null,
+ "hf:ernie-research": {
+  "fullname": "ernie-research"
+ },
  "hf:esdx10": null,
  "hf:espnet": {
   "fullname": "ESPnet"
@@ -2340,6 +2380,7 @@
  "hf:janavivekariya": null,
  "hf:javierbits": null,
  "hf:jbmkmbrlb": null,
+ "hf:jekunz": null,
  "hf:jeremy939494": null,
  "hf:jgalego": null,
  "hf:jhu-clsp": {
@@ -2462,6 +2503,9 @@
  "hf:lovartai": {
   "fullname": "Lovart AI"
  },
+ "hf:loyalai": {
+  "fullname": "Loyal.ai"
+ },
  "hf:lpfchan": null,
  "hf:lrq3000": null,
  "hf:luca-949": null,
@@ -2486,9 +2530,11 @@
  "hf:mahmoudalrefaey": null,
  "hf:mahmoudalyosify": null,
  "hf:maigonis": null,
+ "hf:maiyu-swe": null,
  "hf:maliba-ai": {
   "fullname": "MALIBA-AI"
  },
+ "hf:manukmiber": null,
  "hf:marcbrun": null,
  "hf:marouaneoa": null,
  "hf:marwan237": null,
@@ -2573,6 +2619,7 @@
  },
  "hf:mng-dev-ai": null,
  "hf:moaffnoh": null,
+ "hf:moconnor": null,
  "hf:modrill": null,
  "hf:mohamedsaousaou": null,
  "hf:mohsaid": null,
@@ -2591,6 +2638,9 @@
  },
  "hf:mortenfc": null,
  "hf:mosessss": null,
+ "hf:mozilla": {
+  "fullname": "mozilla"
+ },
  "hf:mpoli": null,
  "hf:mradermacher": null,
  "hf:mrsoundmind": null,
@@ -2898,6 +2948,9 @@
  },
  "hf:sapiensinteticos": {
   "fullname": "Sapiens Sinteticos"
+ },
+ "hf:sapienzanlp": {
+  "fullname": "Sapienza NLP, Sapienza University of Rome"
  },
  "hf:savial": null,
  "hf:sc117": null,
@@ -3304,6 +3357,11 @@
   "label": "内蒙古大学玉泉校区"
  },
  "institució catalana de recerca i estudis avançats": null,
+ "institut de ciències del mar": {
+  "lat": 41.3855,
+  "lng": 2.196,
+  "label": "Institut de Ciències del Mar (CSIC)"
+ },
  "institut national polytechnique félix houphouët-boigny": {
   "lat": 6.8732,
   "lng": -5.2354,
@@ -3607,6 +3665,11 @@
   "lng": 4.877,
   "label": "INSA"
  },
+ "lyon, école normale supérieure": {
+  "lat": 45.7298,
+  "lng": 4.8266,
+  "label": "École Normale Supérieure de Lyon - Site Jacques Monod"
+ },
  "macau university of science and technology": {
   "lat": 22.1526,
   "lng": 113.568,
@@ -3644,6 +3707,11 @@
   "lat": 54.094,
   "lng": 12.1111,
   "label": "Max Planck-Institut für demografische Forschung"
+ },
+ "mcgill university": {
+  "lat": 45.4318,
+  "lng": -73.9453,
+  "label": "Université McGill"
  },
  "medical experimental center, jieyang people's hospital": null,
  "metacognition institute": null,
@@ -3871,6 +3939,11 @@
   "lng": 2.32,
   "label": "Paris"
  },
+ "paris, inalco": {
+  "lat": 48.8272,
+  "lng": 2.376,
+  "label": "INaLCO (Institut des langues et civilisations orientales)"
+ },
  "penang, malaysia": {
   "lat": 5.4065,
   "lng": 100.2559,
@@ -3879,6 +3952,7 @@
  "peruvian university of applied sciences": null,
  "phd candidate, andijan state institute of  foreign languages, andijan, uzbekistan": null,
  "phd student, kokand university, uzbekistan": null,
+ "phd student, navoi state university": null,
  "philological researcher, phd.": null,
  "pisa": {
   "lat": 43.4715,
@@ -3963,6 +4037,11 @@
   "label": "Ratisbonne"
  },
  "renessans ta'lim universiteti magistranti": null,
+ "rennes 2": {
+  "lat": 48.1142,
+  "lng": -1.6501,
+  "label": "Rennes-2"
+ },
  "research foundation - flanders": null,
  "research library for the history of education": null,
  "ronin institute for independent scholarship 2.0": null,
@@ -4169,6 +4248,12 @@
   "lng": 14.2353,
   "label": "Stazione zoologica Anton Dohrn"
  },
+ "strasbourg": {
+  "lat": 48.5846,
+  "lng": 7.7507,
+  "label": "Strasbourg"
+ },
+ "student of master's degree of samsifl": null,
  "student of samarkand state institute of foreign languages": null,
  "student of uzbekistan state university of world languages": null,
  "student, faculty of english philology №3, uzbekistan state world languages university tashkent, uzbekistan orcid: 0009-0000-0507-5667": null,
@@ -4287,6 +4372,11 @@
   "label": "The George Washington University"
  },
  "the hebrew university of jerusalem": null,
+ "the hong kong university of science and technology (guangzhou)": {
+  "lat": 22.8916,
+  "lng": 113.479,
+  "label": "香港科技大学（广州）"
+ },
  "the second xiangya hospital, central south university": null,
  "the university of arizona": {
   "lat": 33.4213,
@@ -4508,6 +4598,11 @@
   "lng": -46.7126,
   "label": "Universidade de São Paulo (Portaria 1)"
  },
+ "universidade de vigo": {
+  "lat": 42.1681,
+  "lng": -8.6884,
+  "label": "Universidade."
+ },
  "universidade do porto faculdade de letras": null,
  "universidade estadual de campinas (unicamp)": null,
  "universidade federal de pernambuco": {
@@ -4623,6 +4718,11 @@
   "lat": 38.9894,
   "lng": -3.921,
   "label": "Escuela de Magisterio"
+ },
+ "university of chinese academy of sciences": {
+  "lat": 40.0022,
+  "lng": 116.3734,
+  "label": "中国科学院大学（奥运村校区）"
  },
  "university of eloued": null,
  "university of essex": {
@@ -4831,6 +4931,11 @@
   "lng": -78.5055,
   "label": "University of Virginia"
  },
+ "university of westminster": {
+  "lat": 51.5209,
+  "lng": -0.1401,
+  "label": "University of Westminster"
+ },
  "university of würzburg": {
   "lat": 49.7876,
   "lng": 9.9338,
@@ -4851,6 +4956,12 @@
   "lat": 53.5909,
   "lng": 9.9754,
   "label": "Universität Hamburg"
+ },
+ "université bourgogne europe, laboratoire d'économie de dijon (ledi); centre d'économie de la sorbonne (ces)": null,
+ "université clermont auvergne (2021-...)": {
+  "lat": 45.04,
+  "lng": 3.8808,
+  "label": "IUT Clermont Auvergne"
  },
  "université côte d'azur": {
   "lat": 43.717,
@@ -4927,6 +5038,11 @@
   "lat": 48.7122,
   "lng": 2.1735,
   "label": "Université Paris-Saclay"
+ },
+ "université toulouse capitole": {
+  "lat": 43.6074,
+  "lng": 1.4381,
+  "label": "Université Toulouse Capitole - Site Puits Creusés"
  },
  "unsw sydney": {
   "lat": -33.9062,
@@ -5304,6 +5420,7 @@
  "wdn:elejoai": null,
  "wdn:empiriolabs ai": null,
  "wdn:epfl machine learning and optimization laboratory": null,
+ "wdn:ernie research": null,
  "wdn:espnet": null,
  "wdn:exclusive movies ltd": null,
  "wdn:finedata": null,
@@ -5391,6 +5508,7 @@
  "wdn:lmaana": null,
  "wdn:longcat": null,
  "wdn:lovart ai": null,
+ "wdn:loyal ai": null,
  "wdn:lumine research": null,
  "wdn:lysios": null,
  "wdn:macepic": null,
@@ -5432,6 +5550,13 @@
   "city": "Pékin",
   "region": "République populaire de Chine",
   "geo_source": "Wikidata · Moonshot AI"
+ },
+ "wdn:mozilla": {
+  "lat": 37.775,
+  "lng": -122.4194,
+  "city": "San Francisco",
+  "region": "États-Unis",
+  "geo_source": "Wikidata · Mozilla Corporation"
  },
  "wdn:multisynt": null,
  "wdn:my korean language models": null,
@@ -5519,6 +5644,7 @@
  "wdn:sairaph": null,
  "wdn:sand ai": null,
  "wdn:sandflow": null,
+ "wdn:sapienza nlp sapienza university of rome": null,
  "wdn:scale ai": {
   "lat": 37.775,
   "lng": -122.4194,
