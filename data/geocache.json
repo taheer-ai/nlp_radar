@@ -56,6 +56,7 @@
   "lng": 5.3786,
   "label": "Aix-Marseille Université - Campus de Saint-Charles"
  },
+ "al akhawayn university in ifrane, ifrane, morocco": null,
  "alicante, spain": {
   "lat": 38.3436,
   "lng": -0.4882,
@@ -213,6 +214,11 @@
   "label": "Bathinda"
  },
  "bcmaterials, basque center for materials, applications and nanostructures; university of the basque country upv/ehu": null,
+ "beijing institute of technology": {
+  "lat": 39.9578,
+  "lng": 116.3098,
+  "label": "北京理工大学"
+ },
  "bellinzona": {
   "lat": 46.1921,
   "lng": 9.0206,
@@ -238,6 +244,11 @@
   "lng": 24.9739,
   "label": "Berliininkatu"
  },
+ "berlin kurfürstendamm": {
+  "lat": 52.4993,
+  "lng": 13.3036,
+  "label": "Kurfürstendamm"
+ },
  "bern": {
   "lat": 46.9485,
   "lng": 7.4522,
@@ -252,6 +263,11 @@
   "lat": 41.1174,
   "lng": 29.0038,
   "label": "Beykent Üniversitesi Ayazağa - Maslak Yerleşkesi"
+ },
+ "bingöl university": {
+  "lat": 38.9009,
+  "lng": 40.4855,
+  "label": "Bingöl Üniversitesi"
  },
  "binus university": {
   "lat": -6.2289,
@@ -321,6 +337,7 @@
   "label": "Carnegie Mellon University in Qatar"
  },
  "centre for ai and big data, namal university, mianwali, pakistan; department of electrical engineering, namal university, mianwali, pakistan": null,
+ "centre for social data science, university of helsinki": null,
  "centre hospitalier universitaire de reims": null,
  "centre national de la recherche scientifique": {
   "lat": 45.7805,
@@ -329,6 +346,11 @@
  },
  "centre of excellence for photoconversion, vinča institute of nuclear sciences, national institute of the republic of serbia, university of belgrade": null,
  "centro de investigación y de estudios avanzados del instituto politécnico nacional": null,
+ "centro de linguística": {
+  "lat": 19.4371,
+  "lng": -99.1344,
+  "label": "Escuela Nacional de Lenguas, Lingüística y Traducción Antigua Escuela de Economía"
+ },
  "centro universitário fei": {
   "lat": -23.7263,
   "lng": -46.5809,
@@ -595,6 +617,11 @@
  "fair+d canon™": null,
  "fasl.work": null,
  "federico santa maría technical university": null,
+ "fernuniversität in hagen": {
+  "lat": 51.3772,
+  "lng": 7.4951,
+  "label": "FernUniversität in Hagen"
+ },
  "filologiya fanlari nomzodi, dotsent": null,
  "first clinical medical college, gannan medical university, ganzhou, jiangxi, china": null,
  "first-year master's student, faculty of philology,  specialization in uzbek language and literature": null,
@@ -826,6 +853,10 @@
  "gh:dodaios": {
   "location": null,
   "name": "dodaios"
+ },
+ "gh:e3chovivi": {
+  "location": null,
+  "name": "e3chovivi"
  },
  "gh:egotv": {
   "location": null,
@@ -1128,6 +1159,10 @@
   "location": null,
   "name": "prishaakumar"
  },
+ "gh:priyankavergadia": {
+  "location": null,
+  "name": "pvergadia"
+ },
  "gh:protobufrafters13": {
   "location": null,
   "name": "protobufrafters13"
@@ -1151,6 +1186,10 @@
  "gh:rustxng": {
   "location": null,
   "name": "rustxng"
+ },
+ "gh:ryan-pg": {
+  "location": null,
+  "name": "Ryan Heida"
  },
  "gh:sahenjp": {
   "location": "Japan",
@@ -1211,6 +1250,10 @@
  "gh:sp-yduck": {
   "location": "Tokyo,Japan",
   "name": "Teppei Sudo"
+ },
+ "gh:stanislavv01": {
+  "location": "Warsaw",
+  "name": "Stanislav"
  },
  "gh:staysup": {
   "location": null,
@@ -1332,6 +1375,10 @@
   "location": null,
   "name": "ultimateakiln"
  },
+ "gh:unternai": {
+  "location": "Vietnam",
+  "name": "UnternAI"
+ },
  "gh:vaibhav-shinde07": {
   "location": null,
   "name": "vaibhav-shinde07"
@@ -1363,6 +1410,10 @@
  "gh:w01fb0ss": {
   "location": null,
   "name": "w01fb0ss"
+ },
+ "gh:walidboulanouar": {
+  "location": "Paris, France",
+  "name": "Boulanouar Walid"
  },
  "gh:wanghao-sunsky": {
   "location": null,
@@ -1790,6 +1841,7 @@
  "hf:basquete-leo": null,
  "hf:beardedmonster": null,
  "hf:belhaddadmohamed": null,
+ "hf:bennyb123": null,
  "hf:bezzam": null,
  "hf:biblissima-textes": {
   "fullname": "Biblissima Textes"
@@ -1984,6 +2036,7 @@
  "hf:dilit": null,
  "hf:dimq1": null,
  "hf:dionis79": null,
+ "hf:diqueran": null,
  "hf:djamelrb4": null,
  "hf:dksibbs": null,
  "hf:dkxkwpkhqc50w": null,
@@ -2000,6 +2053,7 @@
  "hf:drko999": null,
  "hf:dsa1": null,
  "hf:dsffgfg456": null,
+ "hf:dyfcalid": null,
  "hf:ec5ug": null,
  "hf:edge0": {
   "fullname": "Edge0"
@@ -2035,6 +2089,7 @@
  },
  "hf:erenyeager-1": null,
  "hf:eripsa": null,
+ "hf:esdx10": null,
  "hf:espnet": {
   "fullname": "ESPnet"
  },
@@ -2062,6 +2117,9 @@
  "hf:fihria": null,
  "hf:fineenvs": {
   "fullname": "FineEnvs"
+ },
+ "hf:fishaudio": {
+  "fullname": "Fish Audio"
  },
  "hf:fka": null,
  "hf:florianvoss": null,
@@ -2174,6 +2232,7 @@
  "hf:hf-audio": {
   "fullname": "Hugging Face for Audio"
  },
+ "hf:hibounashi": null,
  "hf:hikaridawn": null,
  "hf:hillal-titouh": null,
  "hf:himanshu9636": null,
@@ -2461,6 +2520,7 @@
  "hf:meta-llama": {
   "fullname": "Meta Llama"
  },
+ "hf:metabaron6": null,
  "hf:metacreation": {
   "fullname": "Metacreation Lab"
  },
@@ -2589,6 +2649,7 @@
  },
  "hf:nordinb": null,
  "hf:nostraempire": null,
+ "hf:notebridge": null,
  "hf:nounou567": null,
  "hf:nousresearch": {
   "fullname": "NousResearch"
@@ -2649,6 +2710,7 @@
  "hf:oracomputing": {
   "fullname": "Ora Computing"
  },
+ "hf:orca-zhang": null,
  "hf:orcarouter": {
   "fullname": "OrcaRouter"
  },
@@ -2780,6 +2842,7 @@
  "hf:reson8": {
   "fullname": "Reson8"
  },
+ "hf:retentionlabs": null,
  "hf:reubencf": null,
  "hf:reza2140": null,
  "hf:rhasspy": {
@@ -2808,6 +2871,7 @@
  "hf:rudrakshrakeshzodage": null,
  "hf:ruoqu": null,
  "hf:ruudvelo": null,
+ "hf:ruzruzz": null,
  "hf:ryusei-46": null,
  "hf:s1nju": null,
  "hf:s7d11": null,
@@ -2899,6 +2963,9 @@
  "hf:sonoale": null,
  "hf:sonojot": {
   "fullname": "SonoJot"
+ },
+ "hf:spawning": {
+  "fullname": "Spawning"
  },
  "hf:speakleash": {
   "fullname": "SpeakLeash | Spichlerz"
@@ -3050,6 +3117,7 @@
   "fullname": "UNSW NLP"
  },
  "hf:usa15371": null,
+ "hf:va24": null,
  "hf:valentinenzeakor": null,
  "hf:vamboai": {
   "fullname": "Vambo AI"
@@ -3145,6 +3213,7 @@
  "hf:yaracostas": null,
  "hf:yipyany": null,
  "hf:yosef0h4": null,
+ "hf:younicorn": null,
  "hf:yrrhall": null,
  "hf:yuiti-ara": null,
  "hf:yurun-chen": null,
@@ -3172,6 +3241,11 @@
   "lng": 106.7166,
   "label": "Hô Chi Minh-Ville"
  },
+ "ho chi minh city university of science": {
+  "lat": 10.7626,
+  "lng": 106.682,
+  "label": "Université des Sciences - VNU HCMV - Campus 1"
+ },
  "ho chi minh city university of technology and engineering": {
   "lat": 10.8528,
   "lng": 106.7726,
@@ -3198,6 +3272,7 @@
   "label": "Humboldt-Universität zu Berlin"
  },
  "ideaconsult ltd": null,
+ "idiap research institute": null,
  "ieee independent researcher": null,
  "ikerbasque": {
   "lat": 43.3056,
@@ -3245,6 +3320,11 @@
  "institute of humanities, sungkyunkwan university": null,
  "institute of software systems of the national academy of sciences of ukraine": null,
  "instituto federal de educação, ciência e tecnologia do ceará": null,
+ "instituto pirenaico de ecología": {
+  "lat": 41.7231,
+  "lng": -0.8115,
+  "label": "Instituto Pirenaico de Ecología"
+ },
  "instituto universitario de investigación en lingüística aplicada, universidad de cádiz": null,
  "international institute of information technology, hyderabad": {
   "lat": 17.4452,
@@ -3424,6 +3504,11 @@
   "lng": 127.052,
   "label": "경희대학교 서울캠퍼스"
  },
+ "kyungpook national university": {
+  "lat": 35.8906,
+  "lng": 128.6109,
+  "label": "경북대학교"
+ },
  "laboratori de botànica – unitat associada csic. facultat de farmàcia i ciències de l'alimentació. institut de recerca de la biodiversitat. universitat de barcelona. av. joan xxiii, 27-31. 08028 barcelona, catalonia": null,
  "laboratory of engineering and applied technology (lita), faculty of sciences and technology of béni mellal (fstbm), sultan moulay slimane university (usms), béni mellal, morocco.": null,
  "language technologies institute, cmu": null,
@@ -3569,6 +3654,11 @@
  },
  "mila - université de montréal": null,
  "military institute of information and communication technologies and communications head of the air defense department": null,
+ "military university of technology, warsaw, poland": {
+  "lat": 52.2525,
+  "lng": 20.9039,
+  "label": "Wojskowa Akademia Techniczna"
+ },
  "minderoo foundation": {
   "lat": -31.9757,
   "lng": 115.8219,
@@ -3594,6 +3684,7 @@
  "mohamed i university": null,
  "mohammed v university in rabat": null,
  "mpes, direction générale déléguée à la science, centre national de la recherche scientifique (cnrs)": null,
+ "msc artificial intelligence student, department of computer science, brunel university london, uk; kp26 research lab, london, uk": null,
  "msida": {
   "lat": 35.8957,
   "lng": 14.4892,
@@ -3680,6 +3771,11 @@
  },
  "ningbo medical center lihuili hospital": null,
  "ningxia medical university, school of international education": null,
+ "nitte university": {
+  "lat": 12.7988,
+  "lng": 74.8849,
+  "label": "Nitte University Paneer Campus"
+ },
  "nizomiy nomidagi o'zbekiston milliy  pedagogika universiteti, ingliz til  nazariyasi va metodikasi kafedrasi dotsent v.b.": null,
  "normandie": {
   "lat": 49.0678,
@@ -3770,6 +3866,11 @@
   "lng": 2.3584,
   "label": "École Nationale Supérieure des Arts et Métiers - HESAM Université"
  },
+ "paris, france": {
+  "lat": 48.8589,
+  "lng": 2.32,
+  "label": "Paris"
+ },
  "penang, malaysia": {
   "lat": 5.4065,
   "lng": 100.2559,
@@ -3848,6 +3949,7 @@
   "lng": 129.0784,
   "label": "부산대학교"
  },
+ "pymc labs": null,
  "quantum aleph algorithms institute": null,
  "range cattle research and education center, institute of food and agricultural sciences, university of florida": null,
  "redmond, wa": {
@@ -3863,6 +3965,7 @@
  "renessans ta'lim universiteti magistranti": null,
  "research foundation - flanders": null,
  "research library for the history of education": null,
+ "ronin institute for independent scholarship 2.0": null,
  "rovereto": {
   "lat": 45.8865,
   "lng": 11.0452,
@@ -4569,6 +4672,11 @@
   "lng": 9.1883,
   "label": "Université de Constance"
  },
+ "university of kufa": {
+  "lat": 32.0316,
+  "lng": 44.3725,
+  "label": "جامعة الكوفة"
+ },
  "university of kurdistan hewler": {
   "lat": 36.1434,
   "lng": 44.017,
@@ -4877,6 +4985,11 @@
   "label": "Venise"
  },
  "vicomtech foundation, basque research and technology alliance (brta), donostia-san sebastián, basque country, spain": null,
+ "vietnam": {
+  "lat": 15.9267,
+  "lng": 107.9651,
+  "label": "Viêt Nam"
+ },
  "villanova university": {
   "lat": 40.0368,
   "lng": -75.342,
@@ -4897,6 +5010,11 @@
   "lat": 42.3762,
   "lng": -71.2356,
   "label": "Waltham"
+ },
+ "warsaw": {
+  "lat": 52.2334,
+  "lng": 21.0711,
+  "label": "Varsovie"
  },
  "warsaw university of technology": {
   "lat": 52.2216,
@@ -5190,9 +5308,17 @@
  "wdn:exclusive movies ltd": null,
  "wdn:finedata": null,
  "wdn:fineenvs": null,
+ "wdn:fish audio": null,
  "wdn:fluidvoice": null,
  "wdn:fmr at amazon": null,
  "wdn:forithmus": null,
+ "wdn:foursquare labs inc": {
+  "lat": 40.7128,
+  "lng": -74.0061,
+  "city": "New York",
+  "region": "États-Unis",
+  "geo_source": "Wikidata · Foursquare"
+ },
  "wdn:french datasets": null,
  "wdn:french open data": null,
  "wdn:gaia": null,
@@ -5413,6 +5539,7 @@
  "wdn:software mansion ai labs": null,
  "wdn:solfird": null,
  "wdn:sonojot": null,
+ "wdn:spawning": null,
  "wdn:speakleash spichlerz": null,
  "wdn:strange lab": null,
  "wdn:struan assembly llc": null,
@@ -5498,6 +5625,11 @@
   "lng": -73.9547,
   "label": "Weill Cornell Medicine"
  },
+ "west virginia university": {
+  "lat": 39.6348,
+  "lng": -79.9542,
+  "label": "West Virginia University"
+ },
  "witten/herdecke university": {
   "lat": 51.4522,
   "lng": 7.3571,
@@ -5531,6 +5663,7 @@
   "lng": 120.7195,
   "label": "浙江大学（海宁校区）"
  },
+ "zju-uiuc institute, zhejiang university": null,
  "zju-uiuc institute, zhejiang university, haining, zhejiang 314400, china": null,
  "zug": {
   "lat": 47.1486,
