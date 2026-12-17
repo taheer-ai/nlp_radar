@@ -96,6 +96,11 @@
   "lng": 69.2376,
   "label": "Aniq va ijtimoiy fanlar universiteti"
  },
+ "ankara university": {
+  "lat": 40.1311,
+  "lng": 32.9512,
+  "label": "Ankara Yıldırım Beyazıt Üniversitesi Esenboğa Yerleşkesi"
+ },
  "antenor orrego private university": {
   "lat": -8.1145,
   "lng": -79.0467,
@@ -129,6 +134,11 @@
   "lat": 37.9756,
   "lng": 23.7348,
   "label": "Athènes"
+ },
+ "atos (united states)": {
+  "lat": 33.5133,
+  "lng": -117.1031,
+  "label": "Atos"
  },
  "auckland university of technology": {
   "lat": -36.853,
@@ -660,6 +670,11 @@
  },
  "fraunhofer institute for algorithms and scientific computing scai": null,
  "fraunhofer institute for applied information technology fit": null,
+ "fraunhofer ipa": {
+  "lat": 48.74,
+  "lng": 9.1007,
+  "label": "Fraunhofer IPA"
+ },
  "french national center for scientific research (head office)": null,
  "friedrich schiller university jena": null,
  "friedrich-alexander-universität erlangen-nürnberg": null,
@@ -731,6 +746,10 @@
  "gh:ahmedbadr-dev": {
   "location": "Egypt",
   "name": "Badr A."
+ },
+ "gh:albertof05": {
+  "location": "Abu Dhabi",
+  "name": "albertof05"
  },
  "gh:alesha-pro": {
   "location": null,
@@ -1197,6 +1216,10 @@
   "location": null,
   "name": "protobufrafters13"
  },
+ "gh:quiet-debug-south": {
+  "location": "Shanghai",
+  "name": "quiet-debug-south"
+ },
  "gh:rajandasguptaml": {
   "location": "Dhaka, Bangladesh",
   "name": "Rajan_Das_Gupta"
@@ -1204,6 +1227,10 @@
  "gh:rinbayconra1977": {
   "location": null,
   "name": "rinbayconra1977"
+ },
+ "gh:riverkernelrepo6734": {
+  "location": "Yerevan",
+  "name": "riverkernelrepo6734"
  },
  "gh:rrishav48": {
   "location": null,
@@ -1424,6 +1451,10 @@
  "gh:violetnyudress": {
   "location": null,
   "name": "violetnyudress"
+ },
+ "gh:vishals7889": {
+  "location": "Wroclaw",
+  "name": "vishals7889"
  },
  "gh:vishsan27": {
   "location": null,
@@ -1831,6 +1862,7 @@
  "hf:atw-9": null,
  "hf:aufklarer": null,
  "hf:augurybot": null,
+ "hf:austin-starks": null,
  "hf:avericaai": {
   "fullname": "Averica"
  },
@@ -1876,6 +1908,7 @@
  "hf:basquelabs": null,
  "hf:basquete-leo": null,
  "hf:beardedmonster": null,
+ "hf:bebhuvan": null,
  "hf:belhaddadmohamed": null,
  "hf:bennyb123": null,
  "hf:bezzam": null,
@@ -1980,6 +2013,7 @@
  "hf:cluesurf": {
   "fullname": "ClueSurf"
  },
+ "hf:cnwestch": null,
  "hf:codebucketsolutions": {
   "fullname": "Codebucket Solutions"
  },
@@ -2422,6 +2456,7 @@
  "hf:kevinbalistreri": null,
  "hf:kevinhermawan": null,
  "hf:key0303": null,
+ "hf:khalilsid2000": null,
  "hf:khdidij": null,
  "hf:kimchaelin": null,
  "hf:kindlingai": {
@@ -2930,6 +2965,7 @@
  "hf:sairaph-official": {
   "fullname": "Sairaph"
  },
+ "hf:sajayr": null,
  "hf:salahuddin1234": null,
  "hf:salman-elhaddadi": null,
  "hf:salollaexperience": null,
@@ -3023,6 +3059,7 @@
  "hf:speakleash": {
   "fullname": "SpeakLeash | Spichlerz"
  },
+ "hf:spencersun": null,
  "hf:st192011": null,
  "hf:steja": null,
  "hf:strangelab": {
@@ -3346,6 +3383,11 @@
   "lng": 77.1892,
   "label": "Institut indien de technologie de Delhi"
  },
+ "indian institute of technology tirupati": {
+  "lat": 13.7128,
+  "lng": 79.59,
+  "label": "Indian Institute of Technology, Tirupati"
+ },
  "indonesia university of education": {
   "lat": -6.8612,
   "lng": 107.5917,
@@ -3569,6 +3611,11 @@
  },
  "laboratori de botànica – unitat associada csic. facultat de farmàcia i ciències de l'alimentació. institut de recerca de la biodiversitat. universitat de barcelona. av. joan xxiii, 27-31. 08028 barcelona, catalonia": null,
  "laboratory of engineering and applied technology (lita), faculty of sciences and technology of béni mellal (fstbm), sultan moulay slimane university (usms), béni mellal, morocco.": null,
+ "labège, occitanie, france": {
+  "lat": 43.5293,
+  "lng": 1.53,
+  "label": "Labège"
+ },
  "language technologies institute, cmu": null,
  "lappeenranta-lahti university of technology": null,
  "lausanne": {
@@ -3684,6 +3731,11 @@
   "lat": 20.0503,
   "lng": 99.8951,
   "label": "มหาวิทยาลัยแม่ฟ้าหลวง"
+ },
+ "mahasarakham university": {
+  "lat": 16.247,
+  "lng": 103.2506,
+  "label": "มหาวิทยาลัยมหาสารคาม เขตพื้นที่ขามเรียม"
  },
  "manchester metropolitan university": {
   "lat": 53.4695,
@@ -4140,6 +4192,7 @@
  "senior teacher, department of applied sciences  of the english language no. 1, english faculty no. 1, uzbekistan state world languages university, tashkent, uzbekistan": null,
  "senior teacher, department of applied sciences 3 uzbekistan state world languages  university, tashkent, uzbekistan independent researcher": null,
  "senior teacher, department of applied sciences 3 uzbekistan state world languages university, tashkent, uzbekistan independent researcher": null,
+ "senior teacher, university of exact and social sciences independent researcher, chirchik state pedagogical university": null,
  "seoul national university": {
   "lat": 37.467,
   "lng": 126.9491,
@@ -4159,6 +4212,11 @@
   "lat": 36.3689,
   "lng": 120.6738,
   "label": "山东大学"
+ },
+ "shanghai": {
+  "lat": 31.2313,
+  "lng": 121.47,
+  "label": "Shanghaï"
  },
  "shanghai maritime university": {
   "lat": 30.877,
@@ -5644,6 +5702,7 @@
  "wdn:sairaph": null,
  "wdn:sand ai": null,
  "wdn:sandflow": null,
+ "wdn:sapiens sinteticos": null,
  "wdn:sapienza nlp sapienza university of rome": null,
  "wdn:scale ai": {
   "lat": 37.775,
@@ -5762,6 +5821,11 @@
   "label": "Universität Witten/Herdecke"
  },
  "worldly knowledge publishing centre": null,
+ "wroclaw": {
+  "lat": 51.1263,
+  "lng": 16.9782,
+  "label": "Wroclaw"
+ },
  "wrocław university of science and technology": {
   "lat": 51.1089,
   "lng": 17.059,
@@ -5778,6 +5842,11 @@
   "lat": 56.8382,
   "lng": 60.6008,
   "label": "Iekaterinbourg"
+ },
+ "yerevan": {
+  "lat": 40.1777,
+  "lng": 44.5126,
+  "label": "Erevan"
  },
  "yeungnam university": {
   "lat": 35.8366,
