@@ -57,6 +57,11 @@
   "label": "Aix-Marseille Université - Campus de Saint-Charles"
  },
  "al akhawayn university in ifrane, ifrane, morocco": null,
+ "al-ahliyya amman university": {
+  "lat": 32.0468,
+  "lng": 35.7787,
+  "label": "جامعة عمان الأهلية"
+ },
  "alicante, spain": {
   "lat": 38.3436,
   "lng": -0.4882,
@@ -406,6 +411,11 @@
   "lng": -94.3357,
   "label": "China"
  },
+ "china university of geosciences": {
+  "lat": 30.5253,
+  "lng": 114.3938,
+  "label": "中国地质大学（武汉）"
+ },
  "chonnam national university": {
   "lat": 35.1769,
   "lng": 126.9069,
@@ -481,6 +491,11 @@
   "lat": 54.7024,
   "lng": -3.2766,
   "label": "Royaume-Uni"
+ },
+ "country:ie": {
+  "lat": 52.8652,
+  "lng": -7.9795,
+  "label": "Irlande"
  },
  "country:in": {
   "lat": 22.3511,
@@ -688,6 +703,7 @@
   "lng": 130.618,
   "label": "Préfecture de Fukuoka"
  },
+ "fundación vicomtech, basque research and technology alliance (brta)": null,
  "fundação getulio vargas": {
   "lat": -23.5599,
   "lng": -46.6535,
@@ -882,6 +898,10 @@
  "gh:dicseek": {
   "location": null,
   "name": "DicSeek"
+ },
+ "gh:digital-peak-ai": {
+  "location": null,
+  "name": "Digital Peak AI"
  },
  "gh:dilrabonu": {
   "location": "Uzbekistan",
@@ -1821,6 +1841,9 @@
  "hf:anotona-music": null,
  "hf:ansu": null,
  "hf:anthian": null,
+ "hf:anthropic": {
+  "fullname": "Anthropic"
+ },
  "hf:antoinedebroye": null,
  "hf:anyautomation": null,
  "hf:anzart": null,
@@ -1863,6 +1886,9 @@
  "hf:aufklarer": null,
  "hf:augurybot": null,
  "hf:austin-starks": null,
+ "hf:avanevis": {
+  "fullname": "AvaNevis"
+ },
  "hf:avericaai": {
   "fullname": "Averica"
  },
@@ -1883,6 +1909,7 @@
  "hf:ayoubelfallah1": null,
  "hf:ayymen": null,
  "hf:azhouas": null,
+ "hf:azib456": null,
  "hf:azrunguraya": null,
  "hf:azwaw": null,
  "hf:azyan02": null,
@@ -1943,6 +1970,9 @@
  },
  "hf:bobbydeveloper2014": null,
  "hf:boffire": null,
+ "hf:botdevhq": {
+  "fullname": "bot.dev"
+ },
  "hf:boubet": null,
  "hf:bramvanroy": null,
  "hf:bravikron": null,
@@ -2337,6 +2367,9 @@
  "hf:huggingfacefw": {
   "fullname": "FineData"
  },
+ "hf:huggingfaceswarms": {
+  "fullname": "Hugging Face Agent Swarms Research"
+ },
  "hf:huggingfacetb": {
   "fullname": "Hugging Face Smol Models Research"
  },
@@ -2458,6 +2491,7 @@
  "hf:key0303": null,
  "hf:khalilsid2000": null,
  "hf:khdidij": null,
+ "hf:khigemma": null,
  "hf:kimchaelin": null,
  "hf:kindlingai": {
   "fullname": "Kindling AI"
@@ -2535,6 +2569,7 @@
  "hf:lopatnov": null,
  "hf:lorneluo": null,
  "hf:loscrossos": null,
+ "hf:louisgeist": null,
  "hf:lovartai": {
   "fullname": "Lovart AI"
  },
@@ -2562,6 +2597,7 @@
  "hf:maghrebi": null,
  "hf:magister7": null,
  "hf:mahesh27": null,
+ "hf:mahmoudabdalhamid10": null,
  "hf:mahmoudalrefaey": null,
  "hf:mahmoudalyosify": null,
  "hf:maigonis": null,
@@ -2592,6 +2628,9 @@
   "fullname": "LongCat"
  },
  "hf:melissapan": null,
+ "hf:melt-proj": {
+  "fullname": "Multilingual Efficient Learning for Speech to Text Models"
+ },
  "hf:memtensor": {
   "fullname": "MemTensor"
  },
@@ -2698,6 +2737,7 @@
  "hf:nagatoquin": null,
  "hf:nahcmon": null,
  "hf:nailyk14": null,
+ "hf:naklecha": null,
  "hf:nanbeige": {
   "fullname": "Nanbeige LLM Lab"
  },
@@ -2710,6 +2750,9 @@
  "hf:nemya9066": null,
  "hf:neuralcodecs": null,
  "hf:neuronix12314585": null,
+ "hf:neurovantis": {
+  "fullname": "Neurovantis"
+ },
  "hf:neweret": null,
  "hf:nex-agi": {
   "fullname": "Nex AGI"
@@ -2844,6 +2887,7 @@
  "hf:phoonnx": {
   "fullname": "Phoonnx"
  },
+ "hf:phumiii": null,
  "hf:physicalai-bmi": {
   "fullname": "Institute for Physical AI @ BMI"
  },
@@ -2996,9 +3040,11 @@
  "hf:scantist": {
   "fullname": "Scantist Pte. Ltd."
  },
+ "hf:scaryrawr": null,
  "hf:scenario-labs": {
   "fullname": "Scenario"
  },
+ "hf:schtumpfnagel": null,
  "hf:sdantonio": null,
  "hf:sdobson": null,
  "hf:se1emine": null,
@@ -3012,8 +3058,11 @@
  "hf:sergiogmn": null,
  "hf:serkan007": null,
  "hf:serotoninboi": null,
+ "hf:servantofares": null,
+ "hf:sh0wie": null,
  "hf:shaikayany": null,
  "hf:shalomlijo": null,
+ "hf:shameez": null,
  "hf:sharifeh-fadaei": null,
  "hf:shashankholla3": null,
  "hf:shields": null,
@@ -3092,6 +3141,7 @@
  },
  "hf:swunicorn": null,
  "hf:syncster-data": null,
+ "hf:synthetic0x": null,
  "hf:syntriq": {
   "fullname": "Syntriq"
  },
@@ -3144,6 +3194,7 @@
  "hf:timteamteem": null,
  "hf:tjulxx": null,
  "hf:toduxlabs": null,
+ "hf:tokenai-zer": null,
  "hf:tokenaii": {
   "fullname": "TokenAI"
  },
@@ -3482,6 +3533,7 @@
   "lng": 26.6377,
   "label": "İzmir Yüksek Teknoloji Enstitüsü"
  },
+ "i̇skenderun technical university": null,
  "i̇stanbul esenyurt üniversitesi": {
   "lat": 41.0204,
   "lng": 28.6873,
@@ -3549,6 +3601,7 @@
   "lng": -84.5831,
   "label": "Kennesaw State University"
  },
+ "kharkiv national university of radio electronics": null,
  "kiel institute for the world economy": {
   "lat": 54.3387,
   "lng": 10.1563,
@@ -4032,6 +4085,11 @@
   "label": "Politecnico Di Milano"
  },
  "politecnico di torino; eurecom": null,
+ "politécnico de lisboa": {
+  "lat": 38.7467,
+  "lng": -9.1957,
+  "label": "Serviços de Acção Social do Instituto Politécnico de Lisboa"
+ },
  "pontifícia universidade católica do rio grande do sul (pucrs)": null,
  "porto, portugal": {
   "lat": 41.1502,
@@ -4187,6 +4245,7 @@
  "senior lecturer of the department of biological chemistry, andijan state medical institute.": null,
  "senior lecturer, department of \"exact and technical sciences\", angren university, independent researcher, chirchik state pedagogical university": null,
  "senior lecturer, department of foreign languages philology, andijan state university, phd in philological sciences": null,
+ "senior lecturer, termez state pedagogical institute": null,
  "senior lecturer, uzbekistan state university  of physical education and sport": null,
  "senior teacher, department of applied  sciences of the english language no. 1,  english faculty no. 1, uzbekistan state world languages  university, tashkent, uzbekistan": null,
  "senior teacher, department of applied sciences  of the english language no. 1, english faculty no. 1, uzbekistan state world languages university, tashkent, uzbekistan": null,
@@ -4383,6 +4442,7 @@
   "label": "Université nationale Taras-Chevtchenko de Kiev"
  },
  "tashkent state university of law, department of foreign languages, associate professor (phd).": null,
+ "teacher, department of english language,  the university of world economy and diplomacy,  tashkent, uzbekistan": null,
  "teacher, philology, turan international university, namangan, uzbekistan": null,
  "technical university of munich": {
   "lat": 48.2655,
@@ -4578,6 +4638,16 @@
   "lat": 40.4315,
   "lng": -3.79,
   "label": "Universidad Complutense de Madrid (Campus de Somosaguas)"
+ },
+ "universidad de alicante": {
+  "lat": 38.3851,
+  "lng": -0.5147,
+  "label": "Universitat d'Alacant (Campus de Sant Vicent)"
+ },
+ "universidad de cádiz": {
+  "lat": 36.5295,
+  "lng": -6.206,
+  "label": "Universidad"
  },
  "universidad de extremadura": {
   "lat": 38.8851,
@@ -4944,6 +5014,11 @@
   "lat": 55.3679,
   "lng": 10.4281,
   "label": "Université du Danemark du Sud"
+ },
+ "university of strathclyde": {
+  "lat": 55.8619,
+  "lng": -4.242,
+  "label": "University of Strathclyde"
  },
  "university of sulaimani": {
   "lat": 35.5781,
@@ -5357,6 +5432,13 @@
  "wdn:altaysec": null,
  "wdn:amphionlive": null,
  "wdn:amx community": null,
+ "wdn:anthropic": {
+  "lat": 37.775,
+  "lng": -122.4194,
+  "city": "San Francisco",
+  "region": "États-Unis",
+  "geo_source": "Wikidata · Anthropic"
+ },
  "wdn:apple": {
   "lat": 37.3175,
   "lng": -122.0419,
@@ -5369,6 +5451,7 @@
  "wdn:astroware labs": null,
  "wdn:atlantica": null,
  "wdn:atomic chat": null,
+ "wdn:avanevis": null,
  "wdn:averica": null,
  "wdn:axiomic labs": null,
  "wdn:axion": null,
@@ -5396,6 +5479,7 @@
   "region": "États-Unis",
   "geo_source": "Wikidata · Black Forest Labs"
  },
+ "wdn:bot dev": null,
  "wdn:bretagne": {
   "lat": 47.5953,
   "lng": 6.9978,
@@ -5527,6 +5611,7 @@
  },
  "wdn:hplt": null,
  "wdn:hub": null,
+ "wdn:hugging face agent swarms research": null,
  "wdn:hugging face code research": null,
  "wdn:hugging face for audio": null,
  "wdn:hugging face smol models research": null,
@@ -5616,11 +5701,13 @@
   "region": "États-Unis",
   "geo_source": "Wikidata · Mozilla Corporation"
  },
+ "wdn:multilingual efficient learning for speech to text models": null,
  "wdn:multisynt": null,
  "wdn:my korean language models": null,
  "wdn:naija ai": null,
  "wdn:nanbeige llm lab": null,
  "wdn:nari labs": null,
+ "wdn:neurovantis": null,
  "wdn:nex agi": null,
  "wdn:nlp ai korea university": null,
  "wdn:nlp rise": null,
