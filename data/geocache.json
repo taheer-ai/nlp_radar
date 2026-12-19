@@ -112,6 +112,11 @@
   "label": "UPAO Antenor Orrego Private University"
  },
  "ap-hp, pitié-salpêtrière hospital, institute of myology, paris, france": null,
+ "arab international university": {
+  "lat": 33.174,
+  "lng": 36.2914,
+  "label": "Université Internationale Arabe"
+ },
  "argonne national laboratory": {
   "lat": 41.7091,
   "lng": -87.9786,
@@ -346,6 +351,7 @@
   "lng": 28.8698,
   "label": "Bursa Uludağ Üniversitesi"
  },
+ "bywater institute, tulane university": null,
  "cambridge, ma": {
   "lat": 42.3656,
   "lng": -71.104,
@@ -356,6 +362,7 @@
   "lng": -107.9917,
   "label": "Canada"
  },
+ "cares lab, franklin & marshall college": null,
  "carnegie mellon university qatar": {
   "lat": 25.3159,
   "lng": 51.439,
@@ -590,6 +597,7 @@
  "department of diagnostic and interventional radiology, lausanne university hospital and university of lausanne, lausanne, switzerland": null,
  "department of ecology, faculty of science, charles university, prague, czechia; institute of microbiology of the czech academy of sciences, prague, czechia": null,
  "department of education, university of oxford": null,
+ "department of information and communication technology, faculty of science and liberal arts, rajamangala university of technology isan, thailand": null,
  "department of language teaching in medicine,  andijan branch of kokand university, uzbekistan": null,
  "department of linguistics, azerbaijan  state pedagogical university, baku, azerbaijan": null,
  "department of medicinal chemistry, center for natural products, drug discovery and development, university of florida, gainesville, fl 32610, usa": null,
@@ -677,6 +685,11 @@
  "first-year master's student, faculty of philology,  specialization in uzbek language and literature": null,
  "first-year student,english filology faculty of uzbekistan  state world languages university": null,
  "flux-frontiers": null,
+ "fondazione bruno kessler": {
+  "lat": 46.0675,
+  "lng": 11.1512,
+  "label": "Fondazione Bruno Kessler"
+ },
  "forth institute of molecular biology and biotechnology": null,
  "france": {
   "lat": 46.6034,
@@ -1092,6 +1105,10 @@
   "location": null,
   "name": "lacquerflaky83"
  },
+ "gh:larrywg": {
+  "location": "Vancouver",
+  "name": "Larry Wang"
+ },
  "gh:liebridunin1973": {
   "location": null,
   "name": "liebridunin1973"
@@ -1159,6 +1176,10 @@
  "gh:modelflare-ai": {
   "location": "United States of America",
   "name": "Modelflare"
+ },
+ "gh:modelgo": {
+  "location": "Singapore",
+  "name": "ModelGo"
  },
  "gh:modulate-ai": {
   "location": "Cambridge, MA",
@@ -1232,6 +1253,10 @@
   "location": null,
   "name": "pvergadia"
  },
+ "gh:programmersd21": {
+  "location": "India",
+  "name": "soumalya das"
+ },
  "gh:protobufrafters13": {
   "location": null,
   "name": "protobufrafters13"
@@ -1295,6 +1320,10 @@
  "gh:shalini-2020": {
   "location": null,
   "name": "shalini-2020"
+ },
+ "gh:sharpmotormanstrike": {
+  "location": null,
+  "name": "sharpmotormanstrike"
  },
  "gh:sherwinvishesh": {
   "location": "San Francisco Bay Area, CA, US",
@@ -2087,6 +2116,9 @@
  "hf:cstr": null,
  "hf:csukuangfj": null,
  "hf:cutting3dg3": null,
+ "hf:cyberplayground-bench": {
+  "fullname": "CyberPlayground"
+ },
  "hf:dagroup-pku": {
   "fullname": "DAGroup-PKU"
  },
@@ -2198,6 +2230,9 @@
   "fullname": "ESPnet"
  },
  "hf:etherll": null,
+ "hf:eulocal-ai": {
+  "fullname": "Labs-EuLocal-Ai"
+ },
  "hf:evanslur": null,
  "hf:exaistudio": null,
  "hf:exclusivemoviesofficial": {
@@ -2264,6 +2299,9 @@
  "hf:generalanalysis": {
   "fullname": "General Analysis"
  },
+ "hf:generalreasoning": {
+  "fullname": "General Reasoning"
+ },
  "hf:genistudioofficial": null,
  "hf:getroundhouse": {
   "fullname": "Roundhouse"
@@ -2313,6 +2351,9 @@
  "hf:hapnoid": null,
  "hf:harness-hub": {
   "fullname": "harness-hub"
+ },
+ "hf:harvadeeplabs": {
+  "fullname": "HarVa DeepLabs"
  },
  "hf:hauhaucs": null,
  "hf:hausanlp": {
@@ -2461,6 +2502,7 @@
  "hf:jjzha": null,
  "hf:jknafou": null,
  "hf:jo-valer": null,
+ "hf:joaoalvarenga": null,
  "hf:joelniklaus": null,
  "hf:johannes765": null,
  "hf:jonnyverse": null,
@@ -2489,6 +2531,9 @@
  "hf:kevinbalistreri": null,
  "hf:kevinhermawan": null,
  "hf:key0303": null,
+ "hf:keyai-llm": {
+  "fullname": "KeyAI"
+ },
  "hf:khalilsid2000": null,
  "hf:khdidij": null,
  "hf:khigemma": null,
@@ -2585,6 +2630,7 @@
   "fullname": "Lumine Research"
  },
  "hf:lyra13": null,
+ "hf:lzrpw": null,
  "hf:m3hrdadfi": null,
  "hf:ma321as": null,
  "hf:maanka2": null,
@@ -2640,6 +2686,9 @@
  "hf:meta-llama": {
   "fullname": "Meta Llama"
  },
+ "hf:meta-models": {
+  "fullname": "Meta Inc."
+ },
  "hf:metabaron6": null,
  "hf:metacreation": {
   "fullname": "Metacreation Lab"
@@ -2673,6 +2722,7 @@
   "fullname": "Minish"
  },
  "hf:mirellecb": null,
+ "hf:mirilai": null,
  "hf:miscovery": null,
  "hf:misterai": null,
  "hf:misterkissi": null,
@@ -2761,6 +2811,7 @@
  "hf:nicolassuez": null,
  "hf:niconates": null,
  "hf:nielskv": null,
+ "hf:nivvis": null,
  "hf:nlp-rise": {
   "fullname": "NLP @ RISE"
  },
@@ -2803,6 +2854,7 @@
  "hf:onemira": {
   "fullname": "onemira"
  },
+ "hf:onemunanoyo": null,
  "hf:onnx-community": {
   "fullname": "ONNX Community"
  },
@@ -2857,6 +2909,7 @@
  "hf:ovhaillm": {
   "fullname": "OVHai LLM"
  },
+ "hf:oxmo88": null,
  "hf:oyildirim": null,
  "hf:ozzygt": null,
  "hf:padas-lab": {
@@ -3048,6 +3101,9 @@
  "hf:sdantonio": null,
  "hf:sdobson": null,
  "hf:se1emine": null,
+ "hf:sealresearch": {
+  "fullname": "Seal Research"
+ },
  "hf:seerray-lab": {
   "fullname": "SeerRay-Lab"
  },
@@ -3177,6 +3233,7 @@
   "fullname": "Tervel"
  },
  "hf:thandieao": null,
+ "hf:the-overfitter": null,
  "hf:theagenticdatacompany": {
   "fullname": "The Agentic Data Company"
  },
@@ -3193,6 +3250,7 @@
  "hf:tilas": null,
  "hf:timteamteem": null,
  "hf:tjulxx": null,
+ "hf:tlwu": null,
  "hf:toduxlabs": null,
  "hf:tokenai-zer": null,
  "hf:tokenaii": {
@@ -3227,6 +3285,7 @@
   "fullname": "Text To Speech For All"
  },
  "hf:tuann2k5": null,
+ "hf:turboderp": null,
  "hf:turkunlp": {
   "fullname": "TurkuNLP Research Group"
  },
@@ -3268,6 +3327,9 @@
  "hf:velkamez": null,
  "hf:veritone": {
   "fullname": "Veritone, Inc."
+ },
+ "hf:vernacvla-italiae": {
+  "fullname": "Vernacvla Italiæ"
  },
  "hf:vext-ma": {
   "fullname": "Vext"
@@ -3429,6 +3491,11 @@
  "independent researcher, department of uzbek literature, nukus state pedagogical institute, nukus, uzbekistan": null,
  "independent researcher, washington, dc, united states of america": null,
  "independent software developer and proprietary commercial intellectual property owner.": null,
+ "india": {
+  "lat": 22.3511,
+  "lng": 78.6677,
+  "label": "Inde"
+ },
  "indian institute of technology delhi": {
   "lat": 28.545,
   "lng": 77.1892,
@@ -3467,6 +3534,7 @@
  },
  "institute for chemical research, kyoto university, uji, kyoto 611-0011, japan": null,
  "institute for scientific interchange": null,
+ "institute of geographic sciences and natural resources research, chinese academy of sciences": null,
  "institute of geology and geophysics, chinese academy of sciences": null,
  "institute of humanities, sungkyunkwan university": null,
  "institute of software systems of the national academy of sciences of ukraine": null,
@@ -3740,6 +3808,11 @@
   "lng": 8.9512,
   "label": "Lugano"
  },
+ "luleå university of technology": {
+  "lat": 65.6183,
+  "lng": 22.138,
+  "label": "Luleå tekniska universitet"
+ },
  "lviv polytechnic national university": {
   "lat": 49.8359,
   "lng": 24.0145,
@@ -3878,6 +3951,7 @@
   "lng": 11.5754,
   "label": "Munich"
  },
+ "namangan state university,phd": null,
  "nancy": {
   "lat": 48.6937,
   "lng": 6.1834,
@@ -3910,6 +3984,7 @@
   "lng": 106.8181,
   "label": "Badan Riset dan Inovasi Nasional (BRIN) - Kawasan Sains Gatot Subroto -"
  },
+ "national science library, chinese academy of sciences": null,
  "national taiwan normal university": {
   "lat": 25.0248,
   "lng": 121.528,
@@ -4360,6 +4435,7 @@
   "lng": 30.2965,
   "label": "Université d'État de Saint-Pétersbourg"
  },
+ "state university of ceará": null,
  "stazione zoologica anton dohrn": {
   "lat": 40.8327,
   "lng": 14.2353,
@@ -4410,6 +4486,7 @@
   "label": "Sylhet Engineering College"
  },
  "systems engineering laboratory (lages), hassania school of public works (ehtp), casablanca, morocco": null,
+ "systems engineering program, cornell university": null,
  "széchenyi istván university": {
   "lat": 47.6942,
   "lng": 17.6274,
@@ -4579,6 +4656,11 @@
   "lng": 16.3699,
   "label": "TU Wien, Hauptgebäude"
  },
+ "tulane university": {
+  "lat": 29.9412,
+  "lng": -90.1201,
+  "label": "Université Tulane"
+ },
  "télétravail · usa, canada, usa timezones": null,
  "tübingen": {
   "lat": 48.5203,
@@ -4659,6 +4741,11 @@
   "lng": -3.6,
   "label": "Universidad de Granada"
  },
+ "universidad de guanajuato": {
+  "lat": 28.6985,
+  "lng": -106.1339,
+  "label": "Universidad de Guanajuato"
+ },
  "universidad de huelva - escuela técnica superior de ingeniería": null,
  "universidad de la laguna": {
   "lat": 25.5768,
@@ -4674,6 +4761,11 @@
   "lat": 4.6014,
   "lng": -74.0649,
   "label": "Universidad de los Andes"
+ },
+ "universidad de valparaíso": {
+  "lat": -33.0439,
+  "lng": -71.6171,
+  "label": "Universidad de Valparaíso"
  },
  "universidad del norte": {
   "lat": 11.0191,
@@ -4789,6 +4881,11 @@
   "lat": 5.3574,
   "lng": 100.3036,
   "label": "Universiti Sains Malaysia"
+ },
+ "university college dublin": {
+  "lat": 53.3068,
+  "lng": -6.2246,
+  "label": "University College Dublin (Belfield Campus)"
  },
  "university mohamed v (rabat)": {
   "lat": 34.0074,
@@ -4973,6 +5070,11 @@
   "lat": 45.1869,
   "lng": 9.1569,
   "label": "Università degli Studi di Pavia"
+ },
+ "university of potsdam": {
+  "lat": 43.7592,
+  "lng": -79.5129,
+  "label": "Potsdam Road"
  },
  "university of potsdam, germany": {
   "lat": 52.389,
@@ -5208,6 +5310,11 @@
   "lng": 25.4549,
   "label": "Universitatea Valahia din Targoviste"
  },
+ "vancouver": {
+  "lat": 49.2609,
+  "lng": -123.114,
+  "label": "Vancouver"
+ },
  "vanderbilt university": {
   "lat": 36.1438,
   "lng": -86.8028,
@@ -5234,6 +5341,11 @@
   "label": "Venise"
  },
  "vicomtech foundation, basque research and technology alliance (brta), donostia-san sebastián, basque country, spain": null,
+ "vienna university of economics and business": {
+  "lat": 48.2136,
+  "lng": 16.4082,
+  "label": "Wirtschaftsuniversität Wien"
+ },
  "vietnam": {
   "lat": 15.9267,
   "lng": 107.9651,
@@ -5277,6 +5389,7 @@
  },
  "wd:ai-ling.publia.org": null,
  "wd:arbeitnow.ch": null,
+ "wd:arbeitnow.co.uk": null,
  "wd:bop.unibe.ch": {
   "lat": 46.84,
   "lng": 7.6,
@@ -5285,6 +5398,7 @@
   "geo_source": "Wikidata · Bern Open Publishing",
   "_coarse": false
  },
+ "wd:co.uk": null,
  "wd:daryaft.numl.edu.pk": null,
  "wd:dialogica-journal.com": null,
  "wd:e-journals.unmul.ac.id": null,
@@ -5539,6 +5653,7 @@
   "region": "États-Unis",
   "geo_source": "Wikidata · Conway"
  },
+ "wdn:cyberplayground": null,
  "wdn:dagroup pku": null,
  "wdn:darija audio dataset": null,
  "wdn:data gouv community": null,
@@ -5583,6 +5698,7 @@
  "wdn:gaia": null,
  "wdn:gedroots": null,
  "wdn:general analysis": null,
+ "wdn:general reasoning": null,
  "wdn:ghostwriter": null,
  "wdn:glif loradex trainer": null,
  "wdn:glimpse dictation": null,
@@ -5597,6 +5713,7 @@
  "wdn:hackai 2026": null,
  "wdn:handy": null,
  "wdn:harness hub": null,
+ "wdn:harva deeplabs": null,
  "wdn:hausanlp": null,
  "wdn:hbb community": null,
  "wdn:helmcode s l": null,
@@ -5627,10 +5744,12 @@
  "wdn:ist austria distributed algorithms and systems lab": null,
  "wdn:j aime ma langue": null,
  "wdn:jscreatorpro pte ltd": null,
+ "wdn:keyai": null,
  "wdn:kindling ai": null,
  "wdn:kjarni ai": null,
  "wdn:kormo vl": null,
  "wdn:krafton": null,
+ "wdn:labs eulocal ai": null,
  "wdn:laion ev": null,
  "wdn:langtech machine translation": null,
  "wdn:language technologies laboratory barcelona supercomputing center": null,
@@ -5661,6 +5780,7 @@
  "wdn:matterwaveai": null,
  "wdn:maxwell model": null,
  "wdn:memtensor": null,
+ "wdn:meta inc": null,
  "wdn:meta llama": null,
  "wdn:metacreation lab": null,
  "wdn:microsoft": {
@@ -5800,6 +5920,7 @@
  },
  "wdn:scantist pte ltd": null,
  "wdn:scenario": null,
+ "wdn:seal research": null,
  "wdn:seerray lab": null,
  "wdn:sensenova": null,
  "wdn:show lab": null,
@@ -5868,6 +5989,7 @@
  "wdn:unsw nlp": null,
  "wdn:vambo ai": null,
  "wdn:veritone inc": null,
+ "wdn:vernacvla itali": null,
  "wdn:vext": {
   "lat": 33.5992,
   "lng": -7.62,
@@ -5940,6 +6062,7 @@
   "lng": 128.7536,
   "label": "영남대"
  },
+ "yuqumli kasalliklar kafedrasi, andijon davlat tibbiyot instituti, o'zbekiston": null,
  "zhejiang university": {
   "lat": 30.5216,
   "lng": 120.7195,

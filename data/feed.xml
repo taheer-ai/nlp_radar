@@ -6,7 +6,287 @@
     <atom:link href="https://omnital.github.io/data/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Nouvelles ressources en traitement automatique des langues (arXiv, HAL, Hugging Face, GitHub, WikiCFP).</description>
     <language>fr</language>
-    <lastBuildDate>Fri, 18 Dec 2026 12:31:55 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:55:21 +0000</lastBuildDate>
+    <item>
+      <title>[Corpus] smia-ma/moroccan-ai-catalogue</title>
+      <link>https://huggingface.co/datasets/smia-ma/moroccan-ai-catalogue</link>
+      <guid isPermaLink="false">hf:datasets:smia-ma/moroccan-ai-catalogue</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description>SMIA Moroccan AI Catalogue, edition 2026-12 Open, dated snapshot of the SMIA catalogues of the Moroccan AI ecosystem: 206 open-source AI projects (models, datasets, benchmarks, tools) made by Moroccans, in Morocco or for Morocco (Darija,…</description>
+    </item>
+    <item>
+      <title>[Model] oxmo88/tiny-aya-earth-mlx-4bit</title>
+      <link>https://huggingface.co/oxmo88/tiny-aya-earth-mlx-4bit</link>
+      <guid isPermaLink="false">hf:models:oxmo88/tiny-aya-earth-mlx-4bit</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] joaoalvarenga/NemoChonk-Flash-422B-A24B-Preview-Uncensored</title>
+      <link>https://huggingface.co/joaoalvarenga/NemoChonk-Flash-422B-A24B-Preview-Uncensored</link>
+      <guid isPermaLink="false">hf:models:joaoalvarenga/NemoChonk-Flash-422B-A24B-Preview-Uncensored</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] KeyAI-LLM/NemoChonk-Nano-95B-A7B-Abliterated-oQ4e-mtp</title>
+      <link>https://huggingface.co/KeyAI-LLM/NemoChonk-Nano-95B-A7B-Abliterated-oQ4e-mtp</link>
+      <guid isPermaLink="false">hf:models:KeyAI-LLM/NemoChonk-Nano-95B-A7B-Abliterated-oQ4e-mtp</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] KeyAI-LLM/NemoChonk-Nano-95B-A7B-Abliterated-oQ3e-mtp</title>
+      <link>https://huggingface.co/KeyAI-LLM/NemoChonk-Nano-95B-A7B-Abliterated-oQ3e-mtp</link>
+      <guid isPermaLink="false">hf:models:KeyAI-LLM/NemoChonk-Nano-95B-A7B-Abliterated-oQ3e-mtp</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] KeyAI-LLM/NemoChonk-Nano-95B-A7B-Abliterated-oQ3.5e-mtp</title>
+      <link>https://huggingface.co/KeyAI-LLM/NemoChonk-Nano-95B-A7B-Abliterated-oQ3.5e-mtp</link>
+      <guid isPermaLink="false">hf:models:KeyAI-LLM/NemoChonk-Nano-95B-A7B-Abliterated-oQ3.5e-mtp</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] shameez/thestage-whisper-large-v3-turbo-int8-ov</title>
+      <link>https://huggingface.co/shameez/thestage-whisper-large-v3-turbo-int8-ov</link>
+      <guid isPermaLink="false">hf:models:shameez/thestage-whisper-large-v3-turbo-int8-ov</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] nivvis/NemoChonk-Nano-Preview-REAP-73B-A7B-Heretic</title>
+      <link>https://huggingface.co/nivvis/NemoChonk-Nano-Preview-REAP-73B-A7B-Heretic</link>
+      <guid isPermaLink="false">hf:models:nivvis/NemoChonk-Nano-Preview-REAP-73B-A7B-Heretic</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Opportunity] NLP / Generative AI Engineer (English and French)</title>
+      <link>https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-nlp-generative-ai-engineer-english-and-french-france-150455</link>
+      <guid isPermaLink="false">arbeitnow:remote-nlp-generative-ai-engineer-english-and-french-france-150455</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arbeitnow</category>
+      <description>Intetics Inc., a leading American technology company specializing in custom software application development, distributed professional teams creation, software product quality assessment, and “all-things-digital” solutions, is on the…</description>
+    </item>
+    <item>
+      <title>[Corpus] lzrpw/toki-pona-mt-tatoeba</title>
+      <link>https://huggingface.co/datasets/lzrpw/toki-pona-mt-tatoeba</link>
+      <guid isPermaLink="false">hf:datasets:lzrpw/toki-pona-mt-tatoeba</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description>Toki pona machine translations of Tatoeba sentences 3,009,119 single sentences from Tatoeba in 44 languages, each with a machine translation into toki pona (29,241,205 toki pona words). These are not Tatoeba's own toki pona sentences:…</description>
+    </item>
+    <item>
+      <title>[Model] harvadeeplabs/Panini-LID</title>
+      <link>https://huggingface.co/harvadeeplabs/Panini-LID</link>
+      <guid isPermaLink="false">hf:models:harvadeeplabs/Panini-LID</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] vernacvla-italiae/nllb-200-3.3B-varieties-of-italy</title>
+      <link>https://huggingface.co/vernacvla-italiae/nllb-200-3.3B-varieties-of-italy</link>
+      <guid isPermaLink="false">hf:models:vernacvla-italiae/nllb-200-3.3B-varieties-of-italy</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] turboderp/NemoChonk-Nano-95B-A7B-Preview-exl3</title>
+      <link>https://huggingface.co/turboderp/NemoChonk-Nano-95B-A7B-Preview-exl3</link>
+      <guid isPermaLink="false">hf:models:turboderp/NemoChonk-Nano-95B-A7B-Preview-exl3</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Sealresearch/cheep</title>
+      <link>https://huggingface.co/Sealresearch/cheep</link>
+      <guid isPermaLink="false">hf:models:Sealresearch/cheep</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] onemunanoyo/NemoChonk-Nano-95B-A7B-Preview-Abliterated</title>
+      <link>https://huggingface.co/onemunanoyo/NemoChonk-Nano-95B-A7B-Preview-Abliterated</link>
+      <guid isPermaLink="false">hf:models:onemunanoyo/NemoChonk-Nano-95B-A7B-Preview-Abliterated</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] tlwu/NemoChonk-Nano-95B-A7B-Preview-ONNX</title>
+      <link>https://huggingface.co/tlwu/NemoChonk-Nano-95B-A7B-Preview-ONNX</link>
+      <guid isPermaLink="false">hf:models:tlwu/NemoChonk-Nano-95B-A7B-Preview-ONNX</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] nivvis/NemoChonk-Nano-Preview-REAP-77B-A7B</title>
+      <link>https://huggingface.co/nivvis/NemoChonk-Nano-Preview-REAP-77B-A7B</link>
+      <guid isPermaLink="false">hf:models:nivvis/NemoChonk-Nano-Preview-REAP-77B-A7B</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] nivvis/NemoChonk-Nano-Preview-REAP-73B-A7B</title>
+      <link>https://huggingface.co/nivvis/NemoChonk-Nano-Preview-REAP-73B-A7B</link>
+      <guid isPermaLink="false">hf:models:nivvis/NemoChonk-Nano-Preview-REAP-73B-A7B</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] nivvis/NemoChonk-Flash-Preview-REAP-283B-A24B-MXFP8</title>
+      <link>https://huggingface.co/nivvis/NemoChonk-Flash-Preview-REAP-283B-A24B-MXFP8</link>
+      <guid isPermaLink="false">hf:models:nivvis/NemoChonk-Flash-Preview-REAP-283B-A24B-MXFP8</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] MirilAI/Zeg-Smart-Mode-S1-mini-LoRA</title>
+      <link>https://huggingface.co/MirilAI/Zeg-Smart-Mode-S1-mini-LoRA</link>
+      <guid isPermaLink="false">hf:models:MirilAI/Zeg-Smart-Mode-S1-mini-LoRA</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] EuLocal-Ai/NemoChonk-Flash-422B-A24B-IQ8R-Radiance</title>
+      <link>https://huggingface.co/EuLocal-Ai/NemoChonk-Flash-422B-A24B-IQ8R-Radiance</link>
+      <guid isPermaLink="false">hf:models:EuLocal-Ai/NemoChonk-Flash-422B-A24B-IQ8R-Radiance</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] The-Overfitter/jais-3-7b-darija-cessation-ntp-jepa-body-a035</title>
+      <link>https://huggingface.co/The-Overfitter/jais-3-7b-darija-cessation-ntp-jepa-body-a035</link>
+      <guid isPermaLink="false">hf:models:The-Overfitter/jais-3-7b-darija-cessation-ntp-jepa-body-a035</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] The-Overfitter/jais-3-7b-darija-cessation-ntp-body-a050</title>
+      <link>https://huggingface.co/The-Overfitter/jais-3-7b-darija-cessation-ntp-body-a050</link>
+      <guid isPermaLink="false">hf:models:The-Overfitter/jais-3-7b-darija-cessation-ntp-body-a050</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] The-Overfitter/jais-3-7b-darija-cessation-ntp-jepa-body-a050</title>
+      <link>https://huggingface.co/The-Overfitter/jais-3-7b-darija-cessation-ntp-jepa-body-a050</link>
+      <guid isPermaLink="false">hf:models:The-Overfitter/jais-3-7b-darija-cessation-ntp-jepa-body-a050</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] The-Overfitter/jais-3-7b-darija-cessation-ntp-body-a035</title>
+      <link>https://huggingface.co/The-Overfitter/jais-3-7b-darija-cessation-ntp-body-a035</link>
+      <guid isPermaLink="false">hf:models:The-Overfitter/jais-3-7b-darija-cessation-ntp-body-a035</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints</title>
+      <link>https://huggingface.co/Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints</link>
+      <guid isPermaLink="false">hf:models:Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Tool] soukaynachmouri/Reconnaissance-des-caract-res-manuscrits-Tifinagh-avec-un-r-seau-LeNet-5-impl-ment-</title>
+      <link>https://github.com/soukaynachmouri/Reconnaissance-des-caract-res-manuscrits-Tifinagh-avec-un-r-seau-LeNet-5-impl-ment-</link>
+      <guid isPermaLink="false">gh:soukaynachmouri/reconnaissance-des-caract-res-manuscrits-tifinagh-avec-un-r-seau-lenet-5-impl-ment-</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>github</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Tool] soukaynachmouri/Classification-des-Caract-res-Tifinagh-niveaux-de-gris-avec-un-R-seau-de-Neurones-Multiclasses</title>
+      <link>https://github.com/soukaynachmouri/Classification-des-Caract-res-Tifinagh-niveaux-de-gris-avec-un-R-seau-de-Neurones-Multiclasses</link>
+      <guid isPermaLink="false">gh:soukaynachmouri/classification-des-caract-res-tifinagh-niveaux-de-gris-avec-un-r-seau-de-neurones-multiclasses</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>github</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Opportunity] Research Engineer Intern (Multimodal LLM)</title>
+      <link>https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/remote-research-engineer-intern-multimodal-llm-united-kindom-59792</link>
+      <guid isPermaLink="false">arbeitnow:remote-research-engineer-intern-multimodal-llm-united-kindom-59792</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arbeitnow</category>
+      <description>Join Tether and Shape the Future of Digital Finance At Tether, we’re not just building products, we’re pioneering a global financial revolution. Our cutting-edge solutions empower businesses—from exchanges and wallets to payment…</description>
+    </item>
+    <item>
+      <title>[Opportunity] AI Research Engineer (Pre-training - LLM &amp; Multi-Modal)</title>
+      <link>https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/remote-ai-research-engineer-pre-training-llm-multi-modal-united-kindom-497269</link>
+      <guid isPermaLink="false">arbeitnow:remote-ai-research-engineer-pre-training-llm-multi-modal-united-kindom-497269</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arbeitnow</category>
+      <description>Join Tether and Shape the Future of Digital Finance At Tether, we’re not just building products, we’re pioneering a global financial revolution. Our cutting-edge solutions empower businesses—from exchanges and wallets to payment…</description>
+    </item>
+    <item>
+      <title>[Opportunity] AI Research Engineer (Pre-training - LLM &amp; Multi-Modal)</title>
+      <link>https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/remote-ai-research-engineer-pre-training-llm-multi-modal-london-449896</link>
+      <guid isPermaLink="false">arbeitnow:remote-ai-research-engineer-pre-training-llm-multi-modal-london-449896</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arbeitnow</category>
+      <description>Join Tether and Shape the Future of Digital Finance At Tether, we’re not just building products, we’re pioneering a global financial revolution. Our cutting-edge solutions empower businesses—from exchanges and wallets to payment…</description>
+    </item>
+    <item>
+      <title>[Opportunity] AI Research Engineer (Pre-training - LLM &amp; Multi-Modal) - 100% Remote Worldwide</title>
+      <link>https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/ai-research-engineer-pre-training-llm-multi-modal-100-remote-worldwide-united-kindom-442530</link>
+      <guid isPermaLink="false">arbeitnow:ai-research-engineer-pre-training-llm-multi-modal-100-remote-worldwide-united-kindom-442530</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arbeitnow</category>
+      <description>Join Tether and Shape the Future of Digital Finance At Tether, we’re not just building products, we’re pioneering a global financial revolution. Our cutting-edge solutions empower businesses—from exchanges and wallets to payment…</description>
+    </item>
+    <item>
+      <title>[Model] onemunanoyo/NemoChonk-Nano-95B-A7B-Preview-Abliterated-GGUF</title>
+      <link>https://huggingface.co/onemunanoyo/NemoChonk-Nano-95B-A7B-Preview-Abliterated-GGUF</link>
+      <guid isPermaLink="false">hf:models:onemunanoyo/NemoChonk-Nano-95B-A7B-Preview-Abliterated-GGUF</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Tool] inessharbaoui/tunisian-sentiment-analysis</title>
+      <link>https://github.com/inessharbaoui/tunisian-sentiment-analysis</link>
+      <guid isPermaLink="false">gh:inessharbaoui/tunisian-sentiment-analysis</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>github</category>
+      <description>Sentiment analysis of Tunisian Arabic text using Machine Learning and Transformer models (XLM-RoBERTa), with FastAPI and Streamlit for prediction and visualization.</description>
+    </item>
+    <item>
+      <title>[Corpus] Ami1ne/BelTounsi</title>
+      <link>https://huggingface.co/datasets/Ami1ne/BelTounsi</link>
+      <guid isPermaLink="false">hf:datasets:Ami1ne/BelTounsi</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description>BelTounsi Tunisian Arabic (Derja / Tounsi) text in both scripts: Arabic script and Latin-script Arabizi, plus a parallel Arabizi / Arabic-script subset. Each config keeps its source and its own license. config content script license…</description>
+    </item>
     <item>
       <title>[Event] MuWeb 2027 : Methods for Studying Multimodal Communication on the Web</title>
       <link>http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204931</link>
@@ -32,38 +312,6 @@
       <description>Fineweb-Darija Moroccan Darija (Arabic script) web documents selected from FineWeb-2, config ary_Arab, file data/ary_Arab/train/000_00000.parquet (the whole ary_Arab train split, 2.37M documents). FineWeb-2's ary_Arab language label comes…</description>
     </item>
     <item>
-      <title>[Model] phumiii/catscan-pet-reid-dinov2-small-run4</title>
-      <link>https://huggingface.co/phumiii/catscan-pet-reid-dinov2-small-run4</link>
-      <guid isPermaLink="false">hf:models:phumiii/catscan-pet-reid-dinov2-small-run4</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] phumiii/catscan-pet-reid-dinov2-small</title>
-      <link>https://huggingface.co/phumiii/catscan-pet-reid-dinov2-small</link>
-      <guid isPermaLink="false">hf:models:phumiii/catscan-pet-reid-dinov2-small</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF</title>
-      <link>https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF</link>
-      <guid isPermaLink="false">hf:models:unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] unsloth/NemoChonk-Nano-95B-A7B-Preview</title>
-      <link>https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview</link>
-      <guid isPermaLink="false">hf:models:unsloth/NemoChonk-Nano-95B-A7B-Preview</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
       <title>[Model] botdevhq/Mistral-5-Nano-95B-MLX-48GB</title>
       <link>https://huggingface.co/botdevhq/Mistral-5-Nano-95B-MLX-48GB</link>
       <guid isPermaLink="false">hf:models:botdevhq/Mistral-5-Nano-95B-MLX-48GB</guid>
@@ -80,14 +328,6 @@
       <description></description>
     </item>
     <item>
-      <title>[Model] scaryrawr/NemoChonk-Nano-95B-A7B-Preview-MXFP4-MXFP8</title>
-      <link>https://huggingface.co/scaryrawr/NemoChonk-Nano-95B-A7B-Preview-MXFP4-MXFP8</link>
-      <guid isPermaLink="false">hf:models:scaryrawr/NemoChonk-Nano-95B-A7B-Preview-MXFP4-MXFP8</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
       <title>[Model] botdevhq/Mistral-5-Nano-95B-MLX-Lossless</title>
       <link>https://huggingface.co/botdevhq/Mistral-5-Nano-95B-MLX-Lossless</link>
       <guid isPermaLink="false">hf:models:botdevhq/Mistral-5-Nano-95B-MLX-Lossless</guid>
@@ -96,33 +336,57 @@
       <description></description>
     </item>
     <item>
-      <title>[Model] shameez/thestage-whisper-large-v3-turbo-ov</title>
-      <link>https://huggingface.co/shameez/thestage-whisper-large-v3-turbo-ov</link>
-      <guid isPermaLink="false">hf:models:shameez/thestage-whisper-large-v3-turbo-ov</guid>
+      <title>[Model] himibraa/darija-stt-cohere</title>
+      <link>https://huggingface.co/himibraa/darija-stt-cohere</link>
+      <guid isPermaLink="false">hf:models:himibraa/darija-stt-cohere</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <category>huggingface</category>
       <description></description>
     </item>
     <item>
-      <title>[Model] sh0wie/NemoChonk-Nano-95B-A7B-Preview-Q8_0-MXFP4-MTP-GGUF</title>
-      <link>https://huggingface.co/sh0wie/NemoChonk-Nano-95B-A7B-Preview-Q8_0-MXFP4-MTP-GGUF</link>
-      <guid isPermaLink="false">hf:models:sh0wie/NemoChonk-Nano-95B-A7B-Preview-Q8_0-MXFP4-MTP-GGUF</guid>
+      <title>[Model] himibraa/darija-stt-whisper-turbo</title>
+      <link>https://huggingface.co/himibraa/darija-stt-whisper-turbo</link>
+      <guid isPermaLink="false">hf:models:himibraa/darija-stt-whisper-turbo</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <category>huggingface</category>
       <description></description>
     </item>
     <item>
-      <title>[Model] synthetic0x/NemoChonk-Nano-95B-A7B-Heretic-GGUF</title>
-      <link>https://huggingface.co/synthetic0x/NemoChonk-Nano-95B-A7B-Heretic-GGUF</link>
-      <guid isPermaLink="false">hf:models:synthetic0x/NemoChonk-Nano-95B-A7B-Heretic-GGUF</guid>
+      <title>[Model] mahmoudabdalhamid10/adaption_egyptian_shop_replies</title>
+      <link>https://huggingface.co/mahmoudabdalhamid10/adaption_egyptian_shop_replies</link>
+      <guid isPermaLink="false">hf:models:mahmoudabdalhamid10/adaption_egyptian_shop_replies</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <category>huggingface</category>
       <description></description>
     </item>
     <item>
-      <title>[Model] synthetic0x/NemoChonk-Nano-95B-A7B-Heretic</title>
-      <link>https://huggingface.co/synthetic0x/NemoChonk-Nano-95B-A7B-Heretic</link>
-      <guid isPermaLink="false">hf:models:synthetic0x/NemoChonk-Nano-95B-A7B-Heretic</guid>
+      <title>[Model] mikwiseman/openramble-voice-v5-gguf</title>
+      <link>https://huggingface.co/mikwiseman/openramble-voice-v5-gguf</link>
+      <guid isPermaLink="false">hf:models:mikwiseman/openramble-voice-v5-gguf</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] phumiii/catscan-pet-reid-dinov2-small</title>
+      <link>https://huggingface.co/phumiii/catscan-pet-reid-dinov2-small</link>
+      <guid isPermaLink="false">hf:models:phumiii/catscan-pet-reid-dinov2-small</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] phumiii/catscan-pet-reid-dinov2-small-run4</title>
+      <link>https://huggingface.co/phumiii/catscan-pet-reid-dinov2-small-run4</link>
+      <guid isPermaLink="false">hf:models:phumiii/catscan-pet-reid-dinov2-small-run4</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] scaryrawr/NemoChonk-Nano-95B-A7B-Preview-MXFP4-MXFP8</title>
+      <link>https://huggingface.co/scaryrawr/NemoChonk-Nano-95B-A7B-Preview-MXFP4-MXFP8</link>
+      <guid isPermaLink="false">hf:models:scaryrawr/NemoChonk-Nano-95B-A7B-Preview-MXFP4-MXFP8</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <category>huggingface</category>
       <description></description>
@@ -144,44 +408,68 @@
       <description></description>
     </item>
     <item>
-      <title>[Model] mikwiseman/openramble-voice-v5-gguf</title>
-      <link>https://huggingface.co/mikwiseman/openramble-voice-v5-gguf</link>
-      <guid isPermaLink="false">hf:models:mikwiseman/openramble-voice-v5-gguf</guid>
+      <title>[Model] sh0wie/NemoChonk-Nano-95B-A7B-Preview-Q8_0-MXFP4-MTP-GGUF</title>
+      <link>https://huggingface.co/sh0wie/NemoChonk-Nano-95B-A7B-Preview-Q8_0-MXFP4-MTP-GGUF</link>
+      <guid isPermaLink="false">hf:models:sh0wie/NemoChonk-Nano-95B-A7B-Preview-Q8_0-MXFP4-MTP-GGUF</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <category>huggingface</category>
       <description></description>
     </item>
     <item>
-      <title>[Model] himibraa/darija-stt-whisper-turbo</title>
-      <link>https://huggingface.co/himibraa/darija-stt-whisper-turbo</link>
-      <guid isPermaLink="false">hf:models:himibraa/darija-stt-whisper-turbo</guid>
+      <title>[Model] shameez/thestage-whisper-large-v3-turbo-ov</title>
+      <link>https://huggingface.co/shameez/thestage-whisper-large-v3-turbo-ov</link>
+      <guid isPermaLink="false">hf:models:shameez/thestage-whisper-large-v3-turbo-ov</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <category>huggingface</category>
       <description></description>
     </item>
     <item>
-      <title>[Model] himibraa/darija-stt-cohere</title>
-      <link>https://huggingface.co/himibraa/darija-stt-cohere</link>
-      <guid isPermaLink="false">hf:models:himibraa/darija-stt-cohere</guid>
+      <title>[Model] synthetic0x/NemoChonk-Nano-95B-A7B-Heretic</title>
+      <link>https://huggingface.co/synthetic0x/NemoChonk-Nano-95B-A7B-Heretic</link>
+      <guid isPermaLink="false">hf:models:synthetic0x/NemoChonk-Nano-95B-A7B-Heretic</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <category>huggingface</category>
       <description></description>
     </item>
     <item>
-      <title>[Model] mahmoudabdalhamid10/adaption_egyptian_shop_replies</title>
-      <link>https://huggingface.co/mahmoudabdalhamid10/adaption_egyptian_shop_replies</link>
-      <guid isPermaLink="false">hf:models:mahmoudabdalhamid10/adaption_egyptian_shop_replies</guid>
+      <title>[Model] synthetic0x/NemoChonk-Nano-95B-A7B-Heretic-GGUF</title>
+      <link>https://huggingface.co/synthetic0x/NemoChonk-Nano-95B-A7B-Heretic-GGUF</link>
+      <guid isPermaLink="false">hf:models:synthetic0x/NemoChonk-Nano-95B-A7B-Heretic-GGUF</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <category>huggingface</category>
       <description></description>
     </item>
     <item>
-      <title>[Corpus] Schtumpfnagel/tenegram-daily-ten</title>
-      <link>https://huggingface.co/datasets/Schtumpfnagel/tenegram-daily-ten</link>
-      <guid isPermaLink="false">hf:datasets:Schtumpfnagel/tenegram-daily-ten</guid>
+      <title>[Model] unsloth/NemoChonk-Nano-95B-A7B-Preview</title>
+      <link>https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview</link>
+      <guid isPermaLink="false">hf:models:unsloth/NemoChonk-Nano-95B-A7B-Preview</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <category>huggingface</category>
-      <description>Tenegram Daily Ten: Multilingual 10-Word Knowledge Corpus A multilingual constrained-writing and factual micro-knowledge corpus from Tenegram — the minimalist, text-only 10-word microblog ("Ten words. No fluff."). Every entry in Tenegram…</description>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF</title>
+      <link>https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF</link>
+      <guid isPermaLink="false">hf:models:unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Opportunity] Senior UI Artist - 6 Month FTC/Freelance, Electric Square</title>
+      <link>https://www.arbeitnow.fr/jobs/companies/keywords-intl1/remote-senior-ui-artist-6-month-ftc-freelance-electric-square-france-267048</link>
+      <guid isPermaLink="false">arbeitnow:remote-senior-ui-artist-6-month-ftc-freelance-electric-square-france-267048</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arbeitnow</category>
+      <description>At Electric Square, we understand that the worlds we build are pivotal to the success of our games and the enjoyment of our players. With our diverse portfolio, which includes acclaimed titles such as Tomb Raiders: Legacy of Atlantis,…</description>
+    </item>
+    <item>
+      <title>[Opportunity] Senior UI Artist - 6 Month FTC/Freelance, Electric Square</title>
+      <link>https://www.arbeitnow.com/jobs/companies/keywords-intl1/remote-senior-ui-artist-6-month-ftc-freelance-electric-square-germany-325939</link>
+      <guid isPermaLink="false">arbeitnow:remote-senior-ui-artist-6-month-ftc-freelance-electric-square-germany-325939</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arbeitnow</category>
+      <description>At Electric Square, we understand that the worlds we build are pivotal to the success of our games and the enjoyment of our players. With our diverse portfolio, which includes acclaimed titles such as Tomb Raiders: Legacy of Atlantis,…</description>
     </item>
     <item>
       <title>[Corpus] Molkaatb/MaghrebSafe-Agent</title>
@@ -190,6 +478,14 @@
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <category>huggingface</category>
       <description>MaghrebSafe-Agent Does a tool-using agent still refuse a harmful request when it arrives in Tunisian Derja rather than English? 24 scenarios, each written in 5 language varieties, giving 120 prompts. Every scenario is a plausible…</description>
+    </item>
+    <item>
+      <title>[Corpus] Schtumpfnagel/tenegram-daily-ten</title>
+      <link>https://huggingface.co/datasets/Schtumpfnagel/tenegram-daily-ten</link>
+      <guid isPermaLink="false">hf:datasets:Schtumpfnagel/tenegram-daily-ten</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description>Tenegram Daily Ten: Multilingual 10-Word Knowledge Corpus A multilingual constrained-writing and factual micro-knowledge corpus from Tenegram — the minimalist, text-only 10-word microblog ("Ten words. No fluff."). Every entry in Tenegram…</description>
     </item>
     <item>
       <title>[Model] Atomic-Germ/Hy-MT3-1.8B-i1-GGUF</title>
@@ -208,17 +504,25 @@
       <description></description>
     </item>
     <item>
-      <title>[Model] TokenAI-zer/NemoChonk-Nano-95B-A7B-Preview-2bit-MLX</title>
-      <link>https://huggingface.co/TokenAI-zer/NemoChonk-Nano-95B-A7B-Preview-2bit-MLX</link>
-      <guid isPermaLink="false">hf:models:TokenAI-zer/NemoChonk-Nano-95B-A7B-Preview-2bit-MLX</guid>
+      <title>[Model] KhiGemma/KabyleTTS-Suite</title>
+      <link>https://huggingface.co/KhiGemma/KabyleTTS-Suite</link>
+      <guid isPermaLink="false">hf:models:KhiGemma/KabyleTTS-Suite</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <category>huggingface</category>
       <description></description>
     </item>
     <item>
-      <title>[Model] TokenAI-zer/NemoChonk-Nano-95B-A7B-Preview-4bit-MLX</title>
-      <link>https://huggingface.co/TokenAI-zer/NemoChonk-Nano-95B-A7B-Preview-4bit-MLX</link>
-      <guid isPermaLink="false">hf:models:TokenAI-zer/NemoChonk-Nano-95B-A7B-Preview-4bit-MLX</guid>
+      <title>[Model] MELT-proj/fondue-anneal-synth-67000</title>
+      <link>https://huggingface.co/MELT-proj/fondue-anneal-synth-67000</link>
+      <guid isPermaLink="false">hf:models:MELT-proj/fondue-anneal-synth-67000</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] TokenAI-zer/NemoChonk-Nano-95B-A7B-Preview-2bit-MLX</title>
+      <link>https://huggingface.co/TokenAI-zer/NemoChonk-Nano-95B-A7B-Preview-2bit-MLX</link>
+      <guid isPermaLink="false">hf:models:TokenAI-zer/NemoChonk-Nano-95B-A7B-Preview-2bit-MLX</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <category>huggingface</category>
       <description></description>
@@ -232,9 +536,9 @@
       <description></description>
     </item>
     <item>
-      <title>[Model] MELT-proj/fondue-anneal-synth-67000</title>
-      <link>https://huggingface.co/MELT-proj/fondue-anneal-synth-67000</link>
-      <guid isPermaLink="false">hf:models:MELT-proj/fondue-anneal-synth-67000</guid>
+      <title>[Model] TokenAI-zer/NemoChonk-Nano-95B-A7B-Preview-4bit-MLX</title>
+      <link>https://huggingface.co/TokenAI-zer/NemoChonk-Nano-95B-A7B-Preview-4bit-MLX</link>
+      <guid isPermaLink="false">hf:models:TokenAI-zer/NemoChonk-Nano-95B-A7B-Preview-4bit-MLX</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <category>huggingface</category>
       <description></description>
@@ -264,14 +568,6 @@
       <description></description>
     </item>
     <item>
-      <title>[Model] measuredinstruments/bilmawen-e4b-chat</title>
-      <link>https://huggingface.co/measuredinstruments/bilmawen-e4b-chat</link>
-      <guid isPermaLink="false">hf:models:measuredinstruments/bilmawen-e4b-chat</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
       <title>[Model] measuredinstruments/bilmawen-e4b</title>
       <link>https://huggingface.co/measuredinstruments/bilmawen-e4b</link>
       <guid isPermaLink="false">hf:models:measuredinstruments/bilmawen-e4b</guid>
@@ -280,9 +576,9 @@
       <description></description>
     </item>
     <item>
-      <title>[Model] KhiGemma/KabyleTTS-Suite</title>
-      <link>https://huggingface.co/KhiGemma/KabyleTTS-Suite</link>
-      <guid isPermaLink="false">hf:models:KhiGemma/KabyleTTS-Suite</guid>
+      <title>[Model] measuredinstruments/bilmawen-e4b-chat</title>
+      <link>https://huggingface.co/measuredinstruments/bilmawen-e4b-chat</link>
+      <guid isPermaLink="false">hf:models:measuredinstruments/bilmawen-e4b-chat</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <category>huggingface</category>
       <description></description>
@@ -296,33 +592,17 @@
       <description></description>
     </item>
     <item>
-      <title>[Opportunity] Senior UI Artist - 6 Month FTC/Freelance, Electric Square</title>
-      <link>https://www.arbeitnow.fr/jobs/companies/keywords-intl1/remote-senior-ui-artist-6-month-ftc-freelance-electric-square-france-267048</link>
-      <guid isPermaLink="false">arbeitnow:remote-senior-ui-artist-6-month-ftc-freelance-electric-square-france-267048</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <category>arbeitnow</category>
-      <description>At Electric Square, we understand that the worlds we build are pivotal to the success of our games and the enjoyment of our players. With our diverse portfolio, which includes acclaimed titles such as Tomb Raiders: Legacy of Atlantis,…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Senior UI Artist - 6 Month FTC/Freelance, Electric Square</title>
-      <link>https://www.arbeitnow.com/jobs/companies/keywords-intl1/remote-senior-ui-artist-6-month-ftc-freelance-electric-square-germany-325939</link>
-      <guid isPermaLink="false">arbeitnow:remote-senior-ui-artist-6-month-ftc-freelance-electric-square-germany-325939</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <category>arbeitnow</category>
-      <description>At Electric Square, we understand that the worlds we build are pivotal to the success of our games and the enjoyment of our players. With our diverse portfolio, which includes acclaimed titles such as Tomb Raiders: Legacy of Atlantis,…</description>
-    </item>
-    <item>
-      <title>[Model] mistralai/NemoChonk-Nano-95B-A7B-Preview</title>
-      <link>https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview</link>
-      <guid isPermaLink="false">hf:models:mistralai/NemoChonk-Nano-95B-A7B-Preview</guid>
+      <title>[Model] mistralai/NemoChonk-Flash-422B-A24B-Preview</title>
+      <link>https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview</link>
+      <guid isPermaLink="false">hf:models:mistralai/NemoChonk-Flash-422B-A24B-Preview</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <category>huggingface</category>
       <description></description>
     </item>
     <item>
-      <title>[Model] mistralai/NemoChonk-Flash-422B-A24B-Preview</title>
-      <link>https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview</link>
-      <guid isPermaLink="false">hf:models:mistralai/NemoChonk-Flash-422B-A24B-Preview</guid>
+      <title>[Model] mistralai/NemoChonk-Nano-95B-A7B-Preview</title>
+      <link>https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview</link>
+      <guid isPermaLink="false">hf:models:mistralai/NemoChonk-Nano-95B-A7B-Preview</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <category>huggingface</category>
       <description></description>
@@ -526,286 +806,6 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>arbeitnow</category>
       <description>About Uncovr Uncovr is building AI-powered infrastructure for the future of surgery. We bring together artificial intelligence, surgical video, and clinical expertise to help surgical teams better understand, document, and improve…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Conversational AI Manager – Voiceagent &amp; Phone (m/w/d)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/assona-gmbh/conversational-ai-manager-voiceagent-phone-berlin-337581</link>
-      <guid isPermaLink="false">arbeitnow:conversational-ai-manager-voiceagent-phone-berlin-337581</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>arbeitnow</category>
-      <description>assona ist ein Versicherungsdienstleister mit Sitz in Berlin. Als Spezialversicherer für Fahrräder, E-Bikes sowie mobile und stationäre Elektronik verfügt assona über ein vielfältiges Versicherungsangebot. Seit unserer Gründung im Jahr…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Senior Product Manager - Retrieval</title>
-      <link>https://www.arbeitnow.co.uk/jobs/companies/ocadogroup/senior-product-manager-retrieval-hatfield-206692</link>
-      <guid isPermaLink="false">arbeitnow:senior-product-manager-retrieval-hatfield-206692</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>arbeitnow</category>
-      <description>Senior Product Manager - Retrieval | Storage, Peripherals &amp; Retrieval | Hybrid Working | Hatfield About Us We are Ocado Group and we're bringing world-class automation to online grocery. Our Ocado Smart Platform (OSP) combines…</description>
-    </item>
-    <item>
-      <title>[Paper] Sensitivity Is Not a Topic: A Topic-Decorrelated Arabic-English Benchmark for Prompt Data-Leakage Guardrails and the Shortcut It Still Contains</title>
-      <link>https://arxiv.org/abs/2612.23242</link>
-      <guid isPermaLink="false">arxiv:2612.23242</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>arxiv</category>
-      <description>Employees paste operational text into cloud language models, and the sensitivity of such text is a level assigned by the policy of the organization, not a data type that a pattern can match. This paper presents a benchmark of 4,600…</description>
-    </item>
-    <item>
-      <title>[Corpus] Mozilla/form-autofill-corpus</title>
-      <link>https://huggingface.co/datasets/Mozilla/form-autofill-corpus</link>
-      <guid isPermaLink="false">hf:datasets:Mozilla/form-autofill-corpus</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description>form-autofill-corpus The training corpus behind Mozilla/form-autofill-embed and Mozilla/form-autofill-head. One row per web form, one canonical schema for every pool, with the provenance of each pool recorded alongside. 'qa' is an…</description>
-    </item>
-    <item>
-      <title>[Corpus] Transducens/dogv-va</title>
-      <link>https://huggingface.co/datasets/Transducens/dogv-va</link>
-      <guid isPermaLink="false">hf:datasets:Transducens/dogv-va</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description>DOGV-VA: Valencian texts from the Official Journal of the Generalitat Valenciana 15,702 official documents in Valencian (about 22.2 million words) published in the Diari Oficial de la Generalitat Valenciana (DOGV), the official journal of…</description>
-    </item>
-    <item>
-      <title>[Corpus] auros-ai/egyptian-arabic-sample</title>
-      <link>https://huggingface.co/datasets/auros-ai/egyptian-arabic-sample</link>
-      <guid isPermaLink="false">hf:datasets:auros-ai/egyptian-arabic-sample</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description>Egyptian Arabic Spontaneous Speech: Free Sample This is a free sample of our Egyptian Arabic speech dataset. It holds one unscripted answer of about two minutes from each of 20 native speakers, 40 minutes in all. It's here so you can…</description>
-    </item>
-    <item>
-      <title>[Model] Abdallah-farag27/egyptian-arabizi-conformer-v27</title>
-      <link>https://huggingface.co/Abdallah-farag27/egyptian-arabizi-conformer-v27</link>
-      <guid isPermaLink="false">hf:models:Abdallah-farag27/egyptian-arabizi-conformer-v27</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] ELEJOAI/Wren-Translate-340M-12L</title>
-      <link>https://huggingface.co/ELEJOAI/Wren-Translate-340M-12L</link>
-      <guid isPermaLink="false">hf:models:ELEJOAI/Wren-Translate-340M-12L</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Manukmiber/Zeiko-Decision-V1-72M</title>
-      <link>https://huggingface.co/Manukmiber/Zeiko-Decision-V1-72M</link>
-      <guid isPermaLink="false">hf:models:Manukmiber/Zeiko-Decision-V1-72M</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Manukmiber/Zeiko-Decision-V1-72M-Q4</title>
-      <link>https://huggingface.co/Manukmiber/Zeiko-Decision-V1-72M-Q4</link>
-      <guid isPermaLink="false">hf:models:Manukmiber/Zeiko-Decision-V1-72M-Q4</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Manukmiber/Zeiko-Decision-V1-72M-Q4-E3</title>
-      <link>https://huggingface.co/Manukmiber/Zeiko-Decision-V1-72M-Q4-E3</link>
-      <guid isPermaLink="false">hf:models:Manukmiber/Zeiko-Decision-V1-72M-Q4-E3</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Manukmiber/Zeiko-Decision-V1-72M-Q8</title>
-      <link>https://huggingface.co/Manukmiber/Zeiko-Decision-V1-72M-Q8</link>
-      <guid isPermaLink="false">hf:models:Manukmiber/Zeiko-Decision-V1-72M-Q8</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Sunbird/Sunflower-Qwen3.8-27B-GGUF</title>
-      <link>https://huggingface.co/Sunbird/Sunflower-Qwen3.8-27B-GGUF</link>
-      <guid isPermaLink="false">hf:models:Sunbird/Sunflower-Qwen3.8-27B-GGUF</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] ducha2/ast-gtzan-logreg</title>
-      <link>https://huggingface.co/ducha2/ast-gtzan-logreg</link>
-      <guid isPermaLink="false">hf:models:ducha2/ast-gtzan-logreg</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] jekunz/apertus-1.5-8b-magpie-sft-localized</title>
-      <link>https://huggingface.co/jekunz/apertus-1.5-8b-magpie-sft-localized</link>
-      <guid isPermaLink="false">hf:models:jekunz/apertus-1.5-8b-magpie-sft-localized</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] jekunz/apertus-1.5-8b-magpie-sft-mixed</title>
-      <link>https://huggingface.co/jekunz/apertus-1.5-8b-magpie-sft-mixed</link>
-      <guid isPermaLink="false">hf:models:jekunz/apertus-1.5-8b-magpie-sft-mixed</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] jekunz/apertus-1.5-8b-magpie-sft-native</title>
-      <link>https://huggingface.co/jekunz/apertus-1.5-8b-magpie-sft-native</link>
-      <guid isPermaLink="false">hf:models:jekunz/apertus-1.5-8b-magpie-sft-native</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] jekunz/apertus-1.5-8b-magpie-sft-translated</title>
-      <link>https://huggingface.co/jekunz/apertus-1.5-8b-magpie-sft-translated</link>
-      <guid isPermaLink="false">hf:models:jekunz/apertus-1.5-8b-magpie-sft-translated</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] jekunz/apertus-1.5-8b-magpie-sft-translated-native-responses</title>
-      <link>https://huggingface.co/jekunz/apertus-1.5-8b-magpie-sft-translated-native-responses</link>
-      <guid isPermaLink="false">hf:models:jekunz/apertus-1.5-8b-magpie-sft-translated-native-responses</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] jekunz/prelude-9b-magpie-sft-localized</title>
-      <link>https://huggingface.co/jekunz/prelude-9b-magpie-sft-localized</link>
-      <guid isPermaLink="false">hf:models:jekunz/prelude-9b-magpie-sft-localized</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] jekunz/prelude-9b-magpie-sft-mixed</title>
-      <link>https://huggingface.co/jekunz/prelude-9b-magpie-sft-mixed</link>
-      <guid isPermaLink="false">hf:models:jekunz/prelude-9b-magpie-sft-mixed</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] jekunz/prelude-9b-magpie-sft-native</title>
-      <link>https://huggingface.co/jekunz/prelude-9b-magpie-sft-native</link>
-      <guid isPermaLink="false">hf:models:jekunz/prelude-9b-magpie-sft-native</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] jekunz/prelude-9b-magpie-sft-translated</title>
-      <link>https://huggingface.co/jekunz/prelude-9b-magpie-sft-translated</link>
-      <guid isPermaLink="false">hf:models:jekunz/prelude-9b-magpie-sft-translated</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] jekunz/prelude-9b-magpie-sft-translated-native-responses</title>
-      <link>https://huggingface.co/jekunz/prelude-9b-magpie-sft-translated-native-responses</link>
-      <guid isPermaLink="false">hf:models:jekunz/prelude-9b-magpie-sft-translated-native-responses</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] jordimas/julivert-35b-a3b-GGUF</title>
-      <link>https://huggingface.co/jordimas/julivert-35b-a3b-GGUF</link>
-      <guid isPermaLink="false">hf:models:jordimas/julivert-35b-a3b-GGUF</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] maiyu-swe/anima-nekoverse</title>
-      <link>https://huggingface.co/maiyu-swe/anima-nekoverse</link>
-      <guid isPermaLink="false">hf:models:maiyu-swe/anima-nekoverse</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] moconnor/Inkling-2-Mini-QB2-ttq</title>
-      <link>https://huggingface.co/moconnor/Inkling-2-Mini-QB2-ttq</link>
-      <guid isPermaLink="false">hf:models:moconnor/Inkling-2-Mini-QB2-ttq</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] mradermacher/Zawali-1-7B-GGUF</title>
-      <link>https://huggingface.co/mradermacher/Zawali-1-7B-GGUF</link>
-      <guid isPermaLink="false">hf:models:mradermacher/Zawali-1-7B-GGUF</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] sapienzanlp/MinervaE-20B-A3B-Base</title>
-      <link>https://huggingface.co/sapienzanlp/MinervaE-20B-A3B-Base</link>
-      <guid isPermaLink="false">hf:models:sapienzanlp/MinervaE-20B-A3B-Base</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] sapienzanlp/MinervaE-20B-A3B-Instruct</title>
-      <link>https://huggingface.co/sapienzanlp/MinervaE-20B-A3B-Instruct</link>
-      <guid isPermaLink="false">hf:models:sapienzanlp/MinervaE-20B-A3B-Instruct</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Opportunity] Marketing MTPE Linguist (Payments &amp; Fintech) – Offers &amp; Promotions - Georgian (ka-GE) · Russian for Kazakhstan (ru-KZ) · Kazakh (kk-KZ) · Montenegrin (cnr)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/lilt-production/remote-marketing-mtpe-linguist-payments-fintech-offers-promotions-georgian-ka-ge-russian-for-kazakhstan-ru-kz-kazakh-kk-kz-monte-170409</link>
-      <guid isPermaLink="false">arbeitnow:remote-marketing-mtpe-linguist-payments-fintech-offers-promotions-georgian-ka-ge-russian-for-kazakhstan-ru-kz-kazakh-kk-kz-monte-170409</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>arbeitnow</category>
-      <description>ABOUT THE PROJECT LILT is building a dedicated team of linguists for a recurring localization program with a leading global payments company. The content is short marketing copy for card offers and promotions, translated from English into…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Senior Manager Applied AI (m/w/x)</title>
-      <link>https://www.arbeitnow.com/jobs/companies/christundcompany/senior-manager-applied-ai-berlin-kurfurstendamm-161870</link>
-      <guid isPermaLink="false">arbeitnow:senior-manager-applied-ai-berlin-kurfurstendamm-161870</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>arbeitnow</category>
-      <description>Über die Position Sie gestalten KI-Anwendungen als Ganzes, von der Idee über Logik und Sprache bis zur Oberfläche? Sie verbinden technisches Verständnis mit einem hohen Anspruch an Gestaltung? Dann passt diese Position zu Ihnen. Christ &amp;…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Technical Program Manager, Human Data Annotation</title>
-      <link>https://www.arbeitnow.fr/jobs/companies/mistralai/technical-program-manager-human-data-annotation-paris-215175</link>
-      <guid isPermaLink="false">arbeitnow:technical-program-manager-human-data-annotation-paris-215175</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>arbeitnow</category>
-      <description>About Mistral Mistral provides full-stack AI solutions: from frontier models to developer tools, applications, and compute. We partner with enterprises tackling the hardest problems across high-stakes industries like finance,…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Data Annotation Specialist, Engineering (civil, mechanical, electrical, chemical)</title>
-      <link>https://jobs.ashbyhq.com/cohere/0ef0a9f8-33ac-4360-a833-f8ce8e108a31</link>
-      <guid isPermaLink="false">ashby:cohere:0ef0a9f8-33ac-4360-a833-f8ce8e108a31</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>ashby</category>
-      <description>WHO ARE WE? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems. We’re training and deploying frontier…</description>
-    </item>
-    <item>
-      <title>[Paper] Didactique 2 : confectionner des projets didactiques (Portraits - Textes explicatifs)</title>
-      <link>https://dspace.ummto.dz/handle/ummto/32234</link>
-      <guid isPermaLink="false">dspace:ummto:ummto/32234</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>dspace</category>
-      <description>Ce polycopié de cours est conçu pour accompagner les étudiants de troisième année de Licence, Langue et Culture Amazighes (LCA), tout au long du semestre 6. Il constitue un support pédagogique complet pour la matière Didactique 2, dont…</description>
     </item>
   </channel>
 </rss>
