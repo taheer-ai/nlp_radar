@@ -239,6 +239,11 @@
   "lng": 116.3098,
   "label": "北京理工大学"
  },
+ "beijing university of technology": {
+  "lat": 39.8739,
+  "lng": 116.4772,
+  "label": "北京工业大学"
+ },
  "bellinzona": {
   "lat": 46.1921,
   "lng": 9.0206,
@@ -283,6 +288,11 @@
   "lat": 41.1174,
   "lng": 29.0038,
   "label": "Beykent Üniversitesi Ayazağa - Maslak Yerleşkesi"
+ },
+ "bielefeld university": {
+  "lat": 52.0445,
+  "lng": 8.4927,
+  "label": "Hochschule Bielefeld - Hauptgebäude"
  },
  "bingöl university": {
   "lat": 38.9009,
@@ -382,6 +392,16 @@
   "label": "Centre National de la Recherche Scientifique"
  },
  "centre of excellence for photoconversion, vinča institute of nuclear sciences, national institute of the republic of serbia, university of belgrade": null,
+ "centro de investigación en matemáticas": {
+  "lat": 21.0421,
+  "lng": -101.2608,
+  "label": "Centro de Investigación en Matemáticas (CIMAT)"
+ },
+ "centro de investigación en matemáticas (cimat)": {
+  "lat": 21.0421,
+  "lng": -101.2608,
+  "label": "Centro de Investigación en Matemáticas (CIMAT)"
+ },
  "centro de investigación y de estudios avanzados del instituto politécnico nacional": null,
  "centro de linguística": {
   "lat": 19.4371,
@@ -408,6 +428,11 @@
   "lng": 13.3487,
   "label": "Institut für Rechtsmedizin der Charité Universitätsmedizin Berlin"
  },
+ "charles university": {
+  "lat": 50.0889,
+  "lng": 14.4163,
+  "label": "Filozofická fakulta Univerzity Karlovy"
+ },
  "chemnitz university of technology": {
   "lat": 50.8142,
   "lng": 12.9294,
@@ -433,6 +458,7 @@
   "lng": -82.8374,
   "label": "Clemson University"
  },
+ "clic-d / iulma, university of alicante, spain": null,
  "coburg university of applied sciences": {
   "lat": 50.2651,
   "lng": 10.952,
@@ -1016,6 +1042,10 @@
   "location": "Sri Lanka",
   "name": "Heshan Sanjuka"
  },
+ "gh:hg552": {
+  "location": null,
+  "name": "hg552"
+ },
  "gh:hitkeeen": null,
  "gh:hkuds": {
   "location": "Hong Kong",
@@ -1576,6 +1606,10 @@
  "gh:y3nk0": {
   "location": "Athens, Greece",
   "name": "Konstantinos Skianis"
+ },
+ "gh:yang-yizhe": {
+  "location": null,
+  "name": "yang-yizhe"
  },
  "gh:yash-2704": {
   "location": null,
@@ -2196,6 +2230,7 @@
  "hf:ego-ai": {
   "fullname": "ego"
  },
+ "hf:ehabnegm": null,
  "hf:eidora": {
   "fullname": "eidora.org"
  },
@@ -2235,6 +2270,7 @@
  },
  "hf:evanslur": null,
  "hf:exaistudio": null,
+ "hf:exclusivemovies": null,
  "hf:exclusivemoviesofficial": {
   "fullname": "Exclusive Movies LTD"
  },
@@ -2246,6 +2282,9 @@
   "fullname": "AI at Meta"
  },
  "hf:facedev0": null,
+ "hf:fairforth": {
+  "fullname": "Fairforth AI"
+ },
  "hf:fares5462": null,
  "hf:fastflowlm": null,
  "hf:fdnai": null,
@@ -2257,6 +2296,7 @@
  "hf:fineenvs": {
   "fullname": "FineEnvs"
  },
+ "hf:fiore-lab": null,
  "hf:fishaudio": {
   "fullname": "Fish Audio"
  },
@@ -2388,6 +2428,7 @@
  "hf:hoahoang62729": null,
  "hf:hoanglinhn0": null,
  "hf:hodvard": null,
+ "hf:honkware": null,
  "hf:horizon-labs": null,
  "hf:hosstia": null,
  "hf:howardrodriguez": null,
@@ -2561,6 +2602,7 @@
  "hf:krynexlabs": null,
  "hf:kushan1232222": null,
  "hf:kwar9898": null,
+ "hf:kyaky": null,
  "hf:l3zzri": null,
  "hf:ladinomendes": null,
  "hf:laion": {
@@ -2576,6 +2618,9 @@
  },
  "hf:latam-gpt": {
   "fullname": "LatamGPT"
+ },
+ "hf:lazylabo": {
+  "fullname": "Lazylabo"
  },
  "hf:lbourdois": null,
  "hf:lego-x": {
@@ -2593,6 +2638,9 @@
   "fullname": "Linguonnx"
  },
  "hf:lingvanex": null,
+ "hf:lion-ai": {
+  "fullname": "thelion.ai"
+ },
  "hf:lipik": {
   "fullname": "Lipik"
  },
@@ -2746,6 +2794,7 @@
  "hf:moconnor": null,
  "hf:modrill": null,
  "hf:mohamedsaousaou": null,
+ "hf:mohamedzaki007": null,
  "hf:mohsaid": null,
  "hf:molinx-ai": {
   "fullname": "MolinX"
@@ -2767,6 +2816,7 @@
  },
  "hf:mpoli": null,
  "hf:mradermacher": null,
+ "hf:mrsirg97-rgb": null,
  "hf:mrsoundmind": null,
  "hf:mscoffeebeans": null,
  "hf:mubarak123456": null,
@@ -2957,6 +3007,9 @@
  "hf:platzi": {
   "fullname": "Platzi Community"
  },
+ "hf:pleias": {
+  "fullname": "PleIAs"
+ },
  "hf:plutonupv": null,
  "hf:polyai": {
   "fullname": "PolyAI"
@@ -3040,6 +3093,7 @@
  "hf:rigau": null,
  "hf:robertbschuette": null,
  "hf:rociourquijo": null,
+ "hf:rocomo": null,
  "hf:rodrigoflorencio": null,
  "hf:roneneldan": null,
  "hf:ropedia-ai": {
@@ -3135,6 +3189,7 @@
  "hf:sigtunnel": null,
  "hf:silasdsc": null,
  "hf:simonleee": null,
+ "hf:simplepotat": null,
  "hf:sinceaihq": {
   "fullname": "Since AI"
  },
@@ -3388,6 +3443,7 @@
   "fullname": "Windstorm Labs"
  },
  "hf:wnt3d": null,
+ "hf:wokler": null,
  "hf:worldcuisines": {
   "fullname": "World Cuisines"
  },
@@ -3482,6 +3538,7 @@
   "lng": -2.008,
   "label": "Ikerbasque"
  },
+ "independent & charles university": null,
  "independent interdisciplinary researcher–scholar | founder, fair + d canon (india, 2025)": null,
  "independent researcher": null,
  "independent researcher in linguistics and translation studies": null,
@@ -3590,6 +3647,11 @@
   "lat": 41.0064,
   "lng": 28.9759,
   "label": "Istanbul"
+ },
+ "itmo university": {
+  "lat": 59.9568,
+  "lng": 30.3087,
+  "label": "Университет ИТМО"
  },
  "izmir bakircay university": {
   "lat": 38.5811,
@@ -4518,6 +4580,11 @@
   "lng": 30.4743,
   "label": "Université nationale Taras-Chevtchenko de Kiev"
  },
+ "tashkent state university of economics": {
+  "lat": 41.3089,
+  "lng": 69.2492,
+  "label": "Toshkent davlat iqtisodiyot universiteti"
+ },
  "tashkent state university of law, department of foreign languages, associate professor (phd).": null,
  "teacher, department of english language,  the university of world economy and diplomacy,  tashkent, uzbekistan": null,
  "teacher, philology, turan international university, namangan, uzbekistan": null,
@@ -4877,6 +4944,11 @@
   "lng": 2.1335,
   "label": "Universitat Ramon Llull"
  },
+ "universiti kebangsaan malaysia": {
+  "lat": 2.9241,
+  "lng": 101.7812,
+  "label": "Universiti Kebangsaan Malaysia"
+ },
  "universiti sains malaysia": {
   "lat": 5.3574,
   "lng": 100.3036,
@@ -4944,6 +5016,7 @@
   "lng": -3.921,
   "label": "Escuela de Magisterio"
  },
+ "university of chieti-pescara": null,
  "university of chinese academy of sciences": {
   "lat": 40.0022,
   "lng": 116.3734,
@@ -5007,6 +5080,11 @@
   "lng": 44.017,
   "label": "Library & Cultural Center of Erbil Polytechnic University"
  },
+ "university of macedonia": {
+  "lat": 40.6251,
+  "lng": 22.9601,
+  "label": "Πανεπιστήμιο Μακεδονίας"
+ },
  "university of manchester": {
   "lat": 53.466,
   "lng": -2.2331,
@@ -5016,6 +5094,11 @@
   "lat": 49.4839,
   "lng": 8.4709,
   "label": "Staatliche Hochschule für Musik und Darstellende Kunst"
+ },
+ "university of maryland, college park": {
+  "lat": 38.9785,
+  "lng": -76.9283,
+  "label": "College Park–University of Maryland"
  },
  "university of michigan": {
   "lat": 42.2942,
@@ -5175,6 +5258,11 @@
   "lat": 49.7876,
   "lng": 9.9338,
   "label": "Technische Hochschule Würzburg-Schweinfurt"
+ },
+ "university of zurich": {
+  "lat": 43.6535,
+  "lng": -79.3884,
+  "label": "Tata Consultancy Services"
  },
  "università degli studi di pavia": {
   "lat": 45.1869,
@@ -5361,6 +5449,8 @@
   "lng": -80.4273,
   "label": "Virginia Tech"
  },
+ "vito; charles university": null,
+ "vsb - technical university of ostrava": null,
  "vtt technical research centre of finland": null,
  "wageningen university & research": {
   "lat": 51.9854,
@@ -5680,6 +5770,7 @@
  "wdn:ernie research": null,
  "wdn:espnet": null,
  "wdn:exclusive movies ltd": null,
+ "wdn:fairforth ai": null,
  "wdn:finedata": null,
  "wdn:fineenvs": null,
  "wdn:fish audio": null,
@@ -5871,6 +5962,13 @@
  "wdn:phoonnx": null,
  "wdn:pipit": null,
  "wdn:platzi community": null,
+ "wdn:pleias": {
+  "lat": 38.2894,
+  "lng": 21.7855,
+  "city": "Pleias",
+  "region": "Grèce",
+  "geo_source": "Wikidata · Pleias"
+ },
  "wdn:polyai": null,
  "wdn:pozdnekov labs": null,
  "wdn:prism ml": null,
@@ -5972,6 +6070,7 @@
  "wdn:the agentic data company": null,
  "wdn:the high satanic church": null,
  "wdn:the ministry of digital technologies of the republic of uzbekistan": null,
+ "wdn:thelion ai": null,
  "wdn:thinking machines lab": null,
  "wdn:tigre g tico lda": null,
  "wdn:tokenai": null,
