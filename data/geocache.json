@@ -216,6 +216,11 @@
   "lng": 2.1164,
   "label": "Barcelona Supercomputing Center"
  },
+ "barcelona, spain": {
+  "lat": 41.3826,
+  "lng": 2.1771,
+  "label": "Barcelone"
+ },
  "basel": {
   "lat": 47.5581,
   "lng": 7.5878,
@@ -332,6 +337,7 @@
   "lng": 90.4245,
   "label": "Brac university"
  },
+ "bratislava university of economics and business": null,
  "british association of sport and exercise medicine": null,
  "broad institute of mit and harvard": null,
  "brock university": {
@@ -459,6 +465,12 @@
   "label": "Clemson University"
  },
  "clic-d / iulma, university of alicante, spain": null,
+ "clinica universidad de navarra": {
+  "lat": 42.8058,
+  "lng": -1.6643,
+  "label": "Nafarroako Unibertsitate Klinika"
+ },
+ "cnr-ismar, institute of marine sciences, italy": null,
  "coburg university of applied sciences": {
   "lat": 50.2651,
   "lng": 10.952,
@@ -605,6 +617,11 @@
   "lng": -63.592,
   "label": "Dalhousie University"
  },
+ "dallas, usa": {
+  "lat": 32.7763,
+  "lng": -96.7969,
+  "label": "Dallas"
+ },
  "data science core, chiba university, chiba, japan": null,
  "data science core, chiba university, chiba, japan; soujoudata inc., tokyo, japan": null,
  "data science lab, university of bern": null,
@@ -681,6 +698,7 @@
  "english language teacher at alfraganus university, independent researcher at chirchik state pedagogical university": null,
  "english language teacher at school no. 1,  jondor district, bukhara region": null,
  "english language teacher, university of economics and pedagogy  (samarkand campus)": null,
+ "environmental genomics and systems biology division, lawrence berkeley national laboratory, berkeley, ca": null,
  "european commission, joint research centre, ispra, italy": null,
  "european molecular biology laboratory, european bioinformatics institute (embl-ebi), wellcome genome campus, hinxton, cambridge, cb10 1sd, uk": null,
  "euskal herriko unibertsitatea": {
@@ -914,6 +932,10 @@
   "location": null,
   "name": "closure5573"
  },
+ "gh:cloveric": {
+  "location": null,
+  "name": "奥森木AWESOME"
+ },
  "gh:codewithnitish01": {
   "location": null,
   "name": "codewithnitish01"
@@ -1009,6 +1031,10 @@
  "gh:georgeguimaraes": {
   "location": "São Paulo, Brazil",
   "name": "George Guimarães"
+ },
+ "gh:getcheap-dev": {
+  "location": null,
+  "name": "Get Cheap AI"
  },
  "gh:gigaetherealos": {
   "location": "Skopje, North Macedonia",
@@ -1227,6 +1253,10 @@
   "location": null,
   "name": "nerverdevs"
  },
+ "gh:nexting-ai": {
+  "location": null,
+  "name": "Nexting"
+ },
  "gh:notasuperhero": {
   "location": null,
   "name": "Arvind Arya"
@@ -1394,6 +1424,10 @@
  "gh:staysup": {
   "location": null,
   "name": "StaysUp"
+ },
+ "gh:sudhendra": {
+  "location": "Dallas, USA",
+  "name": "Sudhendra"
  },
  "gh:superj0107": {
   "location": null,
@@ -1563,6 +1597,10 @@
   "location": "ShenZhen, China",
   "name": "WangZan"
  },
+ "gh:washimfacebook": {
+  "location": null,
+  "name": "washimfacebook"
+ },
  "gh:weavon": {
   "location": null,
   "name": "Weavon"
@@ -1610,6 +1648,10 @@
  "gh:yang-yizhe": {
   "location": null,
   "name": "yang-yizhe"
+ },
+ "gh:yarielorozco6-alt": {
+  "location": null,
+  "name": "yarielorozco6-alt"
  },
  "gh:yash-2704": {
   "location": null,
@@ -1714,6 +1756,11 @@
   "lng": 11.7445,
   "label": "Hallbergmoos"
  },
+ "hamburg": {
+  "lat": 53.5502,
+  "lng": 10.0013,
+  "label": "Hambourg"
+ },
  "hangzhou": {
   "lat": 30.249,
   "lng": 120.2052,
@@ -1723,6 +1770,11 @@
   "lat": 30.249,
   "lng": 120.2052,
   "label": "Hangzhou"
+ },
+ "hankyong national university": {
+  "lat": 37.0118,
+  "lng": 127.2635,
+  "label": "국립한경대학교"
  },
  "hanoi": {
   "lat": 21.0283,
@@ -1738,6 +1790,11 @@
   "lat": 37.12,
   "lng": 38.8204,
   "label": "Harran Üniversitesi Eyyübiye Kampüsü"
+ },
+ "hasanuddin university": {
+  "lat": -5.1326,
+  "lng": 119.4885,
+  "label": "Universitas Hasanuddin"
  },
  "hatfield": {
   "lat": 51.7635,
@@ -1825,6 +1882,7 @@
  "hf:aida-upm": {
   "fullname": "Applied Intelligence & Data Analysis - Universidad Politécnica de Madrid"
  },
+ "hf:aikokiss": null,
  "hf:aioxlabs": {
   "fullname": "AIOX Labs"
  },
@@ -1923,6 +1981,7 @@
  "hf:artemmmmmmmmmmmmmmmmmmm": null,
  "hf:arvindk9835": null,
  "hf:arvins01": null,
+ "hf:asf0": null,
  "hf:ash3241": null,
  "hf:ashbuk": null,
  "hf:asmae78": null,
@@ -2146,6 +2205,7 @@
  },
  "hf:cpral": null,
  "hf:crazydipole": null,
+ "hf:cristianrojaas": null,
  "hf:crossroderick": null,
  "hf:cstr": null,
  "hf:csukuangfj": null,
@@ -2176,6 +2236,7 @@
  "hf:datoricai": null,
  "hf:davidau": null,
  "hf:davidheineman": null,
+ "hf:ddark-il": null,
  "hf:dealignai": null,
  "hf:decagon-ai": {
   "fullname": "Decagon"
@@ -2414,6 +2475,9 @@
   "fullname": "Herald"
  },
  "hf:herimor": null,
+ "hf:heronetic": {
+  "fullname": "Heronetic"
+ },
  "hf:hf-audio": {
   "fullname": "Hugging Face for Audio"
  },
@@ -2492,6 +2556,7 @@
   "fullname": "InferencePort AI (InferencePort LLC)"
  },
  "hf:infinitejoy": null,
+ "hf:infinity-io": null,
  "hf:infinix-ai": null,
  "hf:infinix-io": null,
  "hf:infosave": null,
@@ -2563,6 +2628,7 @@
  "hf:justmeeandy": null,
  "hf:kaitemoreau": null,
  "hf:kantahayashiai": null,
+ "hf:kantesti": null,
  "hf:kaptionai": null,
  "hf:karim12129": null,
  "hf:kataguru": null,
@@ -2677,6 +2743,7 @@
  "hf:lumineresearch": {
   "fullname": "Lumine Research"
  },
+ "hf:lynxplayer": null,
  "hf:lyra13": null,
  "hf:lzrpw": null,
  "hf:m3hrdadfi": null,
@@ -2690,6 +2757,7 @@
  "hf:maghreb-ai-research": null,
  "hf:maghrebi": null,
  "hf:magister7": null,
+ "hf:mahdios": null,
  "hf:mahesh27": null,
  "hf:mahmoudabdalhamid10": null,
  "hf:mahmoudalrefaey": null,
@@ -2926,6 +2994,9 @@
  "hf:openmoss-team": {
   "fullname": "OpenMOSS"
  },
+ "hf:openphysics-bench": {
+  "fullname": "OpenRSI-Physics"
+ },
  "hf:openuncensored": null,
  "hf:openvoiceos": {
   "fullname": "OpenVoiceOS"
@@ -3091,6 +3162,7 @@
   "fullname": "rifai"
  },
  "hf:rigau": null,
+ "hf:rish-madan": null,
  "hf:robertbschuette": null,
  "hf:rociourquijo": null,
  "hf:rocomo": null,
@@ -3111,6 +3183,9 @@
  "hf:ryusei-46": null,
  "hf:s1nju": null,
  "hf:s7d11": null,
+ "hf:sabicap": {
+  "fullname": "Sabi"
+ },
  "hf:sadikulfahim247": null,
  "hf:saidutta69": null,
  "hf:sairaph-official": {
@@ -3202,6 +3277,7 @@
   "fullname": "Small Models for GLAM"
  },
  "hf:smkrv": null,
+ "hf:smxzc": null,
  "hf:software-mansion": {
   "fullname": "Software Mansion AI Labs"
  },
@@ -3287,6 +3363,9 @@
  "hf:tervel-ai": {
   "fullname": "Tervel"
  },
+ "hf:tetiai": {
+  "fullname": "TetiAI"
+ },
  "hf:thandieao": null,
  "hf:the-overfitter": null,
  "hf:theagenticdatacompany": {
@@ -3304,6 +3383,9 @@
  },
  "hf:tilas": null,
  "hf:timteamteem": null,
+ "hf:tinynx": {
+  "fullname": "Tiny NX Labs"
+ },
  "hf:tjulxx": null,
  "hf:tlwu": null,
  "hf:toduxlabs": null,
@@ -3806,6 +3888,16 @@
   "lng": 6.6327,
   "label": "Lausanne"
  },
+ "lawrence berkeley national laboratory": {
+  "lat": 37.877,
+  "lng": -122.2456,
+  "label": "Lawrence Berkeley National Laboratory"
+ },
+ "le mans": {
+  "lat": 48.0074,
+  "lng": 0.1968,
+  "label": "Le Mans"
+ },
  "lecturer in the department of applied english studies, navoi state university": null,
  "leeuwarden": {
   "lat": 53.2006,
@@ -4052,6 +4144,11 @@
   "lng": 121.528,
   "label": "臺灣師範大學(浦城街)"
  },
+ "national university of singapore": {
+  "lat": 1.296,
+  "lng": 103.7766,
+  "label": "National University of Singapore"
+ },
  "national university of trujillo": {
   "lat": -8.1146,
   "lng": -79.0386,
@@ -4146,6 +4243,11 @@
   "lng": 2.32,
   "label": "Paris"
  },
+ "paris 1": {
+  "lat": 20.8624,
+  "lng": 106.6678,
+  "label": "Paris 1"
+ },
  "paris 10": {
   "lat": 20.8667,
   "lng": 106.6686,
@@ -4191,6 +4293,7 @@
   "lng": 100.2559,
   "label": "Penang"
  },
+ "pennsylvania state university college of medicine": null,
  "peruvian university of applied sciences": null,
  "phd candidate, andijan state institute of  foreign languages, andijan, uzbekistan": null,
  "phd student, kokand university, uzbekistan": null,
@@ -5043,6 +5146,7 @@
   "lng": 7.8373,
   "label": "Universitätsklinikum Freiburg"
  },
+ "university of göttingen": null,
  "university of hassan ii casablanca": null,
  "university of helsinki": {
   "lat": 60.2267,
@@ -5064,6 +5168,11 @@
   "lat": 21.9033,
   "lng": 39.2581,
   "label": "جامعة جدة"
+ },
+ "university of kassel": {
+  "lat": 51.3037,
+  "lng": 9.4145,
+  "label": "CVJM-Hochschule"
  },
  "university of konstanz": {
   "lat": 47.69,
@@ -5810,6 +5919,7 @@
  "wdn:helmcode s l": null,
  "wdn:helsinki nlp research group": null,
  "wdn:herald": null,
+ "wdn:heronetic": null,
  "wdn:hitz zentroa": {
   "lat": 43.3071,
   "lng": -2.0107,
@@ -5947,6 +6057,7 @@
  "wdn:openflowlm": null,
  "wdn:openindex": null,
  "wdn:openmoss": null,
+ "wdn:openrsi physics": null,
  "wdn:openvoiceos": null,
  "wdn:openvoiceos model exports": null,
  "wdn:openwhispr": null,
@@ -6004,6 +6115,7 @@
   "region": "Royaume-Uni",
   "geo_source": "Wikidata · Roundhouse"
  },
+ "wdn:sabi": null,
  "wdn:sairaph": null,
  "wdn:sand ai": null,
  "wdn:sandflow": null,
@@ -6066,6 +6178,7 @@
   "region": "Bulgarie",
   "geo_source": "Wikidata · Tervel"
  },
+ "wdn:tetiai": null,
  "wdn:text to speech for all": null,
  "wdn:the agentic data company": null,
  "wdn:the high satanic church": null,
