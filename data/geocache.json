@@ -62,6 +62,11 @@
   "lng": 35.7787,
   "label": "جامعة عمان الأهلية"
  },
+ "alfred-wegener-institut helmholtz-zentrum für polar- und meeresforschung": {
+  "lat": 53.5333,
+  "lng": 8.5801,
+  "label": "Alfred-Wegener-Institut Helmholtz-Zentrum für Polar- und Meeresforschung"
+ },
  "alicante, spain": {
   "lat": 38.3436,
   "lng": -0.4882,
@@ -384,6 +389,7 @@
   "lng": 51.439,
   "label": "Carnegie Mellon University in Qatar"
  },
+ "center for integrated nanotechnologies, sandia national laboratories": null,
  "central china normal university": {
   "lat": 30.5204,
   "lng": 114.3563,
@@ -536,6 +542,11 @@
   "lat": 54.7024,
   "lng": -3.2766,
   "label": "Royaume-Uni"
+ },
+ "country:hu": {
+  "lat": 47.1818,
+  "lng": 19.5061,
+  "label": "Hongrie"
  },
  "country:ie": {
   "lat": 52.8652,
@@ -872,6 +883,10 @@
   "location": "北京",
   "name": "高晨阳"
  },
+ "gh:biomklfasery": {
+  "location": null,
+  "name": "biomklfasery"
+ },
  "gh:boepeanjafay": {
   "location": null,
   "name": "boepeanjafay"
@@ -1011,6 +1026,10 @@
  "gh:fairygoblin56188": {
   "location": "Bergen, Norway",
   "name": "Nikolas Ferrari"
+ },
+ "gh:faryal-anum": {
+  "location": null,
+  "name": "Faryal Anum"
  },
  "gh:firice": {
   "location": null,
@@ -1681,6 +1700,10 @@
   "location": "Australia",
   "name": "IG-88"
  },
+ "gh:yushu-ing": {
+  "location": "China",
+  "name": "宇数工作室"
+ },
  "gh:zaxiu88888": {
   "location": null,
   "name": "zx"
@@ -1826,6 +1849,7 @@
  "hf:0best": null,
  "hf:17slever17": null,
  "hf:2bmade": null,
+ "hf:321samthakur": null,
  "hf:3dcodefactory": {
   "fullname": "3DCodeFactory"
  },
@@ -2633,6 +2657,7 @@
  "hf:karim12129": null,
  "hf:kataguru": null,
  "hf:katmarie": null,
+ "hf:kay62837272": null,
  "hf:kefranabg": null,
  "hf:keremtt": null,
  "hf:kevinbalistreri": null,
@@ -2648,6 +2673,7 @@
  "hf:kindlingai": {
   "fullname": "Kindling AI"
  },
+ "hf:kingnish": null,
  "hf:kirilldual0987": null,
  "hf:kirillfpv": null,
  "hf:kjarni-ai": {
@@ -2667,6 +2693,7 @@
  },
  "hf:krynexlabs": null,
  "hf:kushan1232222": null,
+ "hf:kusurichan": null,
  "hf:kwar9898": null,
  "hf:kyaky": null,
  "hf:l3zzri": null,
@@ -2780,6 +2807,10 @@
   "fullname": "MatterWaveAI"
  },
  "hf:mattkent": null,
+ "hf:maurienne-ai": {
+  "fullname": "maurienne.ai"
+ },
+ "hf:maximilian228": null,
  "hf:maxwell-model": {
   "fullname": "maxwell-model"
  },
@@ -3025,6 +3056,7 @@
  "hf:os-software": null,
  "hf:otavio-lemos": null,
  "hf:otemiz": null,
+ "hf:oumaima22": null,
  "hf:oumayma03": null,
  "hf:oussamamaat": null,
  "hf:ovhaillm": {
@@ -3056,6 +3088,9 @@
  "hf:pcq8848": null,
  "hf:pentesterflow": {
   "fullname": "PentesterFlow"
+ },
+ "hf:perplexity-ai": {
+  "fullname": "Perplexity"
  },
  "hf:phase-technologies": null,
  "hf:phoonnx": {
@@ -3177,6 +3212,7 @@
  "hf:rpgforgeai": null,
  "hf:rshoemake": null,
  "hf:rudrakshrakeshzodage": null,
+ "hf:runforever": null,
  "hf:ruoqu": null,
  "hf:ruudvelo": null,
  "hf:ruzruzz": null,
@@ -3378,6 +3414,7 @@
  "hf:thinkingmachines": {
   "fullname": "Thinking Machines Lab"
  },
+ "hf:tiagozip": null,
  "hf:tigregotico": {
   "fullname": "Tigre Gótico Lda"
  },
@@ -3607,6 +3644,7 @@
   "lng": 126.9254,
   "label": "홍익대학교 서울캠퍼스"
  },
+ "human language & accessibility technologies (hulat) group - universidad carlos iii de madrid": null,
  "humboldt-universität zu berlin": {
   "lat": 52.5183,
   "lng": 13.3929,
@@ -3735,6 +3773,7 @@
   "lng": 30.3087,
   "label": "Университет ИТМО"
  },
+ "ivan kozhedub kharkiv national air force university": null,
  "izmir bakircay university": {
   "lat": 38.5811,
   "lng": 26.9634,
@@ -4932,6 +4971,11 @@
   "lng": -74.0649,
   "label": "Universidad de los Andes"
  },
+ "universidad de sevilla": {
+  "lat": 6.2694,
+  "lng": -75.5658,
+  "label": "Universidad"
+ },
  "universidad de valparaíso": {
   "lat": -33.0439,
   "lng": -71.6171,
@@ -5136,6 +5180,11 @@
   "lng": 69.2376,
   "label": "Aniq va ijtimoiy fanlar universiteti"
  },
+ "university of florence": {
+  "lat": 34.825,
+  "lng": -87.6908,
+  "label": "Old Florence Water Tower"
+ },
  "university of florida": {
   "lat": 29.6412,
   "lng": -82.3562,
@@ -5318,6 +5367,11 @@
   "lat": 35.5781,
   "lng": 45.3609,
   "label": "زانکۆی سلێمانی"
+ },
+ "university of sydney": {
+  "lat": 32.8725,
+  "lng": -117.202,
+  "label": "Sydney Court"
  },
  "university of texas at austin": {
   "lat": 30.2851,
@@ -5979,6 +6033,7 @@
  "wdn:maltese language resource server": null,
  "wdn:mashbox labs": null,
  "wdn:matterwaveai": null,
+ "wdn:maurienne ai": null,
  "wdn:maxwell model": null,
  "wdn:memtensor": null,
  "wdn:meta inc": null,
@@ -6070,6 +6125,7 @@
  "wdn:parseh io": null,
  "wdn:pauhu ai": null,
  "wdn:pentesterflow": null,
+ "wdn:perplexity": null,
  "wdn:phoonnx": null,
  "wdn:pipit": null,
  "wdn:platzi community": null,
