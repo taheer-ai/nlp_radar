@@ -29,6 +29,8 @@
   "lng": 54.3774,
   "label": "Abou Dabi"
  },
+ "acting associate professor, department of \"theory and practice  of foreign languages\",  shahrisabz state pedagogical institute, doctor of philosophy (phd) in philology.": null,
+ "acting associate professor, department of \"theory and practice of foreign languages\",  shahrisabz state pedagogical institute, doctor of philosophy (phd) in philology.": null,
  "adelaide university": {
   "lat": -34.9189,
   "lng": 138.6042,
@@ -51,6 +53,7 @@
   "label": "Ahvaz"
  },
  "aibiomed lab, taipei medical university, taipei, 110, taiwan": null,
+ "air defence – air force academy": null,
  "aix-marseille": {
   "lat": 43.3056,
   "lng": 5.3786,
@@ -355,6 +358,11 @@
   "lng": 26.0972,
   "label": "Academia de Studii Economice"
  },
+ "budapest university of technology and economics": {
+  "lat": 47.4784,
+  "lng": 19.0577,
+  "label": "Budapesti Műszaki és Gazdaságtudományi Egyetem"
+ },
  "bukhara state universiti phd student": null,
  "bukhara state university, field of study: philology and language teaching (russian language)": null,
  "bukidnon state university": {
@@ -373,6 +381,7 @@
   "label": "Bursa Uludağ Üniversitesi"
  },
  "bywater institute, tulane university": null,
+ "ca' foscari university of venice": null,
  "cambridge, ma": {
   "lat": 42.3656,
   "lng": -71.104,
@@ -647,6 +656,7 @@
  "department of clinical laboratory, xianning central hospital, the first affiliated hospital of hubei university of science and technology, xianning 437100, pr china": null,
  "department of computational linguistics, university of zurich": null,
  "department of computer science, khmelnytskyi national university, ukraine": null,
+ "department of computing technologies, school of computing, faculty of engineering and technology, srm institute of science and technology, kattankulathur – 603203, tamil nadu, india": null,
  "department of data science, cheongju university, cheongju, republic of korea": null,
  "department of diagnostic and interventional radiology, lausanne university hospital and university of lausanne, lausanne, switzerland": null,
  "department of ecology, faculty of science, charles university, prague, czechia; institute of microbiology of the czech academy of sciences, prague, czechia": null,
@@ -1412,6 +1422,10 @@
   "location": null,
   "name": "shivensharma2006"
  },
+ "gh:shreeya333-git": {
+  "location": null,
+  "name": "shreeya333-git"
+ },
  "gh:slavh": {
   "location": null,
   "name": "Slav Hayrapetyan"
@@ -1716,6 +1730,10 @@
   "location": null,
   "name": "Guoxu Zhao"
  },
+ "gh:zhu-j-faceonlive": {
+  "location": null,
+  "name": "zhu-j-faceonlive"
+ },
  "gh:zjmdong": {
   "location": "Shanghai, China",
   "name": "Jerry Z"
@@ -1952,6 +1970,9 @@
  "hf:almanach": {
   "fullname": "ALMAnaCH (Inria)"
  },
+ "hf:almawavelabs": {
+  "fullname": "Almawave Labs"
+ },
  "hf:alpha-x-ai": null,
  "hf:alphaedge-ai": {
   "fullname": "AlphaEdgeAI"
@@ -1961,7 +1982,11 @@
  "hf:altaysec": {
   "fullname": "AltaySec"
  },
+ "hf:amaanq": null,
  "hf:amaimedia": null,
+ "hf:amalia-llm": {
+  "fullname": "AMALIA LLM Project"
+ },
  "hf:amazon-fmr": {
   "fullname": "FMR at Amazon"
  },
@@ -2110,6 +2135,9 @@
  "hf:black-forest-labs": {
   "fullname": "Black Forest Labs"
  },
+ "hf:blackboat": {
+  "fullname": "Blackboat Internet GmbH"
+ },
  "hf:blackfrost-ai": null,
  "hf:bltlab": {
   "fullname": "Broadening Linguistic Technologies Lab (BLT Lab)"
@@ -2247,6 +2275,7 @@
   "fullname": "Darija Audio Dataset"
  },
  "hf:darveht": null,
+ "hf:darylyoungyang": null,
  "hf:data-gouv-ml": {
   "fullname": "Data-Gouv-Community"
  },
@@ -2261,6 +2290,7 @@
  "hf:davidau": null,
  "hf:davidheineman": null,
  "hf:ddark-il": null,
+ "hf:ddr244": null,
  "hf:dealignai": null,
  "hf:decagon-ai": {
   "fullname": "Decagon"
@@ -2337,6 +2367,7 @@
  },
  "hf:enconvo": null,
  "hf:enockackaah": null,
+ "hf:enpeai": null,
  "hf:epfml": {
   "fullname": "EPFL Machine Learning and Optimization Laboratory"
  },
@@ -2437,6 +2468,7 @@
  "hf:ghostwriter-app": {
   "fullname": "Ghostwriter"
  },
+ "hf:giannisspanos13": null,
  "hf:giantdev": null,
  "hf:gilbert2324": null,
  "hf:glif-loradex-trainer": {
@@ -2468,6 +2500,9 @@
  "hf:half-a-revolution": null,
  "hf:hammedalmodel": null,
  "hf:hamzaweb3": null,
+ "hf:handshake-ai-research": {
+  "fullname": "Handshake AI Research"
+ },
  "hf:handy-computer": {
   "fullname": "Handy"
  },
@@ -2723,6 +2758,7 @@
  "hf:lgessler": null,
  "hf:lgi2p": null,
  "hf:lhajtechno": null,
+ "hf:li1563": null,
  "hf:lifeai-dev": {
   "fullname": "LifeAi"
  },
@@ -2750,6 +2786,7 @@
  "hf:lmaana": {
   "fullname": "Lmaana"
  },
+ "hf:lmoore78": null,
  "hf:loa-press": null,
  "hf:lodrick-the-lafted": null,
  "hf:lopatnov": null,
@@ -2790,6 +2827,9 @@
  "hf:mahmoudalrefaey": null,
  "hf:mahmoudalyosify": null,
  "hf:maigonis": null,
+ "hf:maincode": {
+  "fullname": "Maincode"
+ },
  "hf:maiyu-swe": null,
  "hf:maliba-ai": {
   "fullname": "MALIBA-AI"
@@ -2947,6 +2987,9 @@
  "hf:nasrellahkharroubi": null,
  "hf:neginb": null,
  "hf:nemya9066": null,
+ "hf:nesoai-dev-org": {
+  "fullname": "nesoai-dev-org"
+ },
  "hf:neuralcodecs": null,
  "hf:neuronix12314585": null,
  "hf:neurovantis": {
@@ -3259,6 +3302,7 @@
   "fullname": "Scantist Pte. Ltd."
  },
  "hf:scaryrawr": null,
+ "hf:scasella91": null,
  "hf:scenario-labs": {
   "fullname": "Scenario"
  },
@@ -3355,6 +3399,7 @@
  "hf:surogate": {
   "fullname": "Surogate"
  },
+ "hf:suryatmodulus": null,
  "hf:svngoku": null,
  "hf:swe-at-scale": {
   "fullname": "SWE-at-Scale"
@@ -3363,6 +3408,7 @@
   "fullname": "SwinliQ-AI"
  },
  "hf:swunicorn": null,
+ "hf:sylvainsouche": null,
  "hf:syncster-data": null,
  "hf:synthetic0x": null,
  "hf:syntriq": {
@@ -3415,6 +3461,7 @@
   "fullname": "Thinking Machines Lab"
  },
  "hf:tiagozip": null,
+ "hf:tigeroats": null,
  "hf:tigregotico": {
   "fullname": "Tigre Gótico Lda"
  },
@@ -3469,6 +3516,9 @@
  "hf:typicaai": {
   "fullname": "typica.ai"
  },
+ "hf:uchicagobooth": {
+  "fullname": "UChicago Booth"
+ },
  "hf:ucrelnlp": {
   "fullname": "UCREL NLP Research Group"
  },
@@ -3505,6 +3555,7 @@
  "hf:vernacvla-italiae": {
   "fullname": "Vernacvla Italiæ"
  },
+ "hf:veryboringdataco": null,
  "hf:vext-ma": {
   "fullname": "Vext"
  },
@@ -3784,6 +3835,11 @@
   "lng": 26.6377,
   "label": "İzmir Yüksek Teknoloji Enstitüsü"
  },
+ "izmir kâtip çelebi university": {
+  "lat": 38.5124,
+  "lng": 27.0313,
+  "label": "İzmir Kâtip Çelebi Üniversitesi"
+ },
  "i̇skenderun technical university": null,
  "i̇stanbul esenyurt üniversitesi": {
   "lat": 41.0204,
@@ -3870,6 +3926,11 @@
   "label": "Hodgkin Building"
  },
  "kokand university andijan branch. department of foreign languages., orcid: https://orcid.org/0009-0002-7273-0750": null,
+ "korea advanced institute of science and technology": {
+  "lat": 36.3703,
+  "lng": 127.362,
+  "label": "한국과학기술원"
+ },
  "korea electronics technology institute": null,
  "korea railroad research institute": null,
  "kozminski university": {
@@ -3886,6 +3947,11 @@
   "lat": 47.9069,
   "lng": 33.4118,
   "label": "Криворізький державний педагогічний університет"
+ },
+ "kth royal institute of technology": {
+  "lat": 59.2017,
+  "lng": 17.6203,
+  "label": "KTH - Royal Institute of Technology (Södertälje)"
  },
  "ku leuven": {
   "lat": 50.8057,
@@ -4556,6 +4622,11 @@
   "lng": 121.47,
   "label": "Shanghaï"
  },
+ "shanghai jiao tong university": {
+  "lat": 31.2009,
+  "lng": 121.4284,
+  "label": "上海交通大学（徐汇校区）"
+ },
  "shanghai maritime university": {
   "lat": 30.877,
   "lng": 121.9002,
@@ -4971,6 +5042,11 @@
   "lng": -74.0649,
   "label": "Universidad de los Andes"
  },
+ "universidad de oviedo": {
+  "lat": 43.3535,
+  "lng": -5.875,
+  "label": "Universidad de Oviedo"
+ },
  "universidad de sevilla": {
   "lat": 6.2694,
   "lng": -75.5658,
@@ -5169,6 +5245,7 @@
   "lng": 116.3734,
   "label": "中国科学院大学（奥运村校区）"
  },
+ "university of el oued": null,
  "university of eloued": null,
  "university of essex": {
   "lat": 51.8774,
@@ -5278,6 +5355,7 @@
   "lng": -1.1625,
   "label": "Hospital Clínico Universitario Virgen de la Arrixaca"
  },
+ "university of naples federico ii": null,
  "university of neuchâtel": null,
  "university of new mexico": {
   "lat": 35.0866,
@@ -5407,6 +5485,11 @@
   "lng": -123.3114,
   "label": "University of Victoria"
  },
+ "university of vienna": {
+  "lat": 48.2131,
+  "lng": 16.3607,
+  "label": "Universität Wien"
+ },
  "university of virginia": {
   "lat": 38.0411,
   "lng": -78.5055,
@@ -5530,6 +5613,7 @@
   "lng": 1.4381,
   "label": "Université Toulouse Capitole - Site Puits Creusés"
  },
+ "université téluq": null,
  "unsw sydney": {
   "lat": -33.9062,
   "lng": 151.2347,
@@ -5795,8 +5879,10 @@
  "wdn:alkove": null,
  "wdn:allinsama": null,
  "wdn:almanach inria": null,
+ "wdn:almawave labs": null,
  "wdn:alphaedgeai": null,
  "wdn:altaysec": null,
+ "wdn:amalia llm project": null,
  "wdn:amphionlive": null,
  "wdn:amx community": null,
  "wdn:anthropic": {
@@ -5846,6 +5932,7 @@
   "region": "États-Unis",
   "geo_source": "Wikidata · Black Forest Labs"
  },
+ "wdn:blackboat internet gmbh": null,
  "wdn:bot dev": null,
  "wdn:bretagne": {
   "lat": 47.5953,
@@ -5965,6 +6052,7 @@
  },
  "wdn:guardion": null,
  "wdn:hackai 2026": null,
+ "wdn:handshake ai research": null,
  "wdn:handy": null,
  "wdn:harness hub": null,
  "wdn:harva deeplabs": null,
@@ -6029,6 +6117,7 @@
  "wdn:lumine research": null,
  "wdn:lysios": null,
  "wdn:macepic": null,
+ "wdn:maincode": null,
  "wdn:maliba ai": null,
  "wdn:maltese language resource server": null,
  "wdn:mashbox labs": null,
@@ -6083,6 +6172,7 @@
  "wdn:naija ai": null,
  "wdn:nanbeige llm lab": null,
  "wdn:nari labs": null,
+ "wdn:nesoai dev org": null,
  "wdn:neurovantis": null,
  "wdn:nex agi": null,
  "wdn:nlp ai korea university": null,
@@ -6250,6 +6340,7 @@
  "wdn:tts omnivoice": null,
  "wdn:turkunlp research group": null,
  "wdn:typica ai": null,
+ "wdn:uchicago booth": null,
  "wdn:ucrel nlp research group": null,
  "wdn:umuteam": null,
  "wdn:universal dependencies": null,
