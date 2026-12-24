@@ -31,6 +31,11 @@
  },
  "acting associate professor, department of \"theory and practice  of foreign languages\",  shahrisabz state pedagogical institute, doctor of philosophy (phd) in philology.": null,
  "acting associate professor, department of \"theory and practice of foreign languages\",  shahrisabz state pedagogical institute, doctor of philosophy (phd) in philology.": null,
+ "addis ababa": {
+  "lat": 9.0,
+  "lng": 38.75,
+  "label": "Addis-Abeba"
+ },
  "adelaide university": {
   "lat": -34.9189,
   "lng": 138.6042,
@@ -92,7 +97,17 @@
   "lng": 2.2957,
   "label": "Amiens"
  },
+ "amman": {
+  "lat": 31.9516,
+  "lng": 35.924,
+  "label": "Amman"
+ },
  "amsterdam": {
+  "lat": 52.3731,
+  "lng": 4.8925,
+  "label": "Amsterdam"
+ },
+ "amsterdam, netherlands": {
   "lat": 52.3731,
   "lng": 4.8925,
   "label": "Amsterdam"
@@ -203,6 +218,11 @@
   "lat": -6.8904,
   "lng": 107.6103,
   "label": "Institut Teknologi Bandung"
+ },
+ "bangalore": {
+  "lat": 12.9768,
+  "lng": 77.5901,
+  "label": "Bangalore"
  },
  "bangkok": {
   "lat": 13.7525,
@@ -353,6 +373,11 @@
   "lng": -79.2499,
   "label": "Brock University"
  },
+ "brussels": {
+  "lat": 50.8467,
+  "lng": 4.3525,
+  "label": "Bruxelles"
+ },
  "bucharest university of economic studies": {
   "lat": 44.4477,
   "lng": 26.0972,
@@ -382,6 +407,16 @@
  },
  "bywater institute, tulane university": null,
  "ca' foscari university of venice": null,
+ "calgary": {
+  "lat": 51.0456,
+  "lng": -114.0575,
+  "label": "Calgary"
+ },
+ "california state university, fresno": {
+  "lat": 36.821,
+  "lng": -119.7373,
+  "label": "California State University, Fresno"
+ },
  "cambridge, ma": {
   "lat": 42.3656,
   "lng": -71.104,
@@ -637,6 +672,11 @@
   "lng": -63.592,
   "label": "Dalhousie University"
  },
+ "dallas": {
+  "lat": 32.7763,
+  "lng": -96.7969,
+  "label": "Dallas"
+ },
  "dallas, usa": {
   "lat": 32.7763,
   "lng": -96.7969,
@@ -671,6 +711,7 @@
  "department of radiological sciences, gunma prefectural college of health sciences, maebashi, japan": null,
  "department of respiratory physiopathology, medical university of białystok, poland": null,
  "department of software engineering, telkom university, purwokerto, indonesia": null,
+ "department of statistics, university of oxford, oxford, united kingdom": null,
  "department of veterinary integrative data analytics, wageningen bioveterinary research, wageningen university & research, lelystad, the netherlands": null,
  "department of zoology, university of granada, granada, spain": null,
  "dhaka, bangladesh": {
@@ -720,6 +761,7 @@
  "english language teacher at school no. 1,  jondor district, bukhara region": null,
  "english language teacher, university of economics and pedagogy  (samarkand campus)": null,
  "environmental genomics and systems biology division, lawrence berkeley national laboratory, berkeley, ca": null,
+ "etsis de telecomunicación, universidad politécnica de madrid, madrid, spain": null,
  "european commission, joint research centre, ispra, italy": null,
  "european molecular biology laboratory, european bioinformatics institute (embl-ebi), wellcome genome campus, hinxton, cambridge, cb10 1sd, uk": null,
  "euskal herriko unibertsitatea": {
@@ -861,6 +903,10 @@
   "location": "China",
   "name": "Allen"
  },
+ "gh:andrea-site06": {
+  "location": "Bangalore",
+  "name": "andrea-site06"
+ },
  "gh:andrisgauracs": {
   "location": "Toronto, Canada",
   "name": "Andris Gauračs"
@@ -888,6 +934,10 @@
  "gh:aryan2006-singh": {
   "location": null,
   "name": "aryan2006-singh"
+ },
+ "gh:atavsiev": {
+  "location": "Paris",
+  "name": "atavsiev"
  },
  "gh:banan1cee": {
   "location": "北京",
@@ -925,6 +975,10 @@
   "location": null,
   "name": "brainintelli"
  },
+ "gh:bumorales": {
+  "location": "Shenzhen",
+  "name": "bumorales"
+ },
  "gh:busygktrider92-lab": {
   "location": null,
   "name": "busygktrider92-lab"
@@ -932,6 +986,10 @@
  "gh:c4rohan": {
   "location": null,
   "name": "Rohan Salvi"
+ },
+ "gh:catherineparker9921": {
+  "location": "Pune",
+  "name": "catherineparker9921"
  },
  "gh:cattmonkey": {
   "location": null,
@@ -949,6 +1007,10 @@
   "location": null,
   "name": "chengqing198-lang"
  },
+ "gh:chukwudir63": {
+  "location": "Dallas",
+  "name": "chukwudir63"
+ },
  "gh:clipy-recorder": {
   "location": null,
   "name": "Clipy"
@@ -965,6 +1027,10 @@
   "location": null,
   "name": "codewithnitish01"
  },
+ "gh:coresyncapp": {
+  "location": null,
+  "name": "coresyncapp"
+ },
  "gh:cxcscmu": {
   "location": null,
   "name": "cxcscmu"
@@ -976,6 +1042,10 @@
  "gh:davimatosms": {
   "location": "SP",
   "name": "Davi Matos"
+ },
+ "gh:debug-studio2": {
+  "location": "Calgary",
+  "name": "debug-studio2"
  },
  "gh:deemo0666": {
   "location": null,
@@ -1005,6 +1075,10 @@
   "location": null,
   "name": "dodaios"
  },
+ "gh:dreamshiftdev": {
+  "location": null,
+  "name": "Dreamshift"
+ },
  "gh:e3chovivi": {
   "location": null,
   "name": "e3chovivi"
@@ -1012,6 +1086,10 @@
  "gh:egotv": {
   "location": null,
   "name": "ego"
+ },
+ "gh:eko-reddy": {
+  "location": "Minneapolis",
+  "name": "eko-reddy"
  },
  "gh:el4cteo": {
   "location": null,
@@ -1024,6 +1102,10 @@
  "gh:enwove": {
   "location": null,
   "name": "enwove"
+ },
+ "gh:erfanzar": {
+  "location": "Amsterdam, Netherlands",
+  "name": "Erfan Zare Chavoshi"
  },
  "gh:erkamyaman": {
   "location": "Istanbul 🇹🇷",
@@ -1073,9 +1155,25 @@
   "location": "Seoul, Korea",
   "name": "Minhyeong Yu"
  },
+ "gh:good-site97": {
+  "location": "Amman",
+  "name": "good-site97"
+ },
  "gh:gradiated": {
   "location": null,
   "name": "Gradiated"
+ },
+ "gh:hamzalab39": {
+  "location": "Lyon",
+  "name": "hamzalab39"
+ },
+ "gh:hanana5472": {
+  "location": "Rotterdam",
+  "name": "hanana5472"
+ },
+ "gh:harish-harrison06": {
+  "location": "Istanbul",
+  "name": "harish-harrison06"
  },
  "gh:haruhi764": {
   "location": "中國四川",
@@ -1113,6 +1211,10 @@
  "gh:huawei-csl": {
   "location": "Switzerland",
   "name": "HUAWEI Computing Systems Lab"
+ },
+ "gh:hungrydeadshine8": {
+  "location": null,
+  "name": "hungrydeadshine8"
  },
  "gh:hyperionaidev": {
   "location": "Armenia",
@@ -1158,6 +1260,10 @@
   "location": null,
   "name": "Juneo Lab"
  },
+ "gh:jyotisidorov": {
+  "location": null,
+  "name": "jyotisidorov"
+ },
  "gh:kaisye": {
   "location": "Ho Chi Minh",
   "name": "Phong Nguyen"
@@ -1166,9 +1272,17 @@
   "location": null,
   "name": "kayson-39"
  },
+ "gh:kelechiio56": {
+  "location": "Miami",
+  "name": "kelechiio56"
+ },
  "gh:kenkaiii": {
   "location": "Australia",
   "name": "Ken Kai"
+ },
+ "gh:kernelbit35": {
+  "location": "Addis Ababa",
+  "name": "kernelbit35"
  },
  "gh:kivanow": {
   "location": null,
@@ -1177,6 +1291,10 @@
  "gh:koelony": {
   "location": "Hong Kong",
   "name": "Koelony"
+ },
+ "gh:kowinhtike": {
+  "location": null,
+  "name": "Win Htike"
  },
  "gh:kuxiaowo": {
   "location": null,
@@ -1222,9 +1340,21 @@
   "location": "Ukraine",
   "name": "Leonidov Yevhen"
  },
+ "gh:magao3": {
+  "location": "Brussels",
+  "name": "magao3"
+ },
  "gh:mankidev": {
   "location": null,
   "name": "manki"
+ },
+ "gh:mariowatson09": {
+  "location": "Luxembourg",
+  "name": "mariowatson09"
+ },
+ "gh:martha-dev-2745": {
+  "location": "Medellin",
+  "name": "martha-dev-2745"
  },
  "gh:mays69426": {
   "location": null,
@@ -1290,6 +1420,18 @@
   "location": null,
   "name": "Arvind Arya"
  },
+ "gh:nugrohoyasir4315": {
+  "location": "San Francisco",
+  "name": "nugrohoyasir4315"
+ },
+ "gh:nuneskhanh1": {
+  "location": "San Jose",
+  "name": "nuneskhanh1"
+ },
+ "gh:nunesrodrigo572": {
+  "location": "Mumbai",
+  "name": "nunesrodrigo572"
+ },
  "gh:nvlabs": {
   "location": null,
   "name": "NVIDIA Research Projects"
@@ -1322,6 +1464,10 @@
   "location": null,
   "name": "Paxa Labs"
  },
+ "gh:payne-ramon": {
+  "location": "Zurich",
+  "name": "payne-ramon"
+ },
  "gh:pedromarinhodev": {
   "location": "Sweden",
   "name": "Pedro Marinho"
@@ -1333,6 +1479,10 @@
  "gh:pivisyyy": {
   "location": null,
   "name": "Pivis"
+ },
+ "gh:precioustang2005": {
+  "location": "Seoul",
+  "name": "precioustang2005"
  },
  "gh:prishaakumar": {
   "location": null,
@@ -1357,6 +1507,14 @@
  "gh:rajandasguptaml": {
   "location": "Dhaka, Bangladesh",
   "name": "Rajan_Das_Gupta"
+ },
+ "gh:ramonw18": {
+  "location": "Hamburg",
+  "name": "ramonw18"
+ },
+ "gh:ramosrajiv9": {
+  "location": "Prague",
+  "name": "ramosrajiv9"
  },
  "gh:rinbayconra1977": {
   "location": null,
@@ -1405,6 +1563,10 @@
  "gh:seleniumartifact": {
   "location": null,
   "name": "seleniumartifact"
+ },
+ "gh:sfumato-ai": {
+  "location": null,
+  "name": "sfumato"
  },
  "gh:shalini-2020": {
   "location": null,
@@ -1497,6 +1659,10 @@
  "gh:third-intelligence": {
   "location": null,
   "name": "third-intelligence"
+ },
+ "gh:thom-heinrich": {
+  "location": "Hamburg, Germany",
+  "name": "thomheinrich"
  },
  "gh:tiborequiem": {
   "location": null,
@@ -1722,6 +1888,10 @@
   "location": null,
   "name": "zx"
  },
+ "gh:zeeekh35k": {
+  "location": null,
+  "name": "zeeekh35k"
+ },
  "gh:zeekk0": {
   "location": "Sunnyvale, CA",
   "name": "Zeekk - MekaHime"
@@ -1798,6 +1968,11 @@
   "label": "Hallbergmoos"
  },
  "hamburg": {
+  "lat": 53.5502,
+  "lng": 10.0013,
+  "label": "Hambourg"
+ },
+ "hamburg, germany": {
   "lat": 53.5502,
   "lng": 10.0013,
   "label": "Hambourg"
@@ -1925,6 +2100,7 @@
   "fullname": "Applied Intelligence & Data Analysis - Universidad Politécnica de Madrid"
  },
  "hf:aikokiss": null,
+ "hf:aimar00": null,
  "hf:aioxlabs": {
   "fullname": "AIOX Labs"
  },
@@ -1984,6 +2160,9 @@
  },
  "hf:amaanq": null,
  "hf:amaimedia": null,
+ "hf:amaimediacom": {
+  "fullname": "AMAImediacom"
+ },
  "hf:amalia-llm": {
   "fullname": "AMALIA LLM Project"
  },
@@ -2403,11 +2582,13 @@
  },
  "hf:fares5462": null,
  "hf:fastflowlm": null,
+ "hf:fbrombeer": null,
  "hf:fdnai": null,
  "hf:featherless-ai-quants": {
   "fullname": "Quants by Featherless.ai"
  },
  "hf:ferminjmg": null,
+ "hf:fermionresearch": null,
  "hf:fihria": null,
  "hf:fineenvs": {
   "fullname": "FineEnvs"
@@ -2427,6 +2608,7 @@
  "hf:foursquare": {
   "fullname": "Foursquare Labs, Inc."
  },
+ "hf:foxlabbz": null,
  "hf:fpadovani": null,
  "hf:fpuentes": null,
  "hf:francesca9805": null,
@@ -2515,6 +2697,7 @@
  "hf:harvadeeplabs": {
   "fullname": "HarVa DeepLabs"
  },
+ "hf:hatsunemiku520": null,
  "hf:hauhaucs": null,
  "hf:hausanlp": {
   "fullname": "HausaNLP"
@@ -2557,6 +2740,9 @@
  "hf:howardrodriguez": null,
  "hf:hplt": {
   "fullname": "HPLT"
+ },
+ "hf:hrflowai": {
+  "fullname": "HrFlow.ai"
  },
  "hf:hsanyyasyn97gmail": null,
  "hf:hscr": {
@@ -2738,6 +2924,7 @@
  },
  "hf:lakonik": null,
  "hf:lambfool15": null,
+ "hf:landgrafchik": null,
  "hf:langtech-innovation": {
   "fullname": "AI Institute Applied Intelligence"
  },
@@ -3168,10 +3355,14 @@
  "hf:poseljacob": null,
  "hf:prachi-munda": null,
  "hf:pratham804": null,
+ "hf:primeintellect": {
+  "fullname": "Prime Intellect"
+ },
  "hf:prism-ml": {
   "fullname": "Prism ML"
  },
  "hf:prithivmlmods": null,
+ "hf:privoid-ai": null,
  "hf:projecte-aina": {
   "fullname": "Projecte Aina"
  },
@@ -3425,6 +3616,7 @@
  "hf:taqacuct": null,
  "hf:tarchi983": null,
  "hf:tarifitai": null,
+ "hf:tarpetos": null,
  "hf:tatathamon": null,
  "hf:tawkilt": null,
  "hf:teamflaxia": {
@@ -3507,6 +3699,9 @@
  },
  "hf:tuann2k5": null,
  "hf:turboderp": null,
+ "hf:turkishai": {
+  "fullname": "Turkish AI"
+ },
  "hf:turkunlp": {
   "fullname": "TurkuNLP Research Group"
  },
@@ -3530,6 +3725,7 @@
  "hf:umuteam": {
   "fullname": "UMUTeam"
  },
+ "hf:underlotus": null,
  "hf:universal-dependencies": {
   "fullname": "universal-dependencies"
  },
@@ -3543,6 +3739,9 @@
  "hf:usa15371": null,
  "hf:va24": null,
  "hf:valentinenzeakor": null,
+ "hf:valor-digital": {
+  "fullname": "Valor Digital"
+ },
  "hf:vamboai": {
   "fullname": "Vambo AI"
  },
@@ -3643,6 +3842,7 @@
  "hf:yipyany": null,
  "hf:yosef0h4": null,
  "hf:younicorn": null,
+ "hf:youssef-mahesh": null,
  "hf:yrrhall": null,
  "hf:yuiti-ara": null,
  "hf:yurun-chen": null,
@@ -3717,6 +3917,7 @@
  "independent researcher, anaheim, california, usa": null,
  "independent researcher, brno, czech republic": null,
  "independent researcher, department of uzbek literature, nukus state pedagogical institute, nukus, uzbekistan": null,
+ "independent researcher, nigeria": null,
  "independent researcher, washington, dc, united states of america": null,
  "independent software developer and proprietary commercial intellectual property owner.": null,
  "india": {
@@ -3773,6 +3974,11 @@
   "label": "Instituto Pirenaico de Ecología"
  },
  "instituto universitario de investigación en lingüística aplicada, universidad de cádiz": null,
+ "international institute of information technology bangalore": {
+  "lat": 12.8448,
+  "lng": 77.6632,
+  "label": "International Institute of Information Technology Bangalore"
+ },
  "international institute of information technology, hyderabad": {
   "lat": 17.4452,
   "lng": 78.3483,
@@ -3888,6 +4094,7 @@
   "lng": 127.7447,
   "label": "강원대학교"
  },
+ "kangwon national university, gangneung": null,
  "karabük university": {
   "lat": 41.2073,
   "lng": 32.6584,
@@ -4072,10 +4279,20 @@
   "lng": 22.138,
   "label": "Luleå tekniska universitet"
  },
+ "luxembourg": {
+  "lat": 49.8159,
+  "lng": 6.1297,
+  "label": "Luxembourg"
+ },
  "lviv polytechnic national university": {
   "lat": 49.8359,
   "lng": 24.0145,
   "label": "Université nationale polytechnique de Lviv"
+ },
+ "lyon": {
+  "lat": 45.7578,
+  "lng": 4.832,
+  "label": "Lyon"
  },
  "lyon 1": {
   "lat": 33.608,
@@ -4150,8 +4367,18 @@
   "lng": -73.9453,
   "label": "Université McGill"
  },
+ "medellin": {
+  "lat": 6.2697,
+  "lng": -75.6026,
+  "label": "Medellín"
+ },
  "medical experimental center, jieyang people's hospital": null,
  "metacognition institute": null,
+ "miami": {
+  "lat": 25.7742,
+  "lng": -80.1936,
+  "label": "Miami"
+ },
  "michigan technological university": {
   "lat": 47.1097,
   "lng": -88.5494,
@@ -4180,6 +4407,11 @@
   "lng": 121.5192,
   "label": "教育部"
  },
+ "minneapolis": {
+  "lat": 44.9773,
+  "lng": -93.2655,
+  "label": "Minneapolis"
+ },
  "mississippi state university": {
   "lat": 33.4387,
   "lng": -88.7943,
@@ -4194,6 +4426,11 @@
   "lat": 35.8957,
   "lng": 14.4892,
   "label": "L-Imsida"
+ },
+ "mumbai": {
+  "lat": 19.055,
+  "lng": 72.8692,
+  "label": "Bombay"
  },
  "munich": {
   "lat": 48.1371,
@@ -4463,6 +4700,7 @@
   "label": "Princeton University"
  },
  "probative growth": null,
+ "professor, namangan state university,  doctor of philological sciences (dsc)": null,
  "pryazovskyi state technical university": {
   "lat": 47.0942,
   "lng": 37.541,
@@ -4472,6 +4710,11 @@
   "lat": 18.8333,
   "lng": -98.0,
   "label": "Puebla"
+ },
+ "pune": {
+  "lat": 18.5214,
+  "lng": 73.8545,
+  "label": "Pune"
  },
  "pusan national university": {
   "lat": 35.2343,
@@ -4500,6 +4743,11 @@
  "research foundation - flanders": null,
  "research library for the history of education": null,
  "ronin institute for independent scholarship 2.0": null,
+ "rotterdam": {
+  "lat": 51.9244,
+  "lng": 4.4778,
+  "label": "Rotterdam"
+ },
  "rovereto": {
   "lat": 45.8865,
   "lng": 11.0452,
@@ -4564,6 +4812,11 @@
   "lng": -122.4075,
   "label": "San Francisco"
  },
+ "san jose": {
+  "lat": 37.3362,
+  "lng": -121.8906,
+  "label": "San José"
+ },
  "santiago de compostela, spain": {
   "lat": 42.9065,
   "lng": -8.5193,
@@ -4597,6 +4850,11 @@
  "senior teacher, department of applied sciences 3 uzbekistan state world languages  university, tashkent, uzbekistan independent researcher": null,
  "senior teacher, department of applied sciences 3 uzbekistan state world languages university, tashkent, uzbekistan independent researcher": null,
  "senior teacher, university of exact and social sciences independent researcher, chirchik state pedagogical university": null,
+ "seoul": {
+  "lat": 37.5667,
+  "lng": 126.9783,
+  "label": "Séoul"
+ },
  "seoul national university": {
   "lat": 37.467,
   "lng": 126.9491,
@@ -5121,6 +5379,11 @@
   "label": "Universidade Federal de Pernambuco"
  },
  "universidade federal do ceará (ufc), campus de russas": null,
+ "universidade federal do rio grande": {
+  "lat": -29.7105,
+  "lng": -53.7168,
+  "label": "Universidade Federal de Santa Maria (UFSM)"
+ },
  "universitas muhammadiyah magelang": {
   "lat": -7.5226,
   "lng": 110.2261,
@@ -5357,6 +5620,11 @@
  },
  "university of naples federico ii": null,
  "university of neuchâtel": null,
+ "university of nevada, las vegas": {
+  "lat": 36.1109,
+  "lng": -115.1513,
+  "label": "Embassy Suites by Hilton Las Vegas"
+ },
  "university of new mexico": {
   "lat": 35.0866,
   "lng": -106.6202,
@@ -5640,6 +5908,7 @@
   "lng": 69.2057,
   "label": "Nizomiy nomidagi O'zbekiston Milliy pedagogika universiteti"
  },
+ "v. m. glushkov institute of cybernetics of the national academy of sciences of ukraine": null,
  "valahia university of targoviste": {
   "lat": 44.9433,
   "lng": 25.4549,
@@ -5697,6 +5966,11 @@
   "label": "Virginia Tech"
  },
  "vito; charles university": null,
+ "von karman institute for fluid dynamics": {
+  "lat": 50.7551,
+  "lng": 4.3853,
+  "label": "von Kármán Institute for Fluid Dynamics"
+ },
  "vsb - technical university of ostrava": null,
  "vtt technical research centre of finland": null,
  "wageningen university & research": {
@@ -5882,6 +6156,7 @@
  "wdn:almawave labs": null,
  "wdn:alphaedgeai": null,
  "wdn:altaysec": null,
+ "wdn:amaimediacom": null,
  "wdn:amalia llm project": null,
  "wdn:amphionlive": null,
  "wdn:amx community": null,
@@ -6070,6 +6345,7 @@
   "geo_source": "Wikidata · HiTZ zentroa"
  },
  "wdn:hplt": null,
+ "wdn:hrflow ai": null,
  "wdn:hub": null,
  "wdn:hugging face agent swarms research": null,
  "wdn:hugging face code research": null,
@@ -6097,6 +6373,7 @@
  "wdn:langtech machine translation": null,
  "wdn:language technologies laboratory barcelona supercomputing center": null,
  "wdn:latamgpt": null,
+ "wdn:lazylabo": null,
  "wdn:legox": null,
  "wdn:lifeai": null,
  "wdn:linguonnx": null,
@@ -6228,6 +6505,7 @@
  },
  "wdn:polyai": null,
  "wdn:pozdnekov labs": null,
+ "wdn:prime intellect": null,
  "wdn:prism ml": null,
  "wdn:projecte aina": null,
  "wdn:proxecto n s": null,
@@ -6338,6 +6616,13 @@
  "wdn:trelis": null,
  "wdn:tryll engine inc": null,
  "wdn:tts omnivoice": null,
+ "wdn:turkish ai": {
+  "lat": 41.01,
+  "lng": 28.9603,
+  "city": "Istanbul",
+  "region": "Turquie",
+  "geo_source": "Wikidata · Turkish Airlines"
+ },
  "wdn:turkunlp research group": null,
  "wdn:typica ai": null,
  "wdn:uchicago booth": null,
@@ -6346,6 +6631,7 @@
  "wdn:universal dependencies": null,
  "wdn:unsloth": null,
  "wdn:unsw nlp": null,
+ "wdn:valor digital": null,
  "wdn:vambo ai": null,
  "wdn:veritone inc": null,
  "wdn:vernacvla itali": null,
