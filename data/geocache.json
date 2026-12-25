@@ -439,6 +439,7 @@
   "lng": 114.3563,
   "label": "华中师范大学"
  },
+ "centre for ai and big data, namal university, mianwali, pakistan": null,
  "centre for ai and big data, namal university, mianwali, pakistan; department of electrical engineering, namal university, mianwali, pakistan": null,
  "centre for social data science, university of helsinki": null,
  "centre hospitalier universitaire de reims": null,
@@ -705,6 +706,7 @@
  "department of language teaching in medicine,  andijan branch of kokand university, uzbekistan": null,
  "department of linguistics, azerbaijan  state pedagogical university, baku, azerbaijan": null,
  "department of medicinal chemistry, center for natural products, drug discovery and development, university of florida, gainesville, fl 32610, usa": null,
+ "department of networks and cybersecurity, faculty of information technology, al-ahliyya amman university, amman 19111, jordan": null,
  "department of neurosurgery, china-japan friendship hospital (institute of clinical medical sciences), chinese academy of medical sciences & peking union medical college, beijing 100029, china": null,
  "department of orthopedics, xuzhou central hospital, affiliated hospital of southeast university, xuzhou, jiangsu 221000, china; xuzhou medical university clinical college, xuzhou, jiangsu 221000, china": null,
  "department of plant sciences, university of cambridge, uk": null,
@@ -1103,6 +1105,10 @@
   "location": null,
   "name": "enwove"
  },
+ "gh:erdemozkan": {
+  "location": null,
+  "name": "Erdem OZKAN"
+ },
  "gh:erfanzar": {
   "location": "Amsterdam, Netherlands",
   "name": "Erfan Zare Chavoshi"
@@ -1186,6 +1192,10 @@
  "gh:hellduskaurora": {
   "location": "Yekaterinburg, Russia",
   "name": "Timur Woodward"
+ },
+ "gh:henryz838978": {
+  "location": "HANGZHOU",
+  "name": "CyberWizard"
  },
  "gh:heqiangdiao-wq": {
   "location": null,
@@ -2170,6 +2180,7 @@
   "fullname": "FMR at Amazon"
  },
  "hf:amine-khelif": null,
+ "hf:amine0110": null,
  "hf:amitness": null,
  "hf:amphionlive": {
   "fullname": "AmphionLive"
@@ -2288,6 +2299,7 @@
  "hf:bebhuvan": null,
  "hf:belhaddadmohamed": null,
  "hf:bennyb123": null,
+ "hf:benreist": null,
  "hf:bezzam": null,
  "hf:biblissima-textes": {
   "fullname": "Biblissima Textes"
@@ -2310,6 +2322,9 @@
  "hf:biosontoriyama": null,
  "hf:biox2": null,
  "hf:birgermoell": null,
+ "hf:bitsbyteslab": {
+  "fullname": "bitsbytes lab"
+ },
  "hf:bjnortier": null,
  "hf:black-forest-labs": {
   "fullname": "Black Forest Labs"
@@ -2327,6 +2342,9 @@
   "fullname": "bot.dev"
  },
  "hf:boubet": null,
+ "hf:braiv": {
+  "fullname": "Braiv"
+ },
  "hf:bramvanroy": null,
  "hf:bravikron": null,
  "hf:bretagne": {
@@ -2448,6 +2466,7 @@
   "fullname": "DAGroup-PKU"
  },
  "hf:dali20266": null,
+ "hf:damgoe": null,
  "hf:daniel178452": null,
  "hf:danjack0": null,
  "hf:darija-audio1": {
@@ -2474,6 +2493,7 @@
  "hf:decagon-ai": {
   "fullname": "Decagon"
  },
+ "hf:deepprinciple": null,
  "hf:deepseek-ai": {
   "fullname": "DeepSeek"
  },
@@ -3023,6 +3043,9 @@
  },
  "hf:manukmiber": null,
  "hf:marcbrun": null,
+ "hf:markov-ai": {
+  "fullname": "Markov"
+ },
  "hf:marouaneoa": null,
  "hf:marwan237": null,
  "hf:marxx01": null,
@@ -3150,6 +3173,7 @@
  "hf:multisynt": {
   "fullname": "MultiSynt"
  },
+ "hf:munightmare": null,
  "hf:muntasirelagami": null,
  "hf:musahyderr": null,
  "hf:myecoria": null,
@@ -3176,6 +3200,9 @@
  "hf:nemya9066": null,
  "hf:nesoai-dev-org": {
   "fullname": "nesoai-dev-org"
+ },
+ "hf:neuphonic": {
+  "fullname": "Neuphonic"
  },
  "hf:neuralcodecs": null,
  "hf:neuronix12314585": null,
@@ -3228,6 +3255,7 @@
  "hf:olaverse": {
   "fullname": "Olaverse Lab"
  },
+ "hf:omegalyss": null,
  "hf:omohm": null,
  "hf:onashia": null,
  "hf:onemira": {
@@ -3484,6 +3512,7 @@
  "hf:sapienzanlp": {
   "fullname": "Sapienza NLP, Sapienza University of Rome"
  },
+ "hf:sauers": null,
  "hf:savial": null,
  "hf:sc117": null,
  "hf:scaleai": {
@@ -3566,7 +3595,11 @@
  "hf:speakleash": {
   "fullname": "SpeakLeash | Spichlerz"
  },
+ "hf:spellbreak": {
+  "fullname": "spellbreak"
+ },
  "hf:spencersun": null,
+ "hf:sr-carlos": null,
  "hf:st192011": null,
  "hf:steja": null,
  "hf:strangelab": {
@@ -3787,6 +3820,7 @@
  "hf:wannaphong": null,
  "hf:warttren": null,
  "hf:wasi-master": null,
+ "hf:waterdropjack": null,
  "hf:webai-official": {
   "fullname": "webAI"
  },
@@ -3839,6 +3873,7 @@
  },
  "hf:yama01tgt665": null,
  "hf:yaracostas": null,
+ "hf:yasser2005": null,
  "hf:yipyany": null,
  "hf:yosef0h4": null,
  "hf:younicorn": null,
@@ -4952,6 +4987,7 @@
   "lng": -4.838,
   "label": "Espagne"
  },
+ "srh university of applied sciences heidelberg": null,
  "sri lanka": {
   "lat": 7.5555,
   "lng": 80.7138,
@@ -5535,6 +5571,11 @@
   "lng": 7.8373,
   "label": "Universitätsklinikum Freiburg"
  },
+ "university of glasgow": {
+  "lat": 1.3077,
+  "lng": 103.778,
+  "label": "University of Glasgow"
+ },
  "university of göttingen": null,
  "university of hassan ii casablanca": null,
  "university of helsinki": {
@@ -5651,6 +5692,11 @@
   "lat": 33.6505,
   "lng": -117.8271,
   "label": "Oxford"
+ },
+ "university of padua": {
+  "lat": 45.4066,
+  "lng": 11.8774,
+  "label": "Università di Padova"
  },
  "university of passau; university of ferrara": null,
  "university of pavia": {
@@ -6200,6 +6246,7 @@
  "wdn:bigcode": null,
  "wdn:biglam bigscience libraries archives and museums": null,
  "wdn:bineric ai": null,
+ "wdn:bitsbytes lab": null,
  "wdn:black forest labs": {
   "lat": 47.995,
   "lng": 7.8437,
@@ -6209,6 +6256,7 @@
  },
  "wdn:blackboat internet gmbh": null,
  "wdn:bot dev": null,
+ "wdn:braiv": null,
  "wdn:bretagne": {
   "lat": 47.5953,
   "lng": 6.9978,
@@ -6397,6 +6445,7 @@
  "wdn:maincode": null,
  "wdn:maliba ai": null,
  "wdn:maltese language resource server": null,
+ "wdn:markov": null,
  "wdn:mashbox labs": null,
  "wdn:matterwaveai": null,
  "wdn:maurienne ai": null,
@@ -6450,6 +6499,7 @@
  "wdn:nanbeige llm lab": null,
  "wdn:nari labs": null,
  "wdn:nesoai dev org": null,
+ "wdn:neuphonic": null,
  "wdn:neurovantis": null,
  "wdn:nex agi": null,
  "wdn:nlp ai korea university": null,
@@ -6568,6 +6618,7 @@
  "wdn:sonojot": null,
  "wdn:spawning": null,
  "wdn:speakleash spichlerz": null,
+ "wdn:spellbreak": null,
  "wdn:strange lab": null,
  "wdn:struan assembly llc": null,
  "wdn:sunbird ai": {
@@ -6610,6 +6661,7 @@
  "wdn:thelion ai": null,
  "wdn:thinking machines lab": null,
  "wdn:tigre g tico lda": null,
+ "wdn:tiny nx labs": null,
  "wdn:tokenai": null,
  "wdn:tornadolabs": null,
  "wdn:translated": null,
@@ -6731,6 +6783,11 @@
   "label": "Zurich"
  },
  "école centrale de lyon, cnrs, insa lyon, université lyon 1, université lumière lyon 2, liris, umr5205, écully, france": null,
+ "école nationale supérieure d'informatique": {
+  "lat": 36.706,
+  "lng": 3.172,
+  "label": "Ecole nationale supérieure d'informatique (ESI)"
+ },
  "école polytechnique fédérale de lausanne": {
   "lat": 46.5187,
   "lng": 6.5666,
