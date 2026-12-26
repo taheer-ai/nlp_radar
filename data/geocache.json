@@ -9,6 +9,7 @@
   "lng": 2.2529,
   "label": "Icra"
  },
+ "@oteam-ai4s @stanford @liu-vision-group @dptech-corp @microsoft @anu @sensetime": null,
  "a coruña (spain)": {
   "lat": 43.3455,
   "lng": -8.4139,
@@ -228,6 +229,11 @@
   "lat": 13.7525,
   "lng": 100.4935,
   "label": "Bangkok"
+ },
+ "bangladesh": {
+  "lat": 24.4769,
+  "lng": 90.2934,
+  "label": "Bangladesh"
  },
  "bank of spain": {
   "lat": 40.4814,
@@ -694,6 +700,7 @@
  "department of chemical engineering, northeastern university, boston, ma, usa": null,
  "department of chemistry and biochemistry, university of california san diego": null,
  "department of civil and environmental engineering, monash university": null,
+ "department of civil, environmental, and ocean engineering, stevens institute of technology, hoboken, nj 07030, usa": null,
  "department of clinical laboratory, xianning central hospital, the first affiliated hospital of hubei university of science and technology, xianning 437100, pr china": null,
  "department of computational linguistics, university of zurich": null,
  "department of computer science, khmelnytskyi national university, ukraine": null,
@@ -920,6 +927,10 @@
  "gh:animan-ai": {
   "location": null,
   "name": "Animan"
+ },
+ "gh:anycua": {
+  "location": null,
+  "name": "Any-Device Computer Use Agent (AnyCUA)"
  },
  "gh:aporiafox": {
   "location": null,
@@ -1354,6 +1365,10 @@
   "location": "Brussels",
   "name": "magao3"
  },
+ "gh:manav12jain": {
+  "location": null,
+  "name": "Manav Jain"
+ },
  "gh:mankidev": {
   "location": null,
   "name": "manki"
@@ -1553,6 +1568,10 @@
  "gh:sahenjp": {
   "location": "Japan",
   "name": "Sahen"
+ },
+ "gh:sakhadib": {
+  "location": "Bangladesh",
+  "name": "Adib Sakhawat"
  },
  "gh:samlheath": {
   "location": null,
@@ -2189,6 +2208,7 @@
   "fullname": "AMX Community"
  },
  "hf:anas0079": null,
+ "hf:anbufff2": null,
  "hf:andrea86": null,
  "hf:andrewarkadie21": null,
  "hf:andrzejmontano": null,
@@ -2688,6 +2708,7 @@
  "hf:greghavens": null,
  "hf:grogros": null,
  "hf:gtak1": null,
+ "hf:gtmpsky": null,
  "hf:guardion": {
   "fullname": "guardion"
  },
@@ -2839,6 +2860,7 @@
  "hf:iseddik": null,
  "hf:ismailait": null,
  "hf:ismailea04": null,
+ "hf:ismailelmajdi": null,
  "hf:israellaguan": null,
  "hf:ista-daslab": {
   "fullname": "IST Austria Distributed Algorithms and Systems Lab"
@@ -2848,6 +2870,7 @@
  "hf:itspeet": null,
  "hf:iukocha": null,
  "hf:iv-ayman": null,
+ "hf:jackluoluo": null,
  "hf:jackrong": null,
  "hf:jackyb1234": null,
  "hf:jadermcs": null,
@@ -2881,6 +2904,9 @@
  "hf:jonvidal": null,
  "hf:jorgefg03": null,
  "hf:josepabloucr": null,
+ "hf:josie-labs": {
+  "fullname": "JOSIE Labs"
+ },
  "hf:jotalbot": null,
  "hf:joyartluciano1": null,
  "hf:jsantillana": null,
@@ -2901,6 +2927,7 @@
  "hf:kay62837272": null,
  "hf:kefranabg": null,
  "hf:keremtt": null,
+ "hf:kernelco": null,
  "hf:kevinbalistreri": null,
  "hf:kevinhermawan": null,
  "hf:key0303": null,
@@ -3066,6 +3093,7 @@
  },
  "hf:maziyarpanahi": null,
  "hf:mbar0075": null,
+ "hf:medyassino": null,
  "hf:megatranscribe": null,
  "hf:meituan-longcat": {
   "fullname": "LongCat"
@@ -3417,6 +3445,9 @@
  "hf:radixark": {
   "fullname": "RadixArk"
  },
+ "hf:rafiki-ai-paneotech": {
+  "fullname": "Rafiki AI by PANEOTECH"
+ },
  "hf:rail70": null,
  "hf:rainkeyapp": null,
  "hf:ramos-ramos": {
@@ -3460,6 +3491,7 @@
  },
  "hf:rigau": null,
  "hf:rish-madan": null,
+ "hf:rleshi": null,
  "hf:robertbschuette": null,
  "hf:rociourquijo": null,
  "hf:rocomo": null,
@@ -3540,6 +3572,7 @@
   "fullname": "SenseNova"
  },
  "hf:sepidmnorozy": null,
+ "hf:sergei23090": null,
  "hf:sergiogmn": null,
  "hf:serkan007": null,
  "hf:serotoninboi": null,
@@ -3610,6 +3643,7 @@
  "hf:struan-assembly": {
   "fullname": "Struan Assembly, LLC"
  },
+ "hf:suatkocar": null,
  "hf:subrati": null,
  "hf:suchirsalhan": null,
  "hf:sunbird": {
@@ -3657,6 +3691,9 @@
  },
  "hf:tech4bueno": null,
  "hf:technobaptist": null,
+ "hf:telegrammessenger": {
+  "fullname": "Telegram Messenger"
+ },
  "hf:tencent": {
   "fullname": "Tencent"
  },
@@ -3720,6 +3757,9 @@
  },
  "hf:tremulo": null,
  "hf:trimux": null,
+ "hf:trinity-inference": {
+  "fullname": "Trinity Inference Systems"
+ },
  "hf:tryambientai": null,
  "hf:tryll": {
   "fullname": "Tryll Engine Inc"
@@ -3827,6 +3867,7 @@
  "hf:weightspacelabs": {
   "fullname": "Weight Space Labs"
  },
+ "hf:wessal22": null,
  "hf:wew571": null,
  "hf:whitzardagent": {
   "fullname": "WhitzardAgent"
@@ -4040,6 +4081,7 @@
   "lng": 90.3794,
   "label": "ইসলামিক ইউনিভার্সিটি অব টেকনোলজি"
  },
+ "isparta university of applied sciences": null,
  "istanbul": {
   "lat": 41.0064,
   "lng": 28.9759,
@@ -4149,6 +4191,11 @@
   "lat": 34.0383,
   "lng": -84.5831,
   "label": "Kennesaw State University"
+ },
+ "kent state university": {
+  "lat": 41.1442,
+  "lng": -81.3398,
+  "label": "Kent State University"
  },
  "kharkiv national university of radio electronics": null,
  "kiel institute for the world economy": {
@@ -4857,6 +4904,7 @@
   "lng": -8.5193,
   "label": "Saint-Jacques-de-Compostelle"
  },
+ "school of artificial intelligence, anhui university of science and technology": null,
  "school of chinese language and literature, lanzhou university": null,
  "school of computer and network engineering, shanxi datong university, datong, shanxi, china": null,
  "school of computer engineering, iran university of science and technology": null,
@@ -5152,6 +5200,7 @@
   "lng": -111.9462,
   "label": "The Silver Fox Gallery Tempe"
  },
+ "the university of tennessee, knoxville": null,
  "the university of texas at austin": null,
  "the university of texas at el paso": {
   "lat": 31.7758,
@@ -5570,6 +5619,11 @@
   "lat": 48.007,
   "lng": 7.8373,
   "label": "Universitätsklinikum Freiburg"
+ },
+ "university of genoa": {
+  "lat": 44.4149,
+  "lng": 8.9267,
+  "label": "Università degli Studi di Genova"
  },
  "university of glasgow": {
   "lat": 1.3077,
@@ -6410,6 +6464,7 @@
  "wdn:interhuman": null,
  "wdn:ist austria distributed algorithms and systems lab": null,
  "wdn:j aime ma langue": null,
+ "wdn:josie labs": null,
  "wdn:jscreatorpro pte ltd": null,
  "wdn:keyai": null,
  "wdn:kindling ai": null,
@@ -6565,6 +6620,7 @@
  "wdn:quran lab": null,
  "wdn:qwen": null,
  "wdn:radixark": null,
+ "wdn:rafiki ai by paneotech": null,
  "wdn:ramos ramos": null,
  "wdn:rapidata": null,
  "wdn:recursive superintelligence inc": null,
@@ -6637,6 +6693,7 @@
  "wdn:t bi tak bi lgem": null,
  "wdn:tamarillo labs": null,
  "wdn:teamflaxia": null,
+ "wdn:telegram messenger": null,
  "wdn:tencent": {
   "lat": 19.33,
   "lng": -81.24,
@@ -6666,6 +6723,7 @@
  "wdn:tornadolabs": null,
  "wdn:translated": null,
  "wdn:trelis": null,
+ "wdn:trinity inference systems": null,
  "wdn:tryll engine inc": null,
  "wdn:tts omnivoice": null,
  "wdn:turkish ai": {
