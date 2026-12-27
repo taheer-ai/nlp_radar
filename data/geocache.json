@@ -455,6 +455,7 @@
   "label": "Centre National de la Recherche Scientifique"
  },
  "centre of excellence for photoconversion, vinča institute of nuclear sciences, national institute of the republic of serbia, university of belgrade": null,
+ "centro de ciências jurídicas e econômicas (ccje), universidade federal do espírito santo": null,
  "centro de investigación en matemáticas": {
   "lat": 21.0421,
   "lng": -101.2608,
@@ -664,6 +665,7 @@
   "lng": 107.9651,
   "label": "Viêt Nam"
  },
+ "csir-nidsa": null,
  "cy cergy paris université": {
   "lat": 49.0394,
   "lng": 2.0756,
@@ -696,6 +698,7 @@
  "department of applied chemistry and chemical engineering, university of rajshahi, rajshahi, bangladesh": null,
  "department of bioengineering, northeastern university, boston, ma 02115, usa": null,
  "department of biomedical technologies, university of siena": null,
+ "department of bioscience and technology for food, agriculture and environment, university of teramo, italy": null,
  "department of biotechnology, college of life sciences and biotechnology, korea university, seoul, republic of korea": null,
  "department of chemical engineering, northeastern university, boston, ma, usa": null,
  "department of chemistry and biochemistry, university of california san diego": null,
@@ -710,6 +713,7 @@
  "department of ecology, faculty of science, charles university, prague, czechia; institute of microbiology of the czech academy of sciences, prague, czechia": null,
  "department of education, university of oxford": null,
  "department of information and communication technology, faculty of science and liberal arts, rajamangala university of technology isan, thailand": null,
+ "department of information systems, faculty of computers and information, menofia university, shebin el-kom, menofia, egypt; machine intelligence program, faculty of computers and artificial intelligence, menoufia national university, menoufia, egypt": null,
  "department of language teaching in medicine,  andijan branch of kokand university, uzbekistan": null,
  "department of linguistics, azerbaijan  state pedagogical university, baku, azerbaijan": null,
  "department of medicinal chemistry, center for natural products, drug discovery and development, university of florida, gainesville, fl 32610, usa": null,
@@ -739,6 +743,7 @@
   "lng": -1.9839,
   "label": "Saint-Sébastien"
  },
+ "drahomanov ukrainian state university": null,
  "eacl (athens, greece)": null,
  "ecole nationale supérieure mines-télécom atlantique bretagne pays de la loire": null,
  "edinburgh": {
@@ -908,6 +913,10 @@
   "location": "Türkiye",
   "name": "Ali Haydar Ozturk"
  },
+ "gh:alisharjeell": {
+  "location": "Karachi, Pakistan",
+  "name": "Ali Sharjeel"
+ },
  "gh:allen0125": {
   "location": "China",
   "name": "Allen"
@@ -1044,9 +1053,17 @@
   "location": null,
   "name": "coresyncapp"
  },
+ "gh:cscsearching": {
+  "location": null,
+  "name": "cscsearching"
+ },
  "gh:cxcscmu": {
   "location": null,
   "name": "cxcscmu"
+ },
+ "gh:cybertofue": {
+  "location": null,
+  "name": "cybertofue"
  },
  "gh:d3xvn": {
   "location": "Amsterdam, The Netherlands",
@@ -1305,6 +1322,10 @@
   "location": "Addis Ababa",
   "name": "kernelbit35"
  },
+ "gh:kittenml": {
+  "location": null,
+  "name": "kittenml"
+ },
  "gh:kivanow": {
   "location": null,
   "name": "Kristiyan Ivanov"
@@ -1316,6 +1337,10 @@
  "gh:kowinhtike": {
   "location": null,
   "name": "Win Htike"
+ },
+ "gh:kriswuli006": {
+  "location": null,
+  "name": "kris tan"
  },
  "gh:kuxiaowo": {
   "location": null,
@@ -1473,6 +1498,10 @@
   "location": "Singapore",
   "name": "OmniJev"
  },
+ "gh:open-ultron": {
+  "location": "Minneapolis, MN",
+  "name": "open-ultron"
+ },
  "gh:openformosa": {
   "location": "Taiwan",
   "name": "OpenFormosa"
@@ -1496,6 +1525,10 @@
  "gh:pedromarinhodev": {
   "location": "Sweden",
   "name": "Pedro Marinho"
+ },
+ "gh:phanhieunghia353": {
+  "location": null,
+  "name": "Elecstronk353"
  },
  "gh:pierridotite": {
   "location": "Paris",
@@ -2482,6 +2515,8 @@
  "hf:cyberplayground-bench": {
   "fullname": "CyberPlayground"
  },
+ "hf:d0rj": null,
+ "hf:dagd35za": null,
  "hf:dagroup-pku": {
   "fullname": "DAGroup-PKU"
  },
@@ -2554,7 +2589,9 @@
  "hf:dsa1": null,
  "hf:dsffgfg456": null,
  "hf:ducha2": null,
+ "hf:dvlcry": null,
  "hf:dyfcalid": null,
+ "hf:eas00000n": null,
  "hf:ec5ug": null,
  "hf:edge0": {
   "fullname": "Edge0"
@@ -2596,6 +2633,7 @@
   "fullname": "ernie-research"
  },
  "hf:esdx10": null,
+ "hf:espetro": null,
  "hf:espnet": {
   "fullname": "ESPnet"
  },
@@ -2984,10 +3022,12 @@
  "hf:lazylabo": {
   "fullname": "Lazylabo"
  },
+ "hf:lbionic": null,
  "hf:lbourdois": null,
  "hf:lego-x": {
   "fullname": "LegoX"
  },
+ "hf:leilacheikhe": null,
  "hf:lesterpaintstheworld": null,
  "hf:lgessler": null,
  "hf:lgi2p": null,
@@ -3014,6 +3054,7 @@
   "fullname": "LiteRT Community (FKA TFLite)"
  },
  "hf:liumindmind": null,
+ "hf:livycus": null,
  "hf:llamaindex": {
   "fullname": "LlamaIndex"
  },
@@ -3044,6 +3085,9 @@
  "hf:lynxplayer": null,
  "hf:lyra13": null,
  "hf:lzrpw": null,
+ "hf:m-a-p": {
+  "fullname": "Multimodal Art Projection"
+ },
  "hf:m3hrdadfi": null,
  "hf:ma321as": null,
  "hf:maanka2": null,
@@ -3284,6 +3328,7 @@
   "fullname": "Olaverse Lab"
  },
  "hf:omegalyss": null,
+ "hf:omkarvahile": null,
  "hf:omohm": null,
  "hf:onashia": null,
  "hf:onemira": {
@@ -3362,6 +3407,7 @@
  "hf:pakitaki": null,
  "hf:pakphum": null,
  "hf:panga-azazia": null,
+ "hf:pantinor": null,
  "hf:parseh": {
   "fullname": "parseh-io"
  },
@@ -3396,6 +3442,7 @@
  },
  "hf:pitcany": null,
  "hf:pixelnile-ai": null,
+ "hf:planetblindtech84": null,
  "hf:platzi": {
   "fullname": "Platzi Community"
  },
@@ -3522,6 +3569,7 @@
   "fullname": "Sairaph"
  },
  "hf:sajayr": null,
+ "hf:sakasegawa": null,
  "hf:salahuddin1234": null,
  "hf:salman-elhaddadi": null,
  "hf:salollaexperience": null,
@@ -3603,6 +3651,7 @@
  },
  "hf:singhsaksham": null,
  "hf:sioq": null,
+ "hf:sivasub987": null,
  "hf:skilledu": null,
  "hf:slimanerebouh83": null,
  "hf:slipwave": null,
@@ -3634,6 +3683,9 @@
  "hf:spencersun": null,
  "hf:sr-carlos": null,
  "hf:st192011": null,
+ "hf:stdlogits": {
+  "fullname": "Standard Logits"
+ },
  "hf:steja": null,
  "hf:strangelab": {
   "fullname": "Strange Lab"
@@ -3856,6 +3908,7 @@
  "hf:vyrekai": null,
  "hf:wa3dbk": null,
  "hf:waad12i": null,
+ "hf:waltonfuture": null,
  "hf:walydevelopers": null,
  "hf:wannaphong": null,
  "hf:warttren": null,
@@ -3919,6 +3972,7 @@
  "hf:yosef0h4": null,
  "hf:younicorn": null,
  "hf:youssef-mahesh": null,
+ "hf:youssofal": null,
  "hf:yrrhall": null,
  "hf:yuiti-ara": null,
  "hf:yurun-chen": null,
@@ -3984,6 +4038,11 @@
   "lat": 43.3056,
   "lng": -2.008,
   "label": "Ikerbasque"
+ },
+ "imperial college london": {
+  "lat": 51.499,
+  "lng": -0.1756,
+  "label": "Imperial College London"
  },
  "independent & charles university": null,
  "independent interdisciplinary researcher–scholar | founder, fair + d canon (india, 2025)": null,
@@ -4155,6 +4214,7 @@
   "lng": -76.6219,
   "label": "Johns Hopkins University"
  },
+ "juraj dobrila university of pula": null,
  "jönköping university": {
   "lat": 57.778,
   "lng": 14.1621,
@@ -4176,6 +4236,11 @@
   "lat": 41.2073,
   "lng": 32.6584,
   "label": "Karabük Üniversitesi"
+ },
+ "karachi, pakistan": {
+  "lat": 24.8547,
+  "lng": 67.0207,
+  "label": "Karachi"
  },
  "karlsruhe institute of technology": {
   "lat": 49.1019,
@@ -4253,6 +4318,11 @@
   "label": "الجامعة الأمريكية في الكويت"
  },
  "kuwait university; cairo university": null,
+ "kyoto university": {
+  "lat": 35.027,
+  "lng": 135.7814,
+  "label": "京都大学"
+ },
  "kyoto, japan": {
   "lat": 35.0116,
   "lng": 135.7681,
@@ -4494,6 +4564,11 @@
   "lng": -93.2655,
   "label": "Minneapolis"
  },
+ "minneapolis, mn": {
+  "lat": 44.9773,
+  "lng": -93.2655,
+  "label": "Minneapolis"
+ },
  "mississippi state university": {
   "lat": 33.4387,
   "lng": -88.7943,
@@ -4635,6 +4710,11 @@
   "label": "Old Dominion University"
  },
  "on earch": null,
+ "ondokuz mayıs university": {
+  "lat": 41.3682,
+  "lng": 36.198,
+  "label": "Ondokuz Mayıs Üniversitesi"
+ },
  "ontario tech university": {
   "lat": 43.9483,
   "lng": -78.8982,
@@ -5338,6 +5418,11 @@
   "lat": -2.868,
   "lng": -78.981,
   "label": "Universidad Católica de Cuenca"
+ },
+ "universidad católica del norte": {
+  "lat": -30.0037,
+  "lng": -70.8164,
+  "label": "Universidad Católica del Norte"
  },
  "universidad complutense de madrid": {
   "lat": 40.4315,
@@ -6548,6 +6633,7 @@
   "geo_source": "Wikidata · Mozilla Corporation"
  },
  "wdn:multilingual efficient learning for speech to text models": null,
+ "wdn:multimodal art projection": null,
  "wdn:multisynt": null,
  "wdn:my korean language models": null,
  "wdn:naija ai": null,
@@ -6675,6 +6761,7 @@
  "wdn:spawning": null,
  "wdn:speakleash spichlerz": null,
  "wdn:spellbreak": null,
+ "wdn:standard logits": null,
  "wdn:strange lab": null,
  "wdn:struan assembly llc": null,
  "wdn:sunbird ai": {
