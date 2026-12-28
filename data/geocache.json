@@ -694,6 +694,11 @@
  "data science core, chiba university, chiba, japan": null,
  "data science core, chiba university, chiba, japan; soujoudata inc., tokyo, japan": null,
  "data science lab, university of bern": null,
+ "delhi technological university": {
+  "lat": 28.7508,
+  "lng": 77.1163,
+  "label": "Delhi Technological University"
+ },
  "departamento de ingeniería en computación, universidad de magallanes": null,
  "department of applied chemistry and chemical engineering, university of rajshahi, rajshahi, bangladesh": null,
  "department of bioengineering, northeastern university, boston, ma 02115, usa": null,
@@ -746,6 +751,7 @@
  "drahomanov ukrainian state university": null,
  "eacl (athens, greece)": null,
  "ecole nationale supérieure mines-télécom atlantique bretagne pays de la loire": null,
+ "ecp solutions": null,
  "edinburgh": {
   "lat": 55.9533,
   "lng": -3.1884,
@@ -896,6 +902,10 @@
  "gh:ahmedbadr-dev": {
   "location": "Egypt",
   "name": "Badr A."
+ },
+ "gh:ai-prompt-development": {
+  "location": "Global",
+  "name": "AI Prompt Development"
  },
  "gh:albertof05": {
   "location": "Abu Dhabi",
@@ -1153,6 +1163,10 @@
   "location": "Bergen, Norway",
   "name": "Nikolas Ferrari"
  },
+ "gh:farrashaykar": {
+  "location": "Indonesia",
+  "name": "Farras Haykar"
+ },
  "gh:faryal-anum": {
   "location": null,
   "name": "Faryal Anum"
@@ -1212,6 +1226,10 @@
  "gh:haruhi764": {
   "location": "中國四川",
   "name": "Haruhi涼宮"
+ },
+ "gh:hawerjamon": {
+  "location": null,
+  "name": "hawerjamon"
  },
  "gh:hazrat-ali9": {
   "location": null,
@@ -1290,6 +1308,10 @@
   "location": "Asturias, España",
   "name": "Joe De Jesus "
  },
+ "gh:joker-x-dev": {
+  "location": null,
+  "name": "Joker.X"
+ },
  "gh:josssphzhou": {
   "location": null,
   "name": "Joseph"
@@ -1309,6 +1331,10 @@
  "gh:kayson-39": {
   "location": null,
   "name": "kayson-39"
+ },
+ "gh:kbdevs": {
+  "location": "San Francisco",
+  "name": "Karsten"
  },
  "gh:kelechiio56": {
   "location": "Miami",
@@ -1513,6 +1539,10 @@
  "gh:outcrawlai": {
   "location": null,
   "name": "Outcrawl"
+ },
+ "gh:oy-ai": {
+  "location": null,
+  "name": "oy-ai"
  },
  "gh:paxalabs": {
   "location": null,
@@ -1979,6 +2009,11 @@
   "lng": 3.7109,
   "label": "Universiteit Gent Vakgroep Textielkunde"
  },
+ "global": {
+  "lat": 55.7022,
+  "lng": 12.5592,
+  "label": "Global Biodiversity Information Facility"
+ },
  "goethe university frankfurt": {
   "lat": 50.1272,
   "lng": 8.6676,
@@ -2322,6 +2357,7 @@
  "hf:ayb98top": null,
  "hf:ayoubelfallah1": null,
  "hf:ayymen": null,
+ "hf:ayyoubsg": null,
  "hf:azhouas": null,
  "hf:azib456": null,
  "hf:azrunguraya": null,
@@ -2375,6 +2411,7 @@
  "hf:biosontoriyama": null,
  "hf:biox2": null,
  "hf:birgermoell": null,
+ "hf:biscet": null,
  "hf:bitsbyteslab": {
   "fullname": "bitsbytes lab"
  },
@@ -2389,6 +2426,7 @@
  "hf:bltlab": {
   "fullname": "Broadening Linguistic Technologies Lab (BLT Lab)"
  },
+ "hf:bob12311": null,
  "hf:bobbydeveloper2014": null,
  "hf:boffire": null,
  "hf:botdevhq": {
@@ -2509,6 +2547,7 @@
  "hf:crazydipole": null,
  "hf:cristianrojaas": null,
  "hf:crossroderick": null,
+ "hf:csaeai": null,
  "hf:cstr": null,
  "hf:csukuangfj": null,
  "hf:cutting3dg3": null,
@@ -2540,6 +2579,7 @@
   "fullname": "Datoric"
  },
  "hf:datoricai": null,
+ "hf:daverbj": null,
  "hf:davidau": null,
  "hf:davidheineman": null,
  "hf:ddark-il": null,
@@ -2622,6 +2662,7 @@
   "fullname": "EmpirioLabs AI"
  },
  "hf:enconvo": null,
+ "hf:engulans": null,
  "hf:enockackaah": null,
  "hf:enpeai": null,
  "hf:epfml": {
@@ -2745,6 +2786,7 @@
  "hf:gotoai-inc": null,
  "hf:greghavens": null,
  "hf:grogros": null,
+ "hf:gsms-b": null,
  "hf:gtak1": null,
  "hf:gtmpsky": null,
  "hf:guardion": {
@@ -2959,6 +3001,7 @@
  "hf:kantahayashiai": null,
  "hf:kantesti": null,
  "hf:kaptionai": null,
+ "hf:kar379": null,
  "hf:karim12129": null,
  "hf:kataguru": null,
  "hf:katmarie": null,
@@ -2996,6 +3039,9 @@
  "hf:korosh405": null,
  "hf:krafton": {
   "fullname": "KRAFTON"
+ },
+ "hf:krynexai": {
+  "fullname": "KrynexLabs"
  },
  "hf:krynexlabs": null,
  "hf:kushan1232222": null,
@@ -3112,6 +3158,7 @@
  "hf:maliba-ai": {
   "fullname": "MALIBA-AI"
  },
+ "hf:malvavisc0": null,
  "hf:manukmiber": null,
  "hf:marcbrun": null,
  "hf:markov-ai": {
@@ -3384,6 +3431,7 @@
  "hf:orpheraai": {
   "fullname": "Orphera AI"
  },
+ "hf:orz99": null,
  "hf:os-software": null,
  "hf:otavio-lemos": null,
  "hf:otemiz": null,
@@ -3539,6 +3587,7 @@
  "hf:rigau": null,
  "hf:rish-madan": null,
  "hf:rleshi": null,
+ "hf:robcera": null,
  "hf:robertbschuette": null,
  "hf:rociourquijo": null,
  "hf:rocomo": null,
@@ -3577,6 +3626,9 @@
  "hf:salt-nlp": {
   "fullname": "Social And Language Technology Lab"
  },
+ "hf:saltlux": {
+  "fullname": "saltlux"
+ },
  "hf:salvacat": null,
  "hf:sam8000": null,
  "hf:samielakkad1": null,
@@ -3592,8 +3644,10 @@
  "hf:sapienzanlp": {
   "fullname": "Sapienza NLP, Sapienza University of Rome"
  },
+ "hf:sarankgm": null,
  "hf:sauers": null,
  "hf:savial": null,
+ "hf:sboua061": null,
  "hf:sc117": null,
  "hf:scaleai": {
   "fullname": "Scale AI"
@@ -3683,6 +3737,7 @@
  "hf:spencersun": null,
  "hf:sr-carlos": null,
  "hf:st192011": null,
+ "hf:statsgary": null,
  "hf:stdlogits": {
   "fullname": "Standard Logits"
  },
@@ -3706,6 +3761,7 @@
  },
  "hf:sundram1996": null,
  "hf:supbatomic": null,
+ "hf:supermanai6666": null,
  "hf:surogate": {
   "fullname": "Surogate"
  },
@@ -3743,6 +3799,7 @@
  },
  "hf:tech4bueno": null,
  "hf:technobaptist": null,
+ "hf:techprototyper": null,
  "hf:telegrammessenger": {
   "fullname": "Telegram Messenger"
  },
@@ -3764,6 +3821,7 @@
  },
  "hf:thandieao": null,
  "hf:the-overfitter": null,
+ "hf:the1905": null,
  "hf:theagenticdatacompany": {
   "fullname": "The Agentic Data Company"
  },
@@ -3982,6 +4040,7 @@
  },
  "hf:zakaria013": null,
  "hf:zakariaelaoufi": null,
+ "hf:zanncudo": null,
  "hf:zarnite": {
   "fullname": "zarnite"
  },
@@ -4070,10 +4129,20 @@
   "lng": 79.59,
   "label": "Indian Institute of Technology, Tirupati"
  },
+ "indonesia": {
+  "lat": -2.4834,
+  "lng": 117.8903,
+  "label": "Indonésie"
+ },
  "indonesia university of education": {
   "lat": -6.8612,
   "lng": 107.5917,
   "label": "Universitas Pendidikan Indonesia"
+ },
+ "indus university karachi": {
+  "lat": 24.8978,
+  "lng": 67.0798,
+  "label": "Indus University"
  },
  "inner mongolia university": {
   "lat": 40.7564,
@@ -4268,7 +4337,17 @@
   "lng": 10.1563,
   "label": "Institut für Weltwirtschaft"
  },
+ "kindai university hospital": {
+  "lat": 34.6509,
+  "lng": 135.7158,
+  "label": "近畿大学奈良病院"
+ },
  "king abdullah university of science and technology (kaust)": null,
+ "king mongkut's university of technology north bangkok": {
+  "lat": 13.8216,
+  "lng": 100.5142,
+  "label": "มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ"
+ },
  "king saud bin abdulaziz university for health sciences": {
   "lat": 24.7571,
   "lng": 46.8572,
@@ -4500,6 +4579,11 @@
   "lat": 49.4893,
   "lng": 8.4673,
   "label": "Mannheim"
+ },
+ "mansoura university": {
+  "lat": 31.0408,
+  "lng": 31.3581,
+  "label": "جامعة المنصورة"
  },
  "master student of faculty of foreign philology,  university of applied and social science": null,
  "master student, school of postgraduate studies,linguistik (s2),  universitas pendidikan indonesia": null,
@@ -5414,6 +5498,11 @@
   "lng": -73.2508,
   "label": "Universidad Austral de Chile"
  },
+ "universidad autónoma de bucaramanga": {
+  "lat": 7.1168,
+  "lng": -73.1055,
+  "label": "UNAB"
+ },
  "universidad católica de cuenca": {
   "lat": -2.868,
   "lng": -78.981,
@@ -5495,6 +5584,11 @@
   "lat": 19.4291,
   "lng": -99.1581,
   "label": "Universidad Nacional de Educación a Distancia"
+ },
+ "universidad nacional de educación a distancia (uned), spain": {
+  "lat": 38.8245,
+  "lng": -0.6118,
+  "label": "Universidad Nacional de Educación A Distancia Uned"
  },
  "universidad nacional del sur": {
   "lat": -38.6943,
@@ -5677,6 +5771,11 @@
   "lat": 40.0022,
   "lng": 116.3734,
   "label": "中国科学院大学（奥运村校区）"
+ },
+ "university of colorado boulder": {
+  "lat": 40.007,
+  "lng": -105.2664,
+  "label": "University of Colorado Boulder (Main Campus)"
  },
  "university of el oued": null,
  "university of eloued": null,
@@ -6556,6 +6655,7 @@
  "wdn:kjarni ai": null,
  "wdn:kormo vl": null,
  "wdn:krafton": null,
+ "wdn:krynexlabs": null,
  "wdn:labs eulocal ai": null,
  "wdn:laion ev": null,
  "wdn:langtech machine translation": null,
@@ -6733,6 +6833,7 @@
  },
  "wdn:sabi": null,
  "wdn:sairaph": null,
+ "wdn:saltlux": null,
  "wdn:sand ai": null,
  "wdn:sandflow": null,
  "wdn:sapiens sinteticos": null,
