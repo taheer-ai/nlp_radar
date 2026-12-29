@@ -512,6 +512,7 @@
   "lng": 114.3938,
   "label": "中国地质大学（武汉）"
  },
+ "chittagong university of engineering and technology; international islamic university chittagong": null,
  "chonnam national university": {
   "lat": 35.1769,
   "lng": 126.9069,
@@ -549,6 +550,11 @@
   "lat": 45.4583,
   "lng": -73.6394,
   "label": "Université Concordia"
+ },
+ "consejo superior de investigaciones científicas": {
+  "lat": 40.4407,
+  "lng": -3.6874,
+  "label": "Consejo Superior de Investigaciones Científicas"
  },
  "country:au": {
   "lat": -24.7761,
@@ -1138,6 +1144,10 @@
  "gh:eliasbiondo": {
   "location": "São Paulo, Brazil",
   "name": "Elias Biondo"
+ },
+ "gh:enntity": {
+  "location": "Mesa, AZ",
+  "name": "Enntity"
  },
  "gh:enwove": {
   "location": null,
@@ -2174,6 +2184,7 @@
  "hf:adegier": null,
  "hf:adieyal": null,
  "hf:adil3131": null,
+ "hf:adith-in": null,
  "hf:adithyanai": null,
  "hf:adnaneahr": null,
  "hf:aeryx-ai": {
@@ -2390,6 +2401,7 @@
  "hf:bennyb123": null,
  "hf:benreist": null,
  "hf:bezzam": null,
+ "hf:bharath0209": null,
  "hf:biblissima-textes": {
   "fullname": "Biblissima Textes"
  },
@@ -2429,6 +2441,7 @@
  "hf:bob12311": null,
  "hf:bobbydeveloper2014": null,
  "hf:boffire": null,
+ "hf:boristm": null,
  "hf:botdevhq": {
   "fullname": "bot.dev"
  },
@@ -2483,6 +2496,7 @@
  },
  "hf:chenchen12311": null,
  "hf:chiakic": null,
+ "hf:chuanzai": null,
  "hf:cis-labs": {
   "fullname": "Cis Labs"
  },
@@ -2683,6 +2697,7 @@
   "fullname": "Labs-EuLocal-Ai"
  },
  "hf:evanslur": null,
+ "hf:evolutivex": null,
  "hf:exaistudio": null,
  "hf:exclusivemovies": null,
  "hf:exclusivemoviesofficial": {
@@ -2780,6 +2795,7 @@
  },
  "hf:golden-eaglet": null,
  "hf:goldfish-models": null,
+ "hf:gomjota": null,
  "hf:google": {
   "fullname": "Google"
  },
@@ -2959,6 +2975,7 @@
  },
  "hf:jake-anto": null,
  "hf:jamalinu": null,
+ "hf:jamshoot": null,
  "hf:janavivekariya": null,
  "hf:javierbits": null,
  "hf:jbmkmbrlb": null,
@@ -3019,6 +3036,7 @@
  "hf:khdidij": null,
  "hf:khigemma": null,
  "hf:kimchaelin": null,
+ "hf:kimitonatsu": null,
  "hf:kindlingai": {
   "fullname": "Kindling AI"
  },
@@ -3040,6 +3058,7 @@
  "hf:krafton": {
   "fullname": "KRAFTON"
  },
+ "hf:kreatixdev": null,
  "hf:krynexai": {
   "fullname": "KrynexLabs"
  },
@@ -3315,6 +3334,7 @@
  },
  "hf:narinari3": null,
  "hf:nasrellahkharroubi": null,
+ "hf:nbkps": null,
  "hf:neginb": null,
  "hf:nemya9066": null,
  "hf:nesoai-dev-org": {
@@ -3537,6 +3557,9 @@
  "hf:racai": {
   "fullname": "Research Institute for Artificial Intelligence “Mihai Drăgănescu”"
  },
+ "hf:racore": {
+  "fullname": "Racore"
+ },
  "hf:radixark": {
   "fullname": "RadixArk"
  },
@@ -3601,6 +3624,7 @@
  "hf:rozabel": null,
  "hf:rpgforgeai": null,
  "hf:rshoemake": null,
+ "hf:rubenfb23": null,
  "hf:rudrakshrakeshzodage": null,
  "hf:runforever": null,
  "hf:ruoqu": null,
@@ -3687,6 +3711,7 @@
  "hf:shashankholla3": null,
  "hf:shields": null,
  "hf:shinmegamiboson": null,
+ "hf:shiro836": null,
  "hf:shoutmon": null,
  "hf:showlab": {
   "fullname": "Show Lab"
@@ -4084,6 +4109,11 @@
   "lng": 126.9254,
   "label": "홍익대학교 서울캠퍼스"
  },
+ "hubei university of technology": {
+  "lat": 30.4869,
+  "lng": 114.3079,
+  "label": "湖工大"
+ },
  "human language & accessibility technologies (hulat) group - universidad carlos iii de madrid": null,
  "humboldt-universität zu berlin": {
   "lat": 52.5183,
@@ -4176,6 +4206,11 @@
   "lat": 41.7231,
   "lng": -0.8115,
   "label": "Instituto Pirenaico de Ecología"
+ },
+ "instituto tecnológico de aragón": {
+  "lat": 41.6819,
+  "lng": -0.8855,
+  "label": "Instituto Tecnológico de Aragón"
  },
  "instituto universitario de investigación en lingüística aplicada, universidad de cádiz": null,
  "international institute of information technology bangalore": {
@@ -4417,6 +4452,7 @@
   "lng": 128.6109,
   "label": "경북대학교"
  },
+ "l3ia laboratory, faculty of sciences dhar el mahraz, sidi mohamed ben abdellah university": null,
  "laboratori de botànica – unitat associada csic. facultat de farmàcia i ciències de l'alimentació. institut de recerca de la biodiversitat. universitat de barcelona. av. joan xxiii, 27-31. 08028 barcelona, catalonia": null,
  "laboratory of engineering and applied technology (lita), faculty of sciences and technology of béni mellal (fstbm), sultan moulay slimane university (usms), béni mellal, morocco.": null,
  "labège, occitanie, france": {
@@ -4609,6 +4645,11 @@
   "label": "Medellín"
  },
  "medical experimental center, jieyang people's hospital": null,
+ "mesa, az": {
+  "lat": 33.4155,
+  "lng": -111.7362,
+  "label": "Mesa"
+ },
  "metacognition institute": null,
  "miami": {
   "lat": 25.7742,
@@ -4726,6 +4767,11 @@
   "lat": 25.0248,
   "lng": 121.528,
   "label": "臺灣師範大學(浦城街)"
+ },
+ "national technical university of athens": {
+  "lat": 37.9878,
+  "lng": 23.7318,
+  "label": "Εθνικό Μετσόβιο Πολυτεχνείο"
  },
  "national university of singapore": {
   "lat": 1.296,
@@ -5075,6 +5121,7 @@
  "school of computer science and technology, beijing institute of technology, beijing, china": null,
  "school of computer science, university of birmingham, uk": null,
  "school of electronic and computer engineering, peking university, shenzhen, china": null,
+ "school of information technology, halmstad university, halmstad, sweden": null,
  "scientific supervisor:": null,
  "scripps research institute": {
   "lat": 32.8985,
@@ -5554,6 +5601,11 @@
   "lng": -2.4264,
   "label": "Universidad de La Rioja"
  },
+ "universidad de león": {
+  "lat": 21.0977,
+  "lng": -101.657,
+  "label": "Universidad de León"
+ },
  "universidad de los andes": {
   "lat": 4.6014,
   "lng": -74.0649,
@@ -5647,6 +5699,11 @@
   "lat": -29.7105,
   "lng": -53.7168,
   "label": "Universidade Federal de Santa Maria (UFSM)"
+ },
+ "universidade federal do rio grande do norte": {
+  "lat": -5.8378,
+  "lng": -35.204,
+  "label": "UFRN - Campus Central"
  },
  "universitas muhammadiyah magelang": {
   "lat": -7.5226,
@@ -5886,6 +5943,11 @@
   "lat": 42.3172,
   "lng": -83.2319,
   "label": "University of Michigan-Dearborn"
+ },
+ "university of montenegro": {
+  "lat": 42.4431,
+  "lng": 19.2372,
+  "label": "Sportski i kulturni centar Univerziteta Crne Gore"
  },
  "university of mosul": {
   "lat": 36.3836,
@@ -6805,6 +6867,7 @@
  "wdn:quants by featherless ai": null,
  "wdn:quran lab": null,
  "wdn:qwen": null,
+ "wdn:racore": null,
  "wdn:radixark": null,
  "wdn:rafiki ai by paneotech": null,
  "wdn:ramos ramos": null,
