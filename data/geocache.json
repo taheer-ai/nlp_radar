@@ -215,6 +215,7 @@
   "lng": -76.6108,
   "label": "Baltimore"
  },
+ "balıkesir university, altınoluk vocational school, computer programming program, türkiye": null,
  "bandung institute of technology": {
   "lat": -6.8904,
   "lng": 107.6103,
@@ -433,6 +434,11 @@
   "lng": -107.9917,
   "label": "Canada"
  },
+ "capital university of science and technology": {
+  "lat": 33.5451,
+  "lng": 73.1858,
+  "label": "Capital University of Science and Technology"
+ },
  "cares lab, franklin & marshall college": null,
  "carnegie mellon university qatar": {
   "lat": 25.3159,
@@ -517,6 +523,11 @@
   "lat": 35.1769,
   "lng": 126.9069,
   "label": "전남대학교"
+ },
+ "city university of hong kong": {
+  "lat": 22.34,
+  "lng": 114.1697,
+  "label": "香港城市大學 City University of Hong Kong"
  },
  "clemson university": {
   "lat": 34.6687,
@@ -1065,6 +1076,10 @@
   "location": null,
   "name": "codewithnitish01"
  },
+ "gh:coremraz": {
+  "location": "Russia, Krasnodar",
+  "name": "COREMRAZ"
+ },
  "gh:coresyncapp": {
   "location": null,
   "name": "coresyncapp"
@@ -1164,6 +1179,10 @@
  "gh:erkamyaman": {
   "location": "Istanbul 🇹🇷",
   "name": "erKam"
+ },
+ "gh:evilenor": {
+  "location": null,
+  "name": "evilenor"
  },
  "gh:fahim-ling": {
   "location": null,
@@ -1657,6 +1676,10 @@
  "gh:saos-3624": {
   "location": null,
   "name": "saos-3624"
+ },
+ "gh:satyakwok": {
+  "location": "🇮🇩",
+  "name": "Satya Kwik Pianto"
  },
  "gh:second-dawn-lab": {
   "location": null,
@@ -2197,6 +2220,7 @@
  "hf:agentlans": null,
  "hf:agharib": null,
  "hf:ahcenr": null,
+ "hf:ahmedesso": null,
  "hf:ahsanmandhar": null,
  "hf:ai-sage": {
   "fullname": "ai-sage"
@@ -2225,6 +2249,7 @@
  "hf:akoksal": null,
  "hf:akpsahan": null,
  "hf:akynovaaigul": null,
+ "hf:alberto-jant": null,
  "hf:alegiuliano": null,
  "hf:alejandro-rodriguez": null,
  "hf:alekringtonnn-ai": null,
@@ -2241,6 +2266,7 @@
  "hf:algerian-nlp": {
   "fullname": "Algerian NLP Collective"
  },
+ "hf:ali-quanto": null,
  "hf:aliabdo": null,
  "hf:aliados": null,
  "hf:alielmrh": null,
@@ -2488,6 +2514,7 @@
  "hf:cfahlgren1": null,
  "hf:chaimaehde": null,
  "hf:chaimandala": null,
+ "hf:champikch": null,
  "hf:chandocchi": null,
  "hf:chao0524": null,
  "hf:chaouikhalil": null,
@@ -2559,12 +2586,16 @@
  },
  "hf:cpral": null,
  "hf:crazydipole": null,
+ "hf:cremefriache": null,
  "hf:cristianrojaas": null,
  "hf:crossroderick": null,
  "hf:csaeai": null,
  "hf:cstr": null,
  "hf:csukuangfj": null,
  "hf:cutting3dg3": null,
+ "hf:cyankiwi": {
+  "fullname": "cyankiwi"
+ },
  "hf:cyberplayground-bench": {
   "fullname": "CyberPlayground"
  },
@@ -2619,6 +2650,7 @@
   "fullname": "Diction Labs"
  },
  "hf:difyousrakh": null,
+ "hf:digarcia33": null,
  "hf:digitaluz": {
   "fullname": "The Ministry of Digital Technologies of the Republic of Uzbekistan"
  },
@@ -2634,6 +2666,7 @@
   "fullname": "Doxi AI"
  },
  "hf:draconiticlabs": null,
+ "hf:drakulavich": null,
  "hf:dranxx": null,
  "hf:dreambeltech": {
   "fullname": "Dreambel Tech"
@@ -2650,6 +2683,7 @@
  "hf:edge0": {
   "fullname": "Edge0"
  },
+ "hf:eduardgm": null,
  "hf:edvv1n": null,
  "hf:egekocabas": null,
  "hf:ego-ai": {
@@ -2747,6 +2781,7 @@
  "hf:fpuentes": null,
  "hf:francesca9805": null,
  "hf:franciscobdl": null,
+ "hf:franjandreo": null,
  "hf:frankmorales2020": null,
  "hf:french-datasets": {
   "fullname": "french-datasets"
@@ -2787,6 +2822,7 @@
  "hf:giannisspanos13": null,
  "hf:giantdev": null,
  "hf:gilbert2324": null,
+ "hf:gitcommit90": null,
  "hf:glif-loradex-trainer": {
   "fullname": "Glif Loradex Trainer"
  },
@@ -2885,6 +2921,7 @@
  "hf:hscr": {
   "fullname": "The High Satanic Church"
  },
+ "hf:hsilvosa": null,
  "hf:hthuatong": null,
  "hf:hublabs": {
   "fullname": "Hub"
@@ -2966,6 +3003,7 @@
  "hf:itspeet": null,
  "hf:iukocha": null,
  "hf:iv-ayman": null,
+ "hf:izahat2": null,
  "hf:jackluoluo": null,
  "hf:jackrong": null,
  "hf:jackyb1234": null,
@@ -2978,6 +3016,7 @@
  "hf:jamshoot": null,
  "hf:janavivekariya": null,
  "hf:javierbits": null,
+ "hf:javixy": null,
  "hf:jbmkmbrlb": null,
  "hf:jekunz": null,
  "hf:jeremy939494": null,
@@ -3026,6 +3065,9 @@
  "hf:kefranabg": null,
  "hf:keremtt": null,
  "hf:kernelco": null,
+ "hf:keti-nlp": {
+  "fullname": "Korea Electronics Technology Institute NLP"
+ },
  "hf:kevinbalistreri": null,
  "hf:kevinhermawan": null,
  "hf:key0303": null,
@@ -3127,6 +3169,9 @@
   "fullname": "Lmaana"
  },
  "hf:lmoore78": null,
+ "hf:lmsys": {
+  "fullname": "Large Model Systems Organization"
+ },
  "hf:loa-press": null,
  "hf:lodrick-the-lafted": null,
  "hf:lopatnov": null,
@@ -3156,6 +3201,7 @@
  "hf:m3hrdadfi": null,
  "hf:ma321as": null,
  "hf:maanka2": null,
+ "hf:maarcoscuesta18": null,
  "hf:mabus46": null,
  "hf:macepic": {
   "fullname": "MacEpic"
@@ -3197,6 +3243,7 @@
  "hf:maurienne-ai": {
   "fullname": "maurienne.ai"
  },
+ "hf:maurovidal": null,
  "hf:maximilian228": null,
  "hf:maxwell-model": {
   "fullname": "maxwell-model"
@@ -3301,6 +3348,7 @@
  "hf:mozilla": {
   "fullname": "mozilla"
  },
+ "hf:mpgek": null,
  "hf:mpoli": null,
  "hf:mradermacher": null,
  "hf:mrsirg97-rgb": null,
@@ -3492,6 +3540,9 @@
  "hf:perplexity-ai": {
   "fullname": "Perplexity"
  },
+ "hf:pharosaifactory": {
+  "fullname": "Pharos AI Factory project"
+ },
  "hf:phase-technologies": null,
  "hf:phoonnx": {
   "fullname": "Phoonnx"
@@ -3568,6 +3619,7 @@
  },
  "hf:rail70": null,
  "hf:rainkeyapp": null,
+ "hf:ramonparada": null,
  "hf:ramos-ramos": {
   "fullname": "Ramos-Ramos"
  },
@@ -3691,6 +3743,7 @@
  "hf:sealresearch": {
   "fullname": "Seal Research"
  },
+ "hf:seanlab007": null,
  "hf:seerray-lab": {
   "fullname": "SeerRay-Lab"
  },
@@ -3808,6 +3861,8 @@
  "hf:syzygyresearch": {
   "fullname": "Syzygy AI"
  },
+ "hf:t-paroni": null,
+ "hf:tabahi": null,
  "hf:talzoomanzoo": null,
  "hf:tamarillo": {
   "fullname": "Tamarillo Labs"
@@ -3974,6 +4029,9 @@
  "hf:vinyeh": null,
  "hf:vip4ul4": null,
  "hf:vittoriosotgiu": null,
+ "hf:vllm-sr": {
+  "fullname": "Semantic Router Labs"
+ },
  "hf:vnahata": null,
  "hf:voiceforever": {
   "fullname": "VoiceForever.org"
@@ -4051,6 +4109,9 @@
  "hf:yama01tgt665": null,
  "hf:yaracostas": null,
  "hf:yasser2005": null,
+ "hf:yimu-vidgen": {
+  "fullname": "YiMu"
+ },
  "hf:yipyany": null,
  "hf:yosef0h4": null,
  "hf:younicorn": null,
@@ -4213,6 +4274,7 @@
   "label": "Instituto Tecnológico de Aragón"
  },
  "instituto universitario de investigación en lingüística aplicada, universidad de cádiz": null,
+ "international campus, zhejiang university": null,
  "international institute of information technology bangalore": {
   "lat": 12.8448,
   "lng": 77.6632,
@@ -4233,6 +4295,7 @@
   "lng": 73.0266,
   "label": "بین الاقوامی اسلامی یونیورسٹی"
  },
+ "investigador independiente": null,
  "ionian university": {
   "lat": 37.7659,
   "lng": 20.9028,
@@ -4828,6 +4891,11 @@
   "lng": 116.2021,
   "label": "北方工业大学"
  },
+ "nova information management school": {
+  "lat": 38.7323,
+  "lng": -9.16,
+  "label": "NOVA Information Management School"
+ },
  "nzilbb": null,
  "nürnberg": {
   "lat": 49.4539,
@@ -5049,6 +5117,11 @@
   "lat": 51.4442,
   "lng": 7.261,
   "label": "Ruhr-Universität Bochum"
+ },
+ "russia, krasnodar": {
+  "lat": 45.0352,
+  "lng": 38.9772,
+  "label": "Krasnodar"
  },
  "rwth aachen university": {
   "lat": 50.7792,
@@ -5632,6 +5705,11 @@
   "label": "Universidad del Norte"
  },
  "universidad del pais vasco/euskal herriko unibertsitatea": null,
+ "universidad industrial de santander": {
+  "lat": 7.1409,
+  "lng": -73.1199,
+  "label": "Universidad Industrial de Santander"
+ },
  "universidad nacional de educación a distancia": {
   "lat": 19.4291,
   "lng": -99.1581,
@@ -5695,6 +5773,11 @@
   "label": "Universidade Federal de Pernambuco"
  },
  "universidade federal do ceará (ufc), campus de russas": null,
+ "universidade federal do espírito santo": {
+  "lat": -20.2772,
+  "lng": -40.3045,
+  "label": "Universidade Federal do Espírito Santo"
+ },
  "universidade federal do rio grande": {
   "lat": -29.7105,
   "lng": -53.7168,
@@ -5878,6 +5961,11 @@
   "lng": 25.0177,
   "label": "Helsingin yliopisto"
  },
+ "university of hradec králové": {
+  "lat": 50.1989,
+  "lng": 15.8278,
+  "label": "40 - Výukové centrum LF UK"
+ },
  "university of iceland": {
   "lat": 64.1402,
   "lng": -21.954,
@@ -5933,6 +6021,11 @@
   "lat": 38.9785,
   "lng": -76.9283,
   "label": "College Park–University of Maryland"
+ },
+ "university of massachusetts amherst": {
+  "lat": 42.3893,
+  "lng": -72.5284,
+  "label": "University of Massachusetts Amherst"
  },
  "university of michigan": {
   "lat": 42.2942,
@@ -6054,6 +6147,11 @@
   "lat": 55.8619,
   "lng": -4.242,
   "label": "University of Strathclyde"
+ },
+ "university of stuttgart": {
+  "lat": 48.7134,
+  "lng": 9.2121,
+  "label": "Universität Hohenheim"
  },
  "university of sulaimani": {
   "lat": 35.5781,
@@ -6616,6 +6714,7 @@
   "region": "États-Unis",
   "geo_source": "Wikidata · Conway"
  },
+ "wdn:cyankiwi": null,
  "wdn:cyberplayground": null,
  "wdn:dagroup pku": null,
  "wdn:darija audio dataset": null,
@@ -6715,6 +6814,7 @@
  "wdn:keyai": null,
  "wdn:kindling ai": null,
  "wdn:kjarni ai": null,
+ "wdn:korea electronics technology institute nlp": null,
  "wdn:kormo vl": null,
  "wdn:krafton": null,
  "wdn:krynexlabs": null,
@@ -6722,6 +6822,7 @@
  "wdn:laion ev": null,
  "wdn:langtech machine translation": null,
  "wdn:language technologies laboratory barcelona supercomputing center": null,
+ "wdn:large model systems organization": null,
  "wdn:latamgpt": null,
  "wdn:lazylabo": null,
  "wdn:legox": null,
@@ -6846,6 +6947,7 @@
  "wdn:pauhu ai": null,
  "wdn:pentesterflow": null,
  "wdn:perplexity": null,
+ "wdn:pharos ai factory project": null,
  "wdn:phoonnx": null,
  "wdn:pipit": null,
  "wdn:platzi community": null,
@@ -6912,6 +7014,7 @@
  "wdn:scenario": null,
  "wdn:seal research": null,
  "wdn:seerray lab": null,
+ "wdn:semantic router labs": null,
  "wdn:sensenova": null,
  "wdn:show lab": null,
  "wdn:shunya labs": null,
@@ -7016,6 +7119,7 @@
  "wdn:xiaomi mimo": null,
  "wdn:xingchen agi": null,
  "wdn:xylolabs inc": null,
+ "wdn:yimu": null,
  "wdn:z ai": null,
  "wdn:zarnite": null,
  "wdn:zubr ai community developer": null,
@@ -7112,5 +7216,6 @@
   "lat": 39.9011,
   "lng": 116.421,
   "label": "北京"
- }
+ },
+ "🇮🇩": null
 }
