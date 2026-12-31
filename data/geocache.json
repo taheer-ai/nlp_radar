@@ -284,6 +284,11 @@
   "lng": 116.4772,
   "label": "北京工业大学"
  },
+ "belgrade 🇷🇸": {
+  "lat": 44.8153,
+  "lng": 20.4457,
+  "label": "Belgrade"
+ },
  "bellinzona": {
   "lat": 46.1921,
   "lng": 9.0206,
@@ -567,6 +572,7 @@
   "lng": -3.6874,
   "label": "Consejo Superior de Investigaciones Científicas"
  },
+ "constantine the philosopher university in nitra": null,
  "country:au": {
   "lat": -24.7761,
   "lng": 134.755,
@@ -888,6 +894,10 @@
   "lng": 10.4478,
   "label": "Allemagne"
  },
+ "gh:2252scyii": {
+  "location": null,
+  "name": "cyii"
+ },
  "gh:51bodila": {
   "location": null,
   "name": "bodila"
@@ -1043,6 +1053,10 @@
  "gh:cattmonkey": {
   "location": null,
   "name": "cattmonkey"
+ },
+ "gh:cayde-6": {
+  "location": "Belgrade 🇷🇸",
+  "name": "Maxim Egorov"
  },
  "gh:ccch1mneyyy": {
   "location": null,
@@ -1329,6 +1343,10 @@
   "location": "Hangzhou, China",
   "name": "jakevin"
  },
+ "gh:jamekriss": {
+  "location": null,
+  "name": "jamekriss"
+ },
  "gh:jmanico": {
   "location": null,
   "name": "Jim Manico"
@@ -1413,6 +1431,10 @@
   "location": "Vancouver",
   "name": "Larry Wang"
  },
+ "gh:liangmianya": {
+  "location": "成都",
+  "name": "liangmianya"
+ },
  "gh:liebridunin1973": {
   "location": null,
   "name": "liebridunin1973"
@@ -1444,6 +1466,10 @@
  "gh:magao3": {
   "location": "Brussels",
   "name": "magao3"
+ },
+ "gh:mahimairaja": {
+  "location": "Waterloo 🇨🇦",
+  "name": "Mahimai Raja J"
  },
  "gh:manav12jain": {
   "location": null,
@@ -1933,6 +1959,10 @@
   "location": null,
   "name": "weightcashiercupola"
  },
+ "gh:wellmade-play": {
+  "location": null,
+  "name": "wellmadeplay"
+ },
  "gh:wici-ai": {
   "location": "United States of America",
   "name": "WiCi Technologies"
@@ -2182,6 +2212,7 @@
  "hf:aavola": {
   "fullname": "Aavola"
  },
+ "hf:aballano": null,
  "hf:abdelhaqueidali": null,
  "hf:abdelrhmanx2": null,
  "hf:abdullah-khaled": null,
@@ -2219,7 +2250,9 @@
  },
  "hf:agentlans": null,
  "hf:agharib": null,
+ "hf:agreen49": null,
  "hf:ahcenr": null,
+ "hf:ahmedessammohamed": null,
  "hf:ahmedesso": null,
  "hf:ahsanmandhar": null,
  "hf:ai-sage": {
@@ -2271,6 +2304,7 @@
  "hf:aliados": null,
  "hf:alielmrh": null,
  "hf:alisky71": null,
+ "hf:alissonerdx": null,
  "hf:alkove-ai": {
   "fullname": "Alkove"
  },
@@ -2303,8 +2337,10 @@
  "hf:amazon-fmr": {
   "fullname": "FMR at Amazon"
  },
+ "hf:amesianx": null,
  "hf:amine-khelif": null,
  "hf:amine0110": null,
+ "hf:aminovic06": null,
  "hf:amitness": null,
  "hf:amphionlive": {
   "fullname": "AmphionLive"
@@ -2668,6 +2704,9 @@
  "hf:draconiticlabs": null,
  "hf:drakulavich": null,
  "hf:dranxx": null,
+ "hf:drawthingsai": {
+  "fullname": "Draw Things"
+ },
  "hf:dreambeltech": {
   "fullname": "Dreambel Tech"
  },
@@ -2676,6 +2715,7 @@
  "hf:dsa1": null,
  "hf:dsffgfg456": null,
  "hf:ducha2": null,
+ "hf:durfen": null,
  "hf:dvlcry": null,
  "hf:dyfcalid": null,
  "hf:eas00000n": null,
@@ -2757,6 +2797,7 @@
  },
  "hf:ferminjmg": null,
  "hf:fermionresearch": null,
+ "hf:ferpb": null,
  "hf:fihria": null,
  "hf:fineenvs": {
   "fullname": "FineEnvs"
@@ -2765,6 +2806,7 @@
  "hf:fishaudio": {
   "fullname": "Fish Audio"
  },
+ "hf:fj-blanco": null,
  "hf:fka": null,
  "hf:florianvoss": null,
  "hf:fluidvoice-labs": {
@@ -2836,6 +2878,7 @@
   "fullname": "Google"
  },
  "hf:gotoai-inc": null,
+ "hf:greg3001": null,
  "hf:greghavens": null,
  "hf:grogros": null,
  "hf:gsms-b": null,
@@ -2879,6 +2922,7 @@
   "fullname": "HBB Community"
  },
  "hf:hbouqssi": null,
+ "hf:helgirelu": null,
  "hf:helmcode": {
   "fullname": "Helmcode S.L"
  },
@@ -3053,6 +3097,7 @@
  "hf:ju-esperantisto": null,
  "hf:julienp79": null,
  "hf:justmeeandy": null,
+ "hf:kabesaml": null,
  "hf:kaitemoreau": null,
  "hf:kantahayashiai": null,
  "hf:kantesti": null,
@@ -3351,6 +3396,7 @@
  "hf:mpgek": null,
  "hf:mpoli": null,
  "hf:mradermacher": null,
+ "hf:mrfakename": null,
  "hf:mrsirg97-rgb": null,
  "hf:mrsoundmind": null,
  "hf:mscoffeebeans": null,
@@ -3385,6 +3431,7 @@
  "hf:nbkps": null,
  "hf:neginb": null,
  "hf:nemya9066": null,
+ "hf:neorichi": null,
  "hf:nesoai-dev-org": {
   "fullname": "nesoai-dev-org"
  },
@@ -3468,6 +3515,9 @@
  "hf:openflowlm": {
   "fullname": "OpenFlowLM"
  },
+ "hf:openislamicrepo": {
+  "fullname": "Open Islamic Repo"
+ },
  "hf:openmoss-team": {
   "fullname": "OpenMOSS"
  },
@@ -3512,6 +3562,7 @@
  "hf:oxmo88": null,
  "hf:oyildirim": null,
  "hf:ozzygt": null,
+ "hf:pablosc528": null,
  "hf:padas-lab": {
   "fullname": "Chair of Data Science, University of Passau"
  },
@@ -3854,6 +3905,9 @@
  "hf:swunicorn": null,
  "hf:sylvainsouche": null,
  "hf:syncster-data": null,
+ "hf:syntera-research": {
+  "fullname": "Syntera AI"
+ },
  "hf:synthetic0x": null,
  "hf:syntriq": {
   "fullname": "Syntriq"
@@ -4275,6 +4329,11 @@
  },
  "instituto universitario de investigación en lingüística aplicada, universidad de cádiz": null,
  "international campus, zhejiang university": null,
+ "international institute for applied systems analysis, laxenburg, laxenburg, austria": {
+  "lat": 48.0683,
+  "lng": 16.3582,
+  "label": "IIASA"
+ },
  "international institute of information technology bangalore": {
   "lat": 12.8448,
   "lng": 77.6632,
@@ -4334,6 +4393,7 @@
   "label": "Университет ИТМО"
  },
  "ivan kozhedub kharkiv national air force university": null,
+ "ivano-frankivsk national technical university of oil and gas": null,
  "izmir bakircay university": {
   "lat": 38.5811,
   "lng": 26.9634,
@@ -4683,6 +4743,11 @@
   "lat": 31.0408,
   "lng": 31.3581,
   "label": "جامعة المنصورة"
+ },
+ "massachusetts institute of technology": {
+  "lat": 42.3583,
+  "lng": -71.0966,
+  "label": "Massachusetts Institute of Technology"
  },
  "master student of faculty of foreign philology,  university of applied and social science": null,
  "master student, school of postgraduate studies,linguistik (s2),  universitas pendidikan indonesia": null,
@@ -5330,6 +5395,7 @@
   "lng": 80.045,
   "label": "SRM Institute of Science and Technology"
  },
+ "srm institute of science and technology, kattankulathur, tamil nadu, india": null,
  "srødingr aps": null,
  "st petersburg university": {
   "lat": 59.9407,
@@ -5689,6 +5755,11 @@
   "lng": -5.875,
   "label": "Universidad de Oviedo"
  },
+ "universidad de salamanca": {
+  "lat": 20.8012,
+  "lng": -102.7661,
+  "label": "Universidad de Salamanca"
+ },
  "universidad de sevilla": {
   "lat": 6.2694,
   "lng": -75.5658,
@@ -5709,6 +5780,11 @@
   "lat": 7.1409,
   "lng": -73.1199,
   "label": "Universidad Industrial de Santander"
+ },
+ "universidad internacional de la rioja": {
+  "lat": 42.4622,
+  "lng": -2.4242,
+  "label": "UNIR - Universidad Internacional de La Rioja"
  },
  "universidad nacional de educación a distancia": {
   "lat": 19.4291,
@@ -5812,6 +5888,11 @@
   "lat": -8.1189,
   "lng": 115.0884,
   "label": "Universitas Pendidikan Ganesha"
+ },
+ "universitat de miguel hernández d'elx": {
+  "lat": 38.277,
+  "lng": -0.6899,
+  "label": "Universitat Miguel Hernández d'Elx (UMH)"
  },
  "universitat de valència": {
   "lat": 39.4605,
@@ -6336,6 +6417,11 @@
   "lng": 17.6387,
   "label": "Uppsala"
  },
+ "urgench state university": {
+  "lat": 41.5563,
+  "lng": 60.6066,
+  "label": "Abu Rayhon Beruniy nomidagi Urganch davlat universiteti"
+ },
  "ut southwestern medical center": null,
  "utrecht university": {
   "lat": 52.0942,
@@ -6437,10 +6523,20 @@
   "lng": 21.0074,
   "label": "Politechnika Warszawska"
  },
+ "waseda university": {
+  "lat": 35.7092,
+  "lng": 139.7197,
+  "label": "Université Waseda"
+ },
  "washington university in st. louis": {
   "lat": 38.6472,
   "lng": -90.3084,
   "label": "Université Washington de Saint-Louis"
+ },
+ "waterloo 🇨🇦": {
+  "lat": 42.4983,
+  "lng": -92.3329,
+  "label": "Waterloo"
  },
  "wd:ai-ling.publia.org": null,
  "wd:arbeitnow.ch": null,
@@ -6732,6 +6828,7 @@
  "wdn:dendrite holdings": null,
  "wdn:diction labs": null,
  "wdn:doxi ai": null,
+ "wdn:draw things": null,
  "wdn:dreambel tech": null,
  "wdn:edge0": null,
  "wdn:ego": null,
@@ -6921,6 +7018,7 @@
  "wdn:olaverse lab": null,
  "wdn:onemira": null,
  "wdn:onnx community": null,
+ "wdn:open islamic repo": null,
  "wdn:openai": {
   "lat": 37.775,
   "lng": -122.4194,
@@ -7042,6 +7140,7 @@
  "wdn:surogate": null,
  "wdn:swe at scale": null,
  "wdn:swinliq ai": null,
+ "wdn:syntera ai": null,
  "wdn:syntriq": null,
  "wdn:syzygy ai": null,
  "wdn:t bi tak bi lgem": null,
@@ -7216,6 +7315,11 @@
   "lat": 39.9011,
   "lng": 116.421,
   "label": "北京"
+ },
+ "成都": {
+  "lat": 30.7001,
+  "lng": 104.0708,
+  "label": "成都"
  },
  "🇮🇩": null
 }
