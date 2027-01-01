@@ -555,6 +555,7 @@
  "college of civil aviation, nanjing university of aeronautics and astronautics": null,
  "college of computer engineering, university of technology-iraq, baghdad, iraq": null,
  "college of computer science & information systems, pacific states university, los angeles, ca, usa": null,
+ "college of computer science and electronic engineering, hunan university, changsha, china": null,
  "college of media and communication, texas tech university": null,
  "college of medicine, university of kerbala, kerbala, iraq": null,
  "compiègne": {
@@ -748,6 +749,7 @@
  "department of networks and cybersecurity, faculty of information technology, al-ahliyya amman university, amman 19111, jordan": null,
  "department of neurosurgery, china-japan friendship hospital (institute of clinical medical sciences), chinese academy of medical sciences & peking union medical college, beijing 100029, china": null,
  "department of orthopedics, xuzhou central hospital, affiliated hospital of southeast university, xuzhou, jiangsu 221000, china; xuzhou medical university clinical college, xuzhou, jiangsu 221000, china": null,
+ "department of pharmacognosy, faculty of pharmacy, süleyman demirel university, isparta, türkiye": null,
  "department of plant sciences, university of cambridge, uk": null,
  "department of radiological sciences, gunma prefectural college of health sciences, maebashi, japan": null,
  "department of respiratory physiopathology, medical university of białystok, poland": null,
@@ -1547,6 +1549,10 @@
   "location": null,
   "name": "Nexting"
  },
+ "gh:ninehills": {
+  "location": "Tianjin, China",
+  "name": "Tao Yang"
+ },
  "gh:notasuperhero": {
   "location": null,
   "name": "Arvind Arya"
@@ -2250,6 +2256,7 @@
  },
  "hf:agentlans": null,
  "hf:agharib": null,
+ "hf:agnes-ai": null,
  "hf:agreen49": null,
  "hf:ahcenr": null,
  "hf:ahmedessammohamed": null,
@@ -2286,6 +2293,7 @@
  "hf:alegiuliano": null,
  "hf:alejandro-rodriguez": null,
  "hf:alekringtonnn-ai": null,
+ "hf:alekshandru": null,
  "hf:aleph-alpha": {
   "fullname": "Aleph Alpha"
  },
@@ -2508,6 +2516,9 @@
   "fullname": "bot.dev"
  },
  "hf:boubet": null,
+ "hf:boxock": {
+  "fullname": "Boxock"
+ },
  "hf:braiv": {
   "fullname": "Braiv"
  },
@@ -2527,6 +2538,9 @@
  "hf:builderhelm": {
   "fullname": "BuilderHelm  AI"
  },
+ "hf:bytedance": {
+  "fullname": "ByteDance"
+ },
  "hf:cabry09": null,
  "hf:cactus-compute": {
   "fullname": "Cactus Compute, Inc."
@@ -2535,6 +2549,7 @@
  "hf:cais": {
   "fullname": "Center for AI Safety"
  },
+ "hf:calvoseko": null,
  "hf:caoyuji": null,
  "hf:captaainal": null,
  "hf:cartik": null,
@@ -2712,6 +2727,7 @@
  },
  "hf:drishtisharma": null,
  "hf:drko999": null,
+ "hf:dronefreak": null,
  "hf:dsa1": null,
  "hf:dsffgfg456": null,
  "hf:ducha2": null,
@@ -2742,6 +2758,7 @@
  "hf:elissatag": null,
  "hf:elmehdismili": null,
  "hf:elohimdavid": null,
+ "hf:emee-ai": null,
  "hf:emerald7664": null,
  "hf:emergic": null,
  "hf:emillykkegrann": null,
@@ -2969,6 +2986,9 @@
  "hf:hthuatong": null,
  "hf:hublabs": {
   "fullname": "Hub"
+ },
+ "hf:hugging-apps": {
+  "fullname": "Hugging Apps"
  },
  "hf:huggingfacecode": {
   "fullname": "Hugging Face Code Research"
@@ -3332,6 +3352,7 @@
  "hf:mijuanlo": null,
  "hf:mikwiseman": null,
  "hf:mimech011": null,
+ "hf:mindcraft": null,
  "hf:minddex": {
   "fullname": "MindDex"
  },
@@ -3619,6 +3640,7 @@
  "hf:pleias": {
   "fullname": "PleIAs"
  },
+ "hf:ploliver": null,
  "hf:plutonupv": null,
  "hf:polyai": {
   "fullname": "PolyAI"
@@ -3644,6 +3666,9 @@
  },
  "hf:prunaai": {
   "fullname": "Pruna AI"
+ },
+ "hf:public-bytes": {
+  "fullname": "Public Bytes"
  },
  "hf:pyannote": {
   "fullname": "pyannote"
@@ -3703,6 +3728,7 @@
  "hf:rhasspy": {
   "fullname": "Rhasspy"
  },
+ "hf:rherale": null,
  "hf:rhizomeresearch": {
   "fullname": "Rhizome Labs"
  },
@@ -3712,6 +3738,9 @@
  },
  "hf:rigau": null,
  "hf:rish-madan": null,
+ "hf:riverai-org": {
+  "fullname": "River AI"
+ },
  "hf:rleshi": null,
  "hf:robcera": null,
  "hf:robertbschuette": null,
@@ -3734,6 +3763,7 @@
  "hf:ruudvelo": null,
  "hf:ruzruzz": null,
  "hf:ryusei-46": null,
+ "hf:s0true": null,
  "hf:s1nju": null,
  "hf:s7d11": null,
  "hf:sabicap": {
@@ -3825,6 +3855,7 @@
   "fullname": "Shunya Labs"
  },
  "hf:shustov-te": null,
+ "hf:sicariussicariistuff": null,
  "hf:sigtunnel": null,
  "hf:silasdsc": null,
  "hf:simonleee": null,
@@ -3967,6 +3998,7 @@
   "fullname": "Thinking Machines Lab"
  },
  "hf:tiagozip": null,
+ "hf:tiendat88": null,
  "hf:tigeroats": null,
  "hf:tigregotico": {
   "fullname": "Tigre Gótico Lda"
@@ -4076,6 +4108,7 @@
   "fullname": "Vext"
  },
  "hf:vhke": null,
+ "hf:victorucd": null,
  "hf:videorebirthai": {
   "fullname": "Video Rebirth"
  },
@@ -4109,6 +4142,7 @@
  "hf:warttren": null,
  "hf:wasi-master": null,
  "hf:waterdropjack": null,
+ "hf:we-are-hallucinations": null,
  "hf:webai-official": {
   "fullname": "webAI"
  },
@@ -4316,6 +4350,7 @@
  "institute of geology and geophysics, chinese academy of sciences": null,
  "institute of humanities, sungkyunkwan university": null,
  "institute of software systems of the national academy of sciences of ukraine": null,
+ "instituto de ciencias de la computación (icc), universidad de buenos aires - conicet": null,
  "instituto federal de educação, ciência e tecnologia do ceará": null,
  "instituto pirenaico de ecología": {
   "lat": 41.7231,
@@ -4607,6 +4642,11 @@
   "label": "Leuvarde"
  },
  "leibniz institute for the german language": null,
+ "leiden university": {
+  "lat": 52.1686,
+  "lng": 4.4598,
+  "label": "Universiteit Leiden"
+ },
  "leipzig university": {
   "lat": 51.3274,
   "lng": 12.3909,
@@ -4829,6 +4869,11 @@
  },
  "mit critical data": null,
  "mohamed i university": null,
+ "mohammed v university": {
+  "lat": 34.0074,
+  "lng": -6.838,
+  "label": "Université Mohamed V Rabat"
+ },
  "mohammed v university in rabat": null,
  "mpes, direction générale déléguée à la science, centre national de la recherche scientifique (cnrs)": null,
  "msc artificial intelligence student, department of computer science, brunel university london, uk; kp26 research lab, london, uk": null,
@@ -5260,6 +5305,7 @@
  "school of computer science, university of birmingham, uk": null,
  "school of electronic and computer engineering, peking university, shenzhen, china": null,
  "school of information technology, halmstad university, halmstad, sweden": null,
+ "scienceone ai, beijing, china": null,
  "scientific supervisor:": null,
  "scripps research institute": {
   "lat": 32.8985,
@@ -5354,6 +5400,7 @@
   "lng": 21.4319,
   "label": "Skopje"
  },
+ "social science division and digital innovation research center, duke kunshan university": null,
  "somalia": {
   "lat": 7.263,
   "lng": 43.5361,
@@ -5493,6 +5540,7 @@
  "tashkent state university of law, department of foreign languages, associate professor (phd).": null,
  "teacher, department of english language,  the university of world economy and diplomacy,  tashkent, uzbekistan": null,
  "teacher, philology, turan international university, namangan, uzbekistan": null,
+ "technical university of liberec": null,
  "technical university of munich": {
   "lat": 48.2655,
   "lng": 11.6692,
@@ -5517,6 +5565,11 @@
   "lat": 32.1124,
   "lng": 34.805,
   "label": "אוניברסיטת תל אביב"
+ },
+ "telkom university": {
+  "lat": -6.9732,
+  "lng": 107.6309,
+  "label": "Telkom University"
  },
  "termez state university, uzbekistan": {
   "lat": 37.2397,
@@ -5561,6 +5614,11 @@
   "lat": 38.9969,
   "lng": 117.3063,
   "label": "天津大学（北洋园校区）"
+ },
+ "tianjin, china": {
+  "lat": 39.3033,
+  "lng": 117.4164,
+  "label": "Tianjin"
  },
  "tib - leibniz information centre for science and technology": null,
  "tilburg university": {
@@ -6444,6 +6502,7 @@
   "lng": 25.4549,
   "label": "Universitatea Valahia din Targoviste"
  },
+ "vali asr university of rafsanjan": null,
  "vancouver": {
   "lat": 49.2609,
   "lng": -123.114,
@@ -6750,6 +6809,7 @@
  },
  "wdn:blackboat internet gmbh": null,
  "wdn:bot dev": null,
+ "wdn:boxock": null,
  "wdn:braiv": null,
  "wdn:bretagne": {
   "lat": 47.5953,
@@ -6761,6 +6821,13 @@
  "wdn:bridging varieties": null,
  "wdn:broadening linguistic technologies lab blt lab": null,
  "wdn:builderhelm ai": null,
+ "wdn:bytedance": {
+  "lat": 39.904,
+  "lng": 116.4075,
+  "city": "Pékin",
+  "region": "République populaire de Chine",
+  "geo_source": "Wikidata · ByteDance"
+ },
  "wdn:cactus compute inc": null,
  "wdn:caveman": null,
  "wdn:celarvel": null,
@@ -6891,6 +6958,7 @@
  "wdn:hplt": null,
  "wdn:hrflow ai": null,
  "wdn:hub": null,
+ "wdn:hugging apps": null,
  "wdn:hugging face agent swarms research": null,
  "wdn:hugging face code research": null,
  "wdn:hugging face for audio": null,
@@ -7063,6 +7131,7 @@
  "wdn:projecte aina": null,
  "wdn:proxecto n s": null,
  "wdn:pruna ai": null,
+ "wdn:public bytes": null,
  "wdn:pyannote": null,
  "wdn:quants by featherless ai": null,
  "wdn:quran lab": null,
@@ -7086,6 +7155,7 @@
  "wdn:rhasspy": null,
  "wdn:rhizome labs": null,
  "wdn:rifai": null,
+ "wdn:river ai": null,
  "wdn:ropedia": null,
  "wdn:roundhouse": {
   "lat": 51.5432,
