@@ -30,6 +30,11 @@
   "lng": 54.3774,
   "label": "Abou Dabi"
  },
+ "academy of finance, hanoi, vietnam": {
+  "lat": 21.0759,
+  "lng": 105.7729,
+  "label": "Học viện Tài chính"
+ },
  "acting associate professor, department of \"theory and practice  of foreign languages\",  shahrisabz state pedagogical institute, doctor of philosophy (phd) in philology.": null,
  "acting associate professor, department of \"theory and practice of foreign languages\",  shahrisabz state pedagogical institute, doctor of philosophy (phd) in philology.": null,
  "addis ababa": {
@@ -904,6 +909,10 @@
   "location": null,
   "name": "bodila"
  },
+ "gh:7shdcd77cb-ship-it": {
+  "location": null,
+  "name": "7shdcd77cb-ship-it"
+ },
  "gh:aa1143": {
   "location": "shenzhen",
   "name": "纳米AI"
@@ -923,6 +932,10 @@
  "gh:acane0320": {
   "location": null,
   "name": "诗浓"
+ },
+ "gh:adramelech-labs": {
+  "location": null,
+  "name": "Adramelech Labs"
  },
  "gh:agentes-chat": {
   "location": null,
@@ -1301,6 +1314,10 @@
   "name": "hg552"
  },
  "gh:hitkeeen": null,
+ "gh:hksharma2004": {
+  "location": null,
+  "name": "Harsh"
+ },
  "gh:hkuds": {
   "location": "Hong Kong",
   "name": "✨Data Intelligence Lab@HKU✨"
@@ -1337,6 +1354,10 @@
   "location": "Hong Kong",
   "name": "Interactive & Active AI"
  },
+ "gh:itskabanov": {
+  "location": null,
+  "name": "Ivan Kabanov"
+ },
  "gh:jackson-cmd": {
   "location": null,
   "name": "Anonymous"
@@ -1349,6 +1370,10 @@
   "location": null,
   "name": "jamekriss"
  },
+ "gh:jjgs9527": {
+  "location": null,
+  "name": "剪辑高手9527"
+ },
  "gh:jmanico": {
   "location": null,
   "name": "Jim Manico"
@@ -1356,6 +1381,10 @@
  "gh:joedejesus": {
   "location": "Asturias, España",
   "name": "Joe De Jesus "
+ },
+ "gh:joeseesun": {
+  "location": null,
+  "name": "向阳乔木"
  },
  "gh:joker-x-dev": {
   "location": null,
@@ -2001,6 +2030,10 @@
   "location": null,
   "name": "XingChen-AGI"
  },
+ "gh:xzx34": {
+  "location": "Los Angeles",
+  "name": "Zixiang Xu"
+ },
  "gh:y3nk0": {
   "location": "Athens, Greece",
   "name": "Konstantinos Skianis"
@@ -2384,6 +2417,7 @@
  "hf:aqvaylis": null,
  "hf:arankays": null,
  "hf:arc4g": null,
+ "hf:arnoldalex": null,
  "hf:arrisx": null,
  "hf:arsilan": null,
  "hf:artemmmmmmmmmmmmmmmmmmm": null,
@@ -2446,6 +2480,7 @@
  "hf:azyan02": null,
  "hf:azyg0s": null,
  "hf:azygod": null,
+ "hf:babybirdprd": null,
  "hf:baddiamond": null,
  "hf:baidu": {
   "fullname": "BAIDU"
@@ -3022,6 +3057,7 @@
  },
  "hf:ifrz": null,
  "hf:ikatrik": null,
+ "hf:iker": null,
  "hf:ilias-brh": null,
  "hf:illitan": null,
  "hf:ilsvls": null,
@@ -3080,8 +3116,10 @@
  "hf:jamshoot": null,
  "hf:janavivekariya": null,
  "hf:javierbits": null,
+ "hf:javitoo02": null,
  "hf:javixy": null,
  "hf:jbmkmbrlb": null,
+ "hf:jcking1278": null,
  "hf:jekunz": null,
  "hf:jeremy939494": null,
  "hf:jgalego": null,
@@ -3290,6 +3328,7 @@
  },
  "hf:malvavisc0": null,
  "hf:manukmiber": null,
+ "hf:marc-1212": null,
  "hf:marcbrun": null,
  "hf:markov-ai": {
   "fullname": "Markov"
@@ -3340,6 +3379,7 @@
  "hf:metacreation": {
   "fullname": "Metacreation Lab"
  },
+ "hf:metalteca-tech": null,
  "hf:mhmdkb": null,
  "hf:michsethowusu": null,
  "hf:microguy1": null,
@@ -3468,6 +3508,7 @@
  "hf:nex-agi": {
   "fullname": "Nex AGI"
  },
+ "hf:nibjorg": null,
  "hf:nical21": null,
  "hf:nicolassuez": null,
  "hf:niconates": null,
@@ -3612,6 +3653,7 @@
  "hf:perplexity-ai": {
   "fullname": "Perplexity"
  },
+ "hf:pewdsiepie": null,
  "hf:pharosaifactory": {
   "fullname": "Pharos AI Factory project"
  },
@@ -3670,6 +3712,9 @@
  "hf:public-bytes": {
   "fullname": "Public Bytes"
  },
+ "hf:pwn-all": {
+  "fullname": "PWN-ALL Auditing, Reviewing & Testing Cyber Risks CO. L.L.C"
+ },
  "hf:pyannote": {
   "fullname": "pyannote"
  },
@@ -3684,6 +3729,7 @@
  "hf:racai": {
   "fullname": "Research Institute for Artificial Intelligence “Mihai Drăgănescu”"
  },
+ "hf:rachid31": null,
  "hf:racore": {
   "fullname": "Racore"
  },
@@ -3699,6 +3745,7 @@
  "hf:ramos-ramos": {
   "fullname": "Ramos-Ramos"
  },
+ "hf:randomblock1": null,
  "hf:rapidata": {
   "fullname": "Rapidata"
  },
@@ -3804,6 +3851,9 @@
  "hf:sarankgm": null,
  "hf:sauers": null,
  "hf:savial": null,
+ "hf:saystroke": {
+  "fullname": "Saystroke"
+ },
  "hf:sboua061": null,
  "hf:sc117": null,
  "hf:scaleai": {
@@ -3935,6 +3985,7 @@
  },
  "hf:swunicorn": null,
  "hf:sylvainsouche": null,
+ "hf:synapsr": null,
  "hf:syncster-data": null,
  "hf:syntera-research": {
   "fullname": "Syntera AI"
@@ -3948,6 +3999,9 @@
  },
  "hf:t-paroni": null,
  "hf:tabahi": null,
+ "hf:talkxo": {
+  "fullname": "TalkXO"
+ },
  "hf:talzoomanzoo": null,
  "hf:tamarillo": {
   "fullname": "Tamarillo Labs"
@@ -4127,6 +4181,9 @@
   "fullname": "Voice For Purpose"
  },
  "hf:voiceunlimited": null,
+ "hf:voicewell": {
+  "fullname": "Voicewell"
+ },
  "hf:voidreaper2026": null,
  "hf:vongocanhthi": null,
  "hf:vonjack": null,
@@ -4202,6 +4259,7 @@
  },
  "hf:yipyany": null,
  "hf:yosef0h4": null,
+ "hf:you25ssef": null,
  "hf:younicorn": null,
  "hf:youssef-mahesh": null,
  "hf:youssofal": null,
@@ -4277,6 +4335,7 @@
   "lng": -2.008,
   "label": "Ikerbasque"
  },
+ "imam mohammad ibn saud islamic university": null,
  "imperial college london": {
   "lat": 51.499,
   "lng": -0.1756,
@@ -4302,6 +4361,11 @@
   "lat": 28.545,
   "lng": 77.1892,
   "label": "Institut indien de technologie de Delhi"
+ },
+ "indian institute of technology jodhpur": {
+  "lat": 26.4729,
+  "lng": 73.1143,
+  "label": "Indian Institute of Technology Jodhpur"
  },
  "indian institute of technology tirupati": {
   "lat": 13.7128,
@@ -4692,6 +4756,11 @@
   "lat": 51.5074,
   "lng": -0.1278,
   "label": "Grand Londres"
+ },
+ "los angeles": {
+  "lat": 34.0537,
+  "lng": -118.2428,
+  "label": "Los Angeles"
  },
  "loschmidt laboratories, department of experimental biology and recetox, faculty of science, masaryk university, 625 00 brno, czech republic": null,
  "lovely professional university": {
@@ -6083,6 +6152,11 @@
   "lng": 7.8373,
   "label": "Universitätsklinikum Freiburg"
  },
+ "university of fribourg": {
+  "lat": 46.7931,
+  "lng": 7.1571,
+  "label": "Department of Geosciences at the University of Fribourg"
+ },
  "university of genoa": {
   "lat": 44.4149,
   "lng": 8.9267,
@@ -6301,6 +6375,11 @@
   "lat": 32.8725,
   "lng": -117.202,
   "label": "Sydney Court"
+ },
+ "university of tennessee, knoxville": {
+  "lat": 35.9516,
+  "lng": -83.9309,
+  "label": "Université du Tennessee, Knoxville"
  },
  "university of texas at austin": {
   "lat": 30.2851,
@@ -7132,6 +7211,7 @@
  "wdn:proxecto n s": null,
  "wdn:pruna ai": null,
  "wdn:public bytes": null,
+ "wdn:pwn all auditing reviewing testing cyber risks co l l c": null,
  "wdn:pyannote": null,
  "wdn:quants by featherless ai": null,
  "wdn:quran lab": null,
@@ -7171,6 +7251,7 @@
  "wdn:sandflow": null,
  "wdn:sapiens sinteticos": null,
  "wdn:sapienza nlp sapienza university of rome": null,
+ "wdn:saystroke": null,
  "wdn:scale ai": {
   "lat": 37.775,
   "lng": -122.4194,
@@ -7214,6 +7295,7 @@
  "wdn:syntriq": null,
  "wdn:syzygy ai": null,
  "wdn:t bi tak bi lgem": null,
+ "wdn:talkxo": null,
  "wdn:tamarillo labs": null,
  "wdn:teamflaxia": null,
  "wdn:telegram messenger": null,
@@ -7278,6 +7360,7 @@
  "wdn:video rebirth": null,
  "wdn:voice for purpose": null,
  "wdn:voiceforever org": null,
+ "wdn:voicewell": null,
  "wdn:webai": null,
  "wdn:weight space labs": null,
  "wdn:whitzardagent": null,

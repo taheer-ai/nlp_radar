@@ -6,35 +6,699 @@
     <atom:link href="https://omnital.github.io/data/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Nouvelles ressources en traitement automatique des langues (arXiv, HAL, Hugging Face, GitHub, WikiCFP).</description>
     <language>fr</language>
-    <lastBuildDate>Fri, 01 Jan 2027 14:54:01 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 13:30:33 +0000</lastBuildDate>
     <item>
-      <title>[Paper] TARJMAN: An Algerian Dialect to Modern Standard Arabic Translation Corpus and Models</title>
-      <link>https://arxiv.org/abs/2612.50431</link>
-      <guid isPermaLink="false">arxiv:2612.50431</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>arxiv</category>
-      <description>Algerian Arabic (Darija) is widely spoken but has few parallel resources linking it to Modern Standard Arabic (MSA), which limits machine translation and access to formal content for its speakers. We present TARJMAN, a parallel corpus of…</description>
-    </item>
-    <item>
-      <title>[Paper] Measuring and Improving Linguistic Competence in Minority Languages: A Case Study for Basque</title>
-      <link>https://arxiv.org/abs/2612.50701</link>
-      <guid isPermaLink="false">arxiv:2612.50701</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>arxiv</category>
-      <description>The linguistic competence of LLMs can significantly affect minority-language communities like Basque. Unlike with major languages, frequent non-standard usage can contaminate training data and compromise standard methods for building…</description>
-    </item>
-    <item>
-      <title>[Model] TechnoBaptist/ZONOS3-Small</title>
-      <link>https://huggingface.co/TechnoBaptist/ZONOS3-Small</link>
-      <guid isPermaLink="false">hf:models:TechnoBaptist/ZONOS3-Small</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <title>[Model] voicewell/omniasr-llm-7b-v2-bfloat16</title>
+      <link>https://huggingface.co/voicewell/omniasr-llm-7b-v2-bfloat16</link>
+      <guid isPermaLink="false">hf:models:voicewell/omniasr-llm-7b-v2-bfloat16</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
       <category>huggingface</category>
       <description></description>
     </item>
     <item>
-      <title>[Model] Greg3001/minigolfo-llull-v6-s102</title>
-      <link>https://huggingface.co/Greg3001/minigolfo-llull-v6-s102</link>
-      <guid isPermaLink="false">hf:models:Greg3001/minigolfo-llull-v6-s102</guid>
+      <title>[Model] babybirdprd/ZONOS3-Small-NVFP4-Basalt</title>
+      <link>https://huggingface.co/babybirdprd/ZONOS3-Small-NVFP4-Basalt</link>
+      <guid isPermaLink="false">hf:models:babybirdprd/ZONOS3-Small-NVFP4-Basalt</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] voicewell/omniasr-ctc-7b-v2-bfloat16</title>
+      <link>https://huggingface.co/voicewell/omniasr-ctc-7b-v2-bfloat16</link>
+      <guid isPermaLink="false">hf:models:voicewell/omniasr-ctc-7b-v2-bfloat16</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] voicewell/omniasr-llm-3b-v2-bfloat16</title>
+      <link>https://huggingface.co/voicewell/omniasr-llm-3b-v2-bfloat16</link>
+      <guid isPermaLink="false">hf:models:voicewell/omniasr-llm-3b-v2-bfloat16</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] voicewell/omniasr-llm-300m-v2-bfloat16</title>
+      <link>https://huggingface.co/voicewell/omniasr-llm-300m-v2-bfloat16</link>
+      <guid isPermaLink="false">hf:models:voicewell/omniasr-llm-300m-v2-bfloat16</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] voicewell/omniasr-ctc-1b-v2-bfloat16</title>
+      <link>https://huggingface.co/voicewell/omniasr-ctc-1b-v2-bfloat16</link>
+      <guid isPermaLink="false">hf:models:voicewell/omniasr-ctc-1b-v2-bfloat16</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] voicewell/omniasr-ctc-300m-v2-bfloat16</title>
+      <link>https://huggingface.co/voicewell/omniasr-ctc-300m-v2-bfloat16</link>
+      <guid isPermaLink="false">hf:models:voicewell/omniasr-ctc-300m-v2-bfloat16</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] voicewell/omniasr-ctc-3b-v2-bfloat16</title>
+      <link>https://huggingface.co/voicewell/omniasr-ctc-3b-v2-bfloat16</link>
+      <guid isPermaLink="false">hf:models:voicewell/omniasr-ctc-3b-v2-bfloat16</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] voicewell/omniasr-llm-1b-v2-bfloat16</title>
+      <link>https://huggingface.co/voicewell/omniasr-llm-1b-v2-bfloat16</link>
+      <guid isPermaLink="false">hf:models:voicewell/omniasr-llm-1b-v2-bfloat16</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] FranJAndreo/ultragolfo-v9-afinidad-lexica</title>
+      <link>https://huggingface.co/FranJAndreo/ultragolfo-v9-afinidad-lexica</link>
+      <guid isPermaLink="false">hf:models:FranJAndreo/ultragolfo-v9-afinidad-lexica</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] ramonparada/minigolfo-ns5-path4-sa5</title>
+      <link>https://huggingface.co/ramonparada/minigolfo-ns5-path4-sa5</link>
+      <guid isPermaLink="false">hf:models:ramonparada/minigolfo-ns5-path4-sa5</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] maurovidal/parametro-golfo-minigolfo-moe128g-r6b-memoria-s101</title>
+      <link>https://huggingface.co/maurovidal/parametro-golfo-minigolfo-moe128g-r6b-memoria-s101</link>
+      <guid isPermaLink="false">hf:models:maurovidal/parametro-golfo-minigolfo-moe128g-r6b-memoria-s101</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] maurovidal/parametro-golfo-minigolfo-moe128g-r6b-s101</title>
+      <link>https://huggingface.co/maurovidal/parametro-golfo-minigolfo-moe128g-r6b-s101</link>
+      <guid isPermaLink="false">hf:models:maurovidal/parametro-golfo-minigolfo-moe128g-r6b-s101</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] RHerAle/minigolfo-ultragolfo-v9-ruta7-utf8</title>
+      <link>https://huggingface.co/RHerAle/minigolfo-ultragolfo-v9-ruta7-utf8</link>
+      <guid isPermaLink="false">hf:models:RHerAle/minigolfo-ultragolfo-v9-ruta7-utf8</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] marc-1212/minigolfo-loop-moe16-2p4x2p2-apv-v2</title>
+      <link>https://huggingface.co/marc-1212/minigolfo-loop-moe16-2p4x2p2-apv-v2</link>
+      <guid isPermaLink="false">hf:models:marc-1212/minigolfo-loop-moe16-2p4x2p2-apv-v2</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] mradermacher/Catgirl_Assistant_30B-i1-GGUF</title>
+      <link>https://huggingface.co/mradermacher/Catgirl_Assistant_30B-i1-GGUF</link>
+      <guid isPermaLink="false">hf:models:mradermacher/Catgirl_Assistant_30B-i1-GGUF</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Tryll/parakeet-ultra-0.6b-GGUF</title>
+      <link>https://huggingface.co/Tryll/parakeet-ultra-0.6b-GGUF</link>
+      <guid isPermaLink="false">hf:models:Tryll/parakeet-ultra-0.6b-GGUF</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] talkxo/saymore-1-deep</title>
+      <link>https://huggingface.co/talkxo/saymore-1-deep</link>
+      <guid isPermaLink="false">hf:models:talkxo/saymore-1-deep</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] JCKING1278/NemoChonk-Nano-95B-A7B-Preview</title>
+      <link>https://huggingface.co/JCKING1278/NemoChonk-Nano-95B-A7B-Preview</link>
+      <guid isPermaLink="false">hf:models:JCKING1278/NemoChonk-Nano-95B-A7B-Preview</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Nibjorg/thewhisper-large-v3-turbo-ct2</title>
+      <link>https://huggingface.co/Nibjorg/thewhisper-large-v3-turbo-ct2</link>
+      <guid isPermaLink="false">hf:models:Nibjorg/thewhisper-large-v3-turbo-ct2</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] LhajTechno/fihrIA-ASR-1.7B-GGUF</title>
+      <link>https://huggingface.co/LhajTechno/fihrIA-ASR-1.7B-GGUF</link>
+      <guid isPermaLink="false">hf:models:LhajTechno/fihrIA-ASR-1.7B-GGUF</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] LhajTechno/fihrIA-ASR-0.6B-GGUF</title>
+      <link>https://huggingface.co/LhajTechno/fihrIA-ASR-0.6B-GGUF</link>
+      <guid isPermaLink="false">hf:models:LhajTechno/fihrIA-ASR-0.6B-GGUF</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] LhajTechno/fihrIA-ASR-0.6B</title>
+      <link>https://huggingface.co/LhajTechno/fihrIA-ASR-0.6B</link>
+      <guid isPermaLink="false">hf:models:LhajTechno/fihrIA-ASR-0.6B</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] LhajTechno/fihrIA-ASR-1.7B</title>
+      <link>https://huggingface.co/LhajTechno/fihrIA-ASR-1.7B</link>
+      <guid isPermaLink="false">hf:models:LhajTechno/fihrIA-ASR-1.7B</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] mradermacher/Qarnonai-Darija-7B-i1-GGUF</title>
+      <link>https://huggingface.co/mradermacher/Qarnonai-Darija-7B-i1-GGUF</link>
+      <guid isPermaLink="false">hf:models:mradermacher/Qarnonai-Darija-7B-i1-GGUF</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Tool] Rachid31/irani-darija-voice</title>
+      <link>https://huggingface.co/spaces/Rachid31/irani-darija-voice</link>
+      <guid isPermaLink="false">hf:spaces:Rachid31/irani-darija-voice</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Tool] 93Alexis93/dictionnaire-amazigh-lignage</title>
+      <link>https://github.com/93Alexis93/dictionnaire-amazigh-lignage</link>
+      <guid isPermaLink="false">gh:93alexis93/dictionnaire-amazigh-lignage</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>github</category>
+      <description>Dictionnaire audio interactif Amazigh/Kabyle local-first. Lignage : Helix (Domi Kabil), THR (le vrai Kabil), Lounes (le Car Kabil). Graphies mnémotechniques, enregistrements multi-générations.</description>
+    </item>
+    <item>
+      <title>[Opportunity] Senior Machine Learning Engineer, LLM Inference Optimization</title>
+      <link>https://www.arbeitnow.co.uk/jobs/companies/nebius/senior-machine-learning-engineer-llm-inference-optimization-london-1342</link>
+      <guid isPermaLink="false">arbeitnow:senior-machine-learning-engineer-llm-inference-optimization-london-1342</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>arbeitnow</category>
+      <description>About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production…</description>
+    </item>
+    <item>
+      <title>[Corpus] Horizon-Labs/multilingual-zeroshot-label-sets</title>
+      <link>https://huggingface.co/datasets/Horizon-Labs/multilingual-zeroshot-label-sets</link>
+      <guid isPermaLink="false">hf:datasets:Horizon-Labs/multilingual-zeroshot-label-sets</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description>Multilingual Zero-Shot Label Sets 655,863 short texts in 46 languages, each with its own set of 2 to 50 candidate labels and a probability for every label. There are 21,468 different label sets: intents, departments, topics, emotions,…</description>
+    </item>
+    <item>
+      <title>[Corpus] Celarvel/BetterRecall-NER-2.0-data</title>
+      <link>https://huggingface.co/datasets/Celarvel/BetterRecall-NER-2.0-data</link>
+      <guid isPermaLink="false">hf:datasets:Celarvel/BetterRecall-NER-2.0-data</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description>BetterRecall NER 2.0: training and test data Data of BetterRecall NER 2.0: 872,717 documents in 41 languages, as JSON lines (gzip). Each line has text, lang and spans, the marked parts of the text with start, end and label. NONE marks…</description>
+    </item>
+    <item>
+      <title>[Corpus] woomimoo/animal-sounds-and-first-words</title>
+      <link>https://huggingface.co/datasets/woomimoo/animal-sounds-and-first-words</link>
+      <guid isPermaLink="false">hf:datasets:woomimoo/animal-sounds-and-first-words</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description>Animal sounds and first words in many languages How 10 animals sound in 50 languages and 30 first words (fruit, colors, parts of the body) in 50 languages. Every row has two independent sources with links and the day they were checked.…</description>
+    </item>
+    <item>
+      <title>[Model] Arnoldalex/mzoa-traduction-mos</title>
+      <link>https://huggingface.co/Arnoldalex/mzoa-traduction-mos</link>
+      <guid isPermaLink="false">hf:models:Arnoldalex/mzoa-traduction-mos</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Arnoldalex/mzoa-traduction</title>
+      <link>https://huggingface.co/Arnoldalex/mzoa-traduction</link>
+      <guid isPermaLink="false">hf:models:Arnoldalex/mzoa-traduction</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] metalteca-tech/OmniVoice</title>
+      <link>https://huggingface.co/metalteca-tech/OmniVoice</link>
+      <guid isPermaLink="false">hf:models:metalteca-tech/OmniVoice</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Pablosc528/minigolfo-paola-conjunta</title>
+      <link>https://huggingface.co/Pablosc528/minigolfo-paola-conjunta</link>
+      <guid isPermaLink="false">hf:models:Pablosc528/minigolfo-paola-conjunta</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Javitoo02/e5-small-javi</title>
+      <link>https://huggingface.co/Javitoo02/e5-small-javi</link>
+      <guid isPermaLink="false">hf:models:Javitoo02/e5-small-javi</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Saystroke/whisper-large-v2-gguf</title>
+      <link>https://huggingface.co/Saystroke/whisper-large-v2-gguf</link>
+      <guid isPermaLink="false">hf:models:Saystroke/whisper-large-v2-gguf</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Saystroke/whisper-large-gguf</title>
+      <link>https://huggingface.co/Saystroke/whisper-large-gguf</link>
+      <guid isPermaLink="false">hf:models:Saystroke/whisper-large-gguf</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Saystroke/whisper-medium-gguf</title>
+      <link>https://huggingface.co/Saystroke/whisper-medium-gguf</link>
+      <guid isPermaLink="false">hf:models:Saystroke/whisper-medium-gguf</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Saystroke/whisper-large-v3-turbo-gguf</title>
+      <link>https://huggingface.co/Saystroke/whisper-large-v3-turbo-gguf</link>
+      <guid isPermaLink="false">hf:models:Saystroke/whisper-large-v3-turbo-gguf</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Saystroke/whisper-base-gguf</title>
+      <link>https://huggingface.co/Saystroke/whisper-base-gguf</link>
+      <guid isPermaLink="false">hf:models:Saystroke/whisper-base-gguf</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Saystroke/whisper-small-gguf</title>
+      <link>https://huggingface.co/Saystroke/whisper-small-gguf</link>
+      <guid isPermaLink="false">hf:models:Saystroke/whisper-small-gguf</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Saystroke/whisper-large-v3-gguf</title>
+      <link>https://huggingface.co/Saystroke/whisper-large-v3-gguf</link>
+      <guid isPermaLink="false">hf:models:Saystroke/whisper-large-v3-gguf</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] neorichi/minigolfo-ultragolfo-v9-fin-texto</title>
+      <link>https://huggingface.co/neorichi/minigolfo-ultragolfo-v9-fin-texto</link>
+      <guid isPermaLink="false">hf:models:neorichi/minigolfo-ultragolfo-v9-fin-texto</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] victorucd/minigolfo-marea-f-tema-s102</title>
+      <link>https://huggingface.co/victorucd/minigolfo-marea-f-tema-s102</link>
+      <guid isPermaLink="false">hf:models:victorucd/minigolfo-marea-f-tema-s102</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Iker/UltraGolfo-v9-Clean</title>
+      <link>https://huggingface.co/Iker/UltraGolfo-v9-Clean</link>
+      <guid isPermaLink="false">hf:models:Iker/UltraGolfo-v9-Clean</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Iker/UltraGolfo-v9</title>
+      <link>https://huggingface.co/Iker/UltraGolfo-v9</link>
+      <guid isPermaLink="false">hf:models:Iker/UltraGolfo-v9</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] neorichi/minigolfo-golfo-ultra-fin-texto</title>
+      <link>https://huggingface.co/neorichi/minigolfo-golfo-ultra-fin-texto</link>
+      <guid isPermaLink="false">hf:models:neorichi/minigolfo-golfo-ultra-fin-texto</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] rubenfb23/bretema-v13a-minigolfo-s101</title>
+      <link>https://huggingface.co/rubenfb23/bretema-v13a-minigolfo-s101</link>
+      <guid isPermaLink="false">hf:models:rubenfb23/bretema-v13a-minigolfo-s101</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] pwn-all/pwnger-translator</title>
+      <link>https://huggingface.co/pwn-all/pwnger-translator</link>
+      <guid isPermaLink="false">hf:models:pwn-all/pwnger-translator</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] rubenfb23/bretema-v12e-minigolfo-s102</title>
+      <link>https://huggingface.co/rubenfb23/bretema-v12e-minigolfo-s102</link>
+      <guid isPermaLink="false">hf:models:rubenfb23/bretema-v12e-minigolfo-s102</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Tiendat88/multilingual-reranker-small-mlx-6bit</title>
+      <link>https://huggingface.co/Tiendat88/multilingual-reranker-small-mlx-6bit</link>
+      <guid isPermaLink="false">hf:models:Tiendat88/multilingual-reranker-small-mlx-6bit</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Tiendat88/multilingual-reranker-small-mlx-8bit</title>
+      <link>https://huggingface.co/Tiendat88/multilingual-reranker-small-mlx-8bit</link>
+      <guid isPermaLink="false">hf:models:Tiendat88/multilingual-reranker-small-mlx-8bit</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Tiendat88/LaBSE-mlx-6bit</title>
+      <link>https://huggingface.co/Tiendat88/LaBSE-mlx-6bit</link>
+      <guid isPermaLink="false">hf:models:Tiendat88/LaBSE-mlx-6bit</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Tiendat88/LaBSE-mlx-8bit</title>
+      <link>https://huggingface.co/Tiendat88/LaBSE-mlx-8bit</link>
+      <guid isPermaLink="false">hf:models:Tiendat88/LaBSE-mlx-8bit</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Tiendat88/F2LLM-v2-80M-mlx-6bit</title>
+      <link>https://huggingface.co/Tiendat88/F2LLM-v2-80M-mlx-6bit</link>
+      <guid isPermaLink="false">hf:models:Tiendat88/F2LLM-v2-80M-mlx-6bit</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Tiendat88/F2LLM-v2-80M-mlx-8bit</title>
+      <link>https://huggingface.co/Tiendat88/F2LLM-v2-80M-mlx-8bit</link>
+      <guid isPermaLink="false">hf:models:Tiendat88/F2LLM-v2-80M-mlx-8bit</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Iker/golfo-ultra-v8-posthoc-s101</title>
+      <link>https://huggingface.co/Iker/golfo-ultra-v8-posthoc-s101</link>
+      <guid isPermaLink="false">hf:models:Iker/golfo-ultra-v8-posthoc-s101</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] neorichi/minigolfo-marea-f-rutas6</title>
+      <link>https://huggingface.co/neorichi/minigolfo-marea-f-rutas6</link>
+      <guid isPermaLink="false">hf:models:neorichi/minigolfo-marea-f-rutas6</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] mradermacher/Catgirl_Assistant_30B-GGUF</title>
+      <link>https://huggingface.co/mradermacher/Catgirl_Assistant_30B-GGUF</link>
+      <guid isPermaLink="false">hf:models:mradermacher/Catgirl_Assistant_30B-GGUF</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Nibjorg/thewhisper-large-v3-turbo-mlx</title>
+      <link>https://huggingface.co/Nibjorg/thewhisper-large-v3-turbo-mlx</link>
+      <guid isPermaLink="false">hf:models:Nibjorg/thewhisper-large-v3-turbo-mlx</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] randomblock1/ribbon-1-clean-gguf</title>
+      <link>https://huggingface.co/randomblock1/ribbon-1-clean-gguf</link>
+      <guid isPermaLink="false">hf:models:randomblock1/ribbon-1-clean-gguf</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] randomblock1/ribbon-1-gguf</title>
+      <link>https://huggingface.co/randomblock1/ribbon-1-gguf</link>
+      <guid isPermaLink="false">hf:models:randomblock1/ribbon-1-gguf</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Saystroke/parakeet-primeline-gguf</title>
+      <link>https://huggingface.co/Saystroke/parakeet-primeline-gguf</link>
+      <guid isPermaLink="false">hf:models:Saystroke/parakeet-primeline-gguf</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Saystroke/orukeet-gguf</title>
+      <link>https://huggingface.co/Saystroke/orukeet-gguf</link>
+      <guid isPermaLink="false">hf:models:Saystroke/orukeet-gguf</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Saystroke/nemotron-labs-unified-asr-0.6b-gguf</title>
+      <link>https://huggingface.co/Saystroke/nemotron-labs-unified-asr-0.6b-gguf</link>
+      <guid isPermaLink="false">hf:models:Saystroke/nemotron-labs-unified-asr-0.6b-gguf</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Saystroke/canary-1b-v2-gguf</title>
+      <link>https://huggingface.co/Saystroke/canary-1b-v2-gguf</link>
+      <guid isPermaLink="false">hf:models:Saystroke/canary-1b-v2-gguf</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Saystroke/fun-asr-mlt-nano-2512-gguf</title>
+      <link>https://huggingface.co/Saystroke/fun-asr-mlt-nano-2512-gguf</link>
+      <guid isPermaLink="false">hf:models:Saystroke/fun-asr-mlt-nano-2512-gguf</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Saystroke/parakeet-tdt-0.6b-v3-gguf</title>
+      <link>https://huggingface.co/Saystroke/parakeet-tdt-0.6b-v3-gguf</link>
+      <guid isPermaLink="false">hf:models:Saystroke/parakeet-tdt-0.6b-v3-gguf</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Saystroke/parakeet-ultra-gguf</title>
+      <link>https://huggingface.co/Saystroke/parakeet-ultra-gguf</link>
+      <guid isPermaLink="false">hf:models:Saystroke/parakeet-ultra-gguf</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Synapsr/parakeet-ultra-speech-cpp-gguf</title>
+      <link>https://huggingface.co/Synapsr/parakeet-ultra-speech-cpp-gguf</link>
+      <guid isPermaLink="false">hf:models:Synapsr/parakeet-ultra-speech-cpp-gguf</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] mradermacher/Qarnonai-Darija-7B-GGUF</title>
+      <link>https://huggingface.co/mradermacher/Qarnonai-Darija-7B-GGUF</link>
+      <guid isPermaLink="false">hf:models:mradermacher/Qarnonai-Darija-7B-GGUF</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] mradermacher/ziryab-GGUF</title>
+      <link>https://huggingface.co/mradermacher/ziryab-GGUF</link>
+      <guid isPermaLink="false">hf:models:mradermacher/ziryab-GGUF</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] mradermacher/ziryab-lite-GGUF</title>
+      <link>https://huggingface.co/mradermacher/ziryab-lite-GGUF</link>
+      <guid isPermaLink="false">hf:models:mradermacher/ziryab-lite-GGUF</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] KhalilSid2000/darija-atlas9b-ft-sft-v2-ckpt</title>
+      <link>https://huggingface.co/KhalilSid2000/darija-atlas9b-ft-sft-v2-ckpt</link>
+      <guid isPermaLink="false">hf:models:KhalilSid2000/darija-atlas9b-ft-sft-v2-ckpt</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] KhalilSid2000/darija-atlas9b-ft-sft-v2</title>
+      <link>https://huggingface.co/KhalilSid2000/darija-atlas9b-ft-sft-v2</link>
+      <guid isPermaLink="false">hf:models:KhalilSid2000/darija-atlas9b-ft-sft-v2</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] KhalilSid2000/darija-atlas9b-ft-voyelles-v2-ckpt</title>
+      <link>https://huggingface.co/KhalilSid2000/darija-atlas9b-ft-voyelles-v2-ckpt</link>
+      <guid isPermaLink="false">hf:models:KhalilSid2000/darija-atlas9b-ft-voyelles-v2-ckpt</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] KhalilSid2000/darija-atlas9b-ft-voyelles-v2</title>
+      <link>https://huggingface.co/KhalilSid2000/darija-atlas9b-ft-voyelles-v2</link>
+      <guid isPermaLink="false">hf:models:KhalilSid2000/darija-atlas9b-ft-voyelles-v2</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] KhalilSid2000/darija-atlas9b-pilote-v2-ckpt</title>
+      <link>https://huggingface.co/KhalilSid2000/darija-atlas9b-pilote-v2-ckpt</link>
+      <guid isPermaLink="false">hf:models:KhalilSid2000/darija-atlas9b-pilote-v2-ckpt</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] KhalilSid2000/darija-atlas9b-pilote-v2</title>
+      <link>https://huggingface.co/KhalilSid2000/darija-atlas9b-pilote-v2</link>
+      <guid isPermaLink="false">hf:models:KhalilSid2000/darija-atlas9b-pilote-v2</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Tool] Marouane-elfadli/ismi</title>
+      <link>https://github.com/Marouane-elfadli/ismi</link>
+      <guid isPermaLink="false">gh:marouane-elfadli/ismi</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>github</category>
+      <description>Print a sheet to practise writing your own name. For adults who never learned to write. Arabic, Latin and Tifinagh. Free, offline, no account.</description>
+    </item>
+    <item>
+      <title>[Model] Saystroke/whisper-tiny</title>
+      <link>https://huggingface.co/Saystroke/whisper-tiny</link>
+      <guid isPermaLink="false">hf:models:Saystroke/whisper-tiny</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] you25ssef/Daad-Aligner</title>
+      <link>https://huggingface.co/you25ssef/Daad-Aligner</link>
+      <guid isPermaLink="false">hf:models:you25ssef/Daad-Aligner</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Corpus] Tamazight-NLP/ircam-conjugations</title>
+      <link>https://huggingface.co/datasets/Tamazight-NLP/ircam-conjugations</link>
+      <guid isPermaLink="false">hf:datasets:Tamazight-NLP/ircam-conjugations</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description>IRCAM Amazigh Conjugation Dataset Conjugation and aspect data for 6,022 Amazigh (Tamazight) base verbs (4,000+ unique verb) and 849 verb variants in Tifinagh script. Files File Description amazigh_verbs_aspects.json 6,022 base verbs in…</description>
+    </item>
+    <item>
+      <title>[Opportunity] Head of AI - NLP Healthtech</title>
+      <link>https://www.arbeitnow.fr/jobs/companies/lifen/head-of-ai-nlp-healthtech-paris-63315</link>
+      <guid isPermaLink="false">arbeitnow:head-of-ai-nlp-healthtech-paris-63315</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <category>arbeitnow</category>
+      <description>Chez Lifen, nous pensons que les données médicales ont le potentiel de transformer le système de santé. Mais seulement si elles sont accessibles. Plus de données accessibles → moins de charge administrative, une meilleure coordination des…</description>
+    </item>
+    <item>
+      <title>[Tool] joooooo28/Tifinagh-Encription</title>
+      <link>https://github.com/joooooo28/Tifinagh-Encription</link>
+      <guid isPermaLink="false">gh:joooooo28/tifinagh-encription</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <category>github</category>
+      <description>INI ADALAH TUGAS SAYA UNTUK WIN</description>
+    </item>
+    <item>
+      <title>[Model] FranJAndreo/iberia-marea-b-s101</title>
+      <link>https://huggingface.co/FranJAndreo/iberia-marea-b-s101</link>
+      <guid isPermaLink="false">hf:models:FranJAndreo/iberia-marea-b-s101</guid>
       <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
       <category>huggingface</category>
       <description></description>
@@ -48,33 +712,49 @@
       <description></description>
     </item>
     <item>
-      <title>[Model] Tiendat88/paraphrase-multilingual-MiniLM-L12-v2-mlx-8bit</title>
-      <link>https://huggingface.co/Tiendat88/paraphrase-multilingual-MiniLM-L12-v2-mlx-8bit</link>
-      <guid isPermaLink="false">hf:models:Tiendat88/paraphrase-multilingual-MiniLM-L12-v2-mlx-8bit</guid>
+      <title>[Model] Greg3001/minigolfo-llull-v6-s102</title>
+      <link>https://huggingface.co/Greg3001/minigolfo-llull-v6-s102</link>
+      <guid isPermaLink="false">hf:models:Greg3001/minigolfo-llull-v6-s102</guid>
       <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
       <category>huggingface</category>
       <description></description>
     </item>
     <item>
-      <title>[Model] ploliver/minigolfo-joint-ns5-s101</title>
-      <link>https://huggingface.co/ploliver/minigolfo-joint-ns5-s101</link>
-      <guid isPermaLink="false">hf:models:ploliver/minigolfo-joint-ns5-s101</guid>
+      <title>[Model] Mindcraft/picaro-v8</title>
+      <link>https://huggingface.co/Mindcraft/picaro-v8</link>
+      <guid isPermaLink="false">hf:models:Mindcraft/picaro-v8</guid>
       <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
       <category>huggingface</category>
       <description></description>
     </item>
     <item>
-      <title>[Model] Tiendat88/paraphrase-multilingual-mpnet-base-v2-mlx-6bit</title>
-      <link>https://huggingface.co/Tiendat88/paraphrase-multilingual-mpnet-base-v2-mlx-6bit</link>
-      <guid isPermaLink="false">hf:models:Tiendat88/paraphrase-multilingual-mpnet-base-v2-mlx-6bit</guid>
+      <title>[Model] Mng-dev-ai/Higgs-Audio-2-Egyptian-Emotion-TTS-102M</title>
+      <link>https://huggingface.co/Mng-dev-ai/Higgs-Audio-2-Egyptian-Emotion-TTS-102M</link>
+      <guid isPermaLink="false">hf:models:Mng-dev-ai/Higgs-Audio-2-Egyptian-Emotion-TTS-102M</guid>
       <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
       <category>huggingface</category>
       <description></description>
     </item>
     <item>
-      <title>[Model] Tiendat88/paraphrase-multilingual-mpnet-base-v2-mlx-8bit</title>
-      <link>https://huggingface.co/Tiendat88/paraphrase-multilingual-mpnet-base-v2-mlx-8bit</link>
-      <guid isPermaLink="false">hf:models:Tiendat88/paraphrase-multilingual-mpnet-base-v2-mlx-8bit</guid>
+      <title>[Model] Pablosc528/minigolfo-paola-refinador-rutas</title>
+      <link>https://huggingface.co/Pablosc528/minigolfo-paola-refinador-rutas</link>
+      <guid isPermaLink="false">hf:models:Pablosc528/minigolfo-paola-refinador-rutas</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] TechnoBaptist/ZONOS3-Small</title>
+      <link>https://huggingface.co/TechnoBaptist/ZONOS3-Small</link>
+      <guid isPermaLink="false">hf:models:TechnoBaptist/ZONOS3-Small</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Tiendat88/F2LLM-v2-1.7B-mlx-8bit</title>
+      <link>https://huggingface.co/Tiendat88/F2LLM-v2-1.7B-mlx-8bit</link>
+      <guid isPermaLink="false">hf:models:Tiendat88/F2LLM-v2-1.7B-mlx-8bit</guid>
       <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
       <category>huggingface</category>
       <description></description>
@@ -96,22 +776,6 @@
       <description></description>
     </item>
     <item>
-      <title>[Model] neorichi/minigolfo-picaro-v8-frases-rutas6</title>
-      <link>https://huggingface.co/neorichi/minigolfo-picaro-v8-frases-rutas6</link>
-      <guid isPermaLink="false">hf:models:neorichi/minigolfo-picaro-v8-frases-rutas6</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Tiendat88/F2LLM-v2-1.7B-mlx-8bit</title>
-      <link>https://huggingface.co/Tiendat88/F2LLM-v2-1.7B-mlx-8bit</link>
-      <guid isPermaLink="false">hf:models:Tiendat88/F2LLM-v2-1.7B-mlx-8bit</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
       <title>[Model] Tiendat88/multilingual-e5-large-instruct-mlx-6bit</title>
       <link>https://huggingface.co/Tiendat88/multilingual-e5-large-instruct-mlx-6bit</link>
       <guid isPermaLink="false">hf:models:Tiendat88/multilingual-e5-large-instruct-mlx-6bit</guid>
@@ -128,682 +792,18 @@
       <description></description>
     </item>
     <item>
-      <title>[Model] neorichi/minigolfo-ns5-frases-compuerta-rutas6-s101</title>
-      <link>https://huggingface.co/neorichi/minigolfo-ns5-frases-compuerta-rutas6-s101</link>
-      <guid isPermaLink="false">hf:models:neorichi/minigolfo-ns5-frases-compuerta-rutas6-s101</guid>
+      <title>[Model] Tiendat88/paraphrase-multilingual-MiniLM-L12-v2-mlx-8bit</title>
+      <link>https://huggingface.co/Tiendat88/paraphrase-multilingual-MiniLM-L12-v2-mlx-8bit</link>
+      <guid isPermaLink="false">hf:models:Tiendat88/paraphrase-multilingual-MiniLM-L12-v2-mlx-8bit</guid>
       <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
       <category>huggingface</category>
       <description></description>
     </item>
     <item>
-      <title>[Model] Pablosc528/minigolfo-paola-refinador-rutas</title>
-      <link>https://huggingface.co/Pablosc528/minigolfo-paola-refinador-rutas</link>
-      <guid isPermaLink="false">hf:models:Pablosc528/minigolfo-paola-refinador-rutas</guid>
+      <title>[Model] Tiendat88/paraphrase-multilingual-mpnet-base-v2-mlx-6bit</title>
+      <link>https://huggingface.co/Tiendat88/paraphrase-multilingual-mpnet-base-v2-mlx-6bit</link>
+      <guid isPermaLink="false">hf:models:Tiendat88/paraphrase-multilingual-mpnet-base-v2-mlx-6bit</guid>
       <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] alekshandru/piper-voices</title>
-      <link>https://huggingface.co/alekshandru/piper-voices</link>
-      <guid isPermaLink="false">hf:models:alekshandru/piper-voices</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] softcatala/tinyasr-ca</title>
-      <link>https://huggingface.co/softcatala/tinyasr-ca</link>
-      <guid isPermaLink="false">hf:models:softcatala/tinyasr-ca</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] boxock/Hy-MT3-1.8B-ONNX</title>
-      <link>https://huggingface.co/boxock/Hy-MT3-1.8B-ONNX</link>
-      <guid isPermaLink="false">hf:models:boxock/Hy-MT3-1.8B-ONNX</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Mindcraft/picaro-v8</title>
-      <link>https://huggingface.co/Mindcraft/picaro-v8</link>
-      <guid isPermaLink="false">hf:models:Mindcraft/picaro-v8</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] FranJAndreo/iberia-marea-b-s101</title>
-      <link>https://huggingface.co/FranJAndreo/iberia-marea-b-s101</link>
-      <guid isPermaLink="false">hf:models:FranJAndreo/iberia-marea-b-s101</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] hsilvosa/minigolfo-mhc-swa-engram-56m-mem</title>
-      <link>https://huggingface.co/hsilvosa/minigolfo-mhc-swa-engram-56m-mem</link>
-      <guid isPermaLink="false">hf:models:hsilvosa/minigolfo-mhc-swa-engram-56m-mem</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] emee-ai/NemoChonk-Nano-95B-A7B-Preview-GGUF</title>
-      <link>https://huggingface.co/emee-ai/NemoChonk-Nano-95B-A7B-Preview-GGUF</link>
-      <guid isPermaLink="false">hf:models:emee-ai/NemoChonk-Nano-95B-A7B-Preview-GGUF</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] alekshandru/parakeet-tdt-0.6b-v3-onnx</title>
-      <link>https://huggingface.co/alekshandru/parakeet-tdt-0.6b-v3-onnx</link>
-      <guid isPermaLink="false">hf:models:alekshandru/parakeet-tdt-0.6b-v3-onnx</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] mohammedqarnuon/Qarnonai-Darija-7B</title>
-      <link>https://huggingface.co/mohammedqarnuon/Qarnonai-Darija-7B</link>
-      <guid isPermaLink="false">hf:models:mohammedqarnuon/Qarnonai-Darija-7B</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] bigbrainchad/aymane-kaydwe</title>
-      <link>https://huggingface.co/bigbrainchad/aymane-kaydwe</link>
-      <guid isPermaLink="false">hf:models:bigbrainchad/aymane-kaydwe</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] medyas/cohere-transcribe-2.0-tunisian</title>
-      <link>https://huggingface.co/medyas/cohere-transcribe-2.0-tunisian</link>
-      <guid isPermaLink="false">hf:models:medyas/cohere-transcribe-2.0-tunisian</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Mng-dev-ai/Higgs-Audio-2-Egyptian-Emotion-TTS-102M</title>
-      <link>https://huggingface.co/Mng-dev-ai/Higgs-Audio-2-Egyptian-Emotion-TTS-102M</link>
-      <guid isPermaLink="false">hf:models:Mng-dev-ai/Higgs-Audio-2-Egyptian-Emotion-TTS-102M</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Tool] hugging-apps/ziryab-darija-asr</title>
-      <link>https://huggingface.co/spaces/hugging-apps/ziryab-darija-asr</link>
-      <guid isPermaLink="false">hf:spaces:hugging-apps/ziryab-darija-asr</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Tool] joooooo28/Tifinagh-Encription</title>
-      <link>https://github.com/joooooo28/Tifinagh-Encription</link>
-      <guid isPermaLink="false">gh:joooooo28/tifinagh-encription</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>github</category>
-      <description>INI ADALAH TUGAS SAYA UNTUK WIN</description>
-    </item>
-    <item>
-      <title>[Opportunity] Head of AI - NLP Healthtech</title>
-      <link>https://www.arbeitnow.fr/jobs/companies/lifen/head-of-ai-nlp-healthtech-paris-63315</link>
-      <guid isPermaLink="false">arbeitnow:head-of-ai-nlp-healthtech-paris-63315</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>arbeitnow</category>
-      <description>Chez Lifen, nous pensons que les données médicales ont le potentiel de transformer le système de santé. Mais seulement si elles sont accessibles. Plus de données accessibles → moins de charge administrative, une meilleure coordination des…</description>
-    </item>
-    <item>
-      <title>[Corpus] dronefreak/Spanish-Clinical-Cases-NER</title>
-      <link>https://huggingface.co/datasets/dronefreak/Spanish-Clinical-Cases-NER</link>
-      <guid isPermaLink="false">hf:datasets:dronefreak/Spanish-Clinical-Cases-NER</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description>Spanish Clinical Cases: Diseases, Symptoms, Procedures and Drugs Unofficial combination of four corpora from the Barcelona Supercomputing Center that label the same 1,000 Spanish case reports: DisTEMIST (diseases), SympTEMIST (symptoms),…</description>
-    </item>
-    <item>
-      <title>[Corpus] dronefreak/EU-Parliament-Debates</title>
-      <link>https://huggingface.co/datasets/dronefreak/EU-Parliament-Debates</link>
-      <guid isPermaLink="false">hf:datasets:dronefreak/EU-Parliament-Debates</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description>European Parliament Debates 1999-2024, with English Translation Unofficial mirror of EUPDCorp: 563,696 speeches given in the European Parliament between July 1999 and February 2024, in the language they were given in and in English, with…</description>
-    </item>
-    <item>
-      <title>[Corpus] medyas/tunisian-derja-speech</title>
-      <link>https://huggingface.co/datasets/medyas/tunisian-derja-speech</link>
-      <guid isPermaLink="false">hf:datasets:medyas/tunisian-derja-speech</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description>Tunisian Derja Speech 32.6 hours of Tunisian Arabic the way people really speak it, with French mixed into the sentence, cut into 17,748 clips and ready for training. Tunisian Derja often moves between Arabic and French within one…</description>
-    </item>
-    <item>
-      <title>[Model] victorucd/minigolfo-picaro-v7-rutas-s101</title>
-      <link>https://huggingface.co/victorucd/minigolfo-picaro-v7-rutas-s101</link>
-      <guid isPermaLink="false">hf:models:victorucd/minigolfo-picaro-v7-rutas-s101</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] victorucd/minigolfo-ns5-conjunta-compuerta-rutas-s101</title>
-      <link>https://huggingface.co/victorucd/minigolfo-ns5-conjunta-compuerta-rutas-s101</link>
-      <guid isPermaLink="false">hf:models:victorucd/minigolfo-ns5-conjunta-compuerta-rutas-s101</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Mindcraft/picaro-v7-2027</title>
-      <link>https://huggingface.co/Mindcraft/picaro-v7-2027</link>
-      <guid isPermaLink="false">hf:models:Mindcraft/picaro-v7-2027</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] javipercor/minigolfo-golfo-titan-v5-memoria-v31-s102</title>
-      <link>https://huggingface.co/javipercor/minigolfo-golfo-titan-v5-memoria-v31-s102</link>
-      <guid isPermaLink="false">hf:models:javipercor/minigolfo-golfo-titan-v5-memoria-v31-s102</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] calvoseko/minigolfo-ns5-mezcla-s101</title>
-      <link>https://huggingface.co/calvoseko/minigolfo-ns5-mezcla-s101</link>
-      <guid isPermaLink="false">hf:models:calvoseko/minigolfo-ns5-mezcla-s101</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] victorucd/minigolfo-ns5-conjunta-compuerta-s101</title>
-      <link>https://huggingface.co/victorucd/minigolfo-ns5-conjunta-compuerta-s101</link>
-      <guid isPermaLink="false">hf:models:victorucd/minigolfo-ns5-conjunta-compuerta-s101</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] neorichi/minigolfo-moe128g-ns5-frases-compuerta-s101</title>
-      <link>https://huggingface.co/neorichi/minigolfo-moe128g-ns5-frases-compuerta-s101</link>
-      <guid isPermaLink="false">hf:models:neorichi/minigolfo-moe128g-ns5-frases-compuerta-s101</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Mindcraft/picaro-v6-minigolfo-s101</title>
-      <link>https://huggingface.co/Mindcraft/picaro-v6-minigolfo-s101</link>
-      <guid isPermaLink="false">hf:models:Mindcraft/picaro-v6-minigolfo-s101</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] victorucd/minigolfo-ns5-conjunta-frases-s101</title>
-      <link>https://huggingface.co/victorucd/minigolfo-ns5-conjunta-frases-s101</link>
-      <guid isPermaLink="false">hf:models:victorucd/minigolfo-ns5-conjunta-frases-s101</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] calvoseko/minigolfo-mezcla-final-s101</title>
-      <link>https://huggingface.co/calvoseko/minigolfo-mezcla-final-s101</link>
-      <guid isPermaLink="false">hf:models:calvoseko/minigolfo-mezcla-final-s101</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] neorichi/minigolfo-moe128g-ns5-memoria-conjunta-interp-s101</title>
-      <link>https://huggingface.co/neorichi/minigolfo-moe128g-ns5-memoria-conjunta-interp-s101</link>
-      <guid isPermaLink="false">hf:models:neorichi/minigolfo-moe128g-ns5-memoria-conjunta-interp-s101</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] calvoseko/minigolfo-frases-compuerta-s101</title>
-      <link>https://huggingface.co/calvoseko/minigolfo-frases-compuerta-s101</link>
-      <guid isPermaLink="false">hf:models:calvoseko/minigolfo-frases-compuerta-s101</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] neorichi/minigolfo-moe128g-ns5-memoria-conjunta-s101</title>
-      <link>https://huggingface.co/neorichi/minigolfo-moe128g-ns5-memoria-conjunta-s101</link>
-      <guid isPermaLink="false">hf:models:neorichi/minigolfo-moe128g-ns5-memoria-conjunta-s101</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Mindcraft/picaro-v5-minigolfo-s101</title>
-      <link>https://huggingface.co/Mindcraft/picaro-v5-minigolfo-s101</link>
-      <guid isPermaLink="false">hf:models:Mindcraft/picaro-v5-minigolfo-s101</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] javipercor/minigolfo-golfo-titan-v5-memoria-v21-s102</title>
-      <link>https://huggingface.co/javipercor/minigolfo-golfo-titan-v5-memoria-v21-s102</link>
-      <guid isPermaLink="false">hf:models:javipercor/minigolfo-golfo-titan-v5-memoria-v21-s102</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] EduardGM/mega-fusion-ns5-minigolfo-s101</title>
-      <link>https://huggingface.co/EduardGM/mega-fusion-ns5-minigolfo-s101</link>
-      <guid isPermaLink="false">hf:models:EduardGM/mega-fusion-ns5-minigolfo-s101</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] hsilvosa/minigolfo-mhc-swa-engram-56m</title>
-      <link>https://huggingface.co/hsilvosa/minigolfo-mhc-swa-engram-56m</link>
-      <guid isPermaLink="false">hf:models:hsilvosa/minigolfo-mhc-swa-engram-56m</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] javipercor/minigolfo-golfo-titan-v5-s102</title>
-      <link>https://huggingface.co/javipercor/minigolfo-golfo-titan-v5-s102</link>
-      <guid isPermaLink="false">hf:models:javipercor/minigolfo-golfo-titan-v5-s102</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] SicariusSicariiStuff/Catgirl_Assistant_30B</title>
-      <link>https://huggingface.co/SicariusSicariiStuff/Catgirl_Assistant_30B</link>
-      <guid isPermaLink="false">hf:models:SicariusSicariiStuff/Catgirl_Assistant_30B</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Pablosc528/minigolfo-moe128-memoria-conjunta-s101</title>
-      <link>https://huggingface.co/Pablosc528/minigolfo-moe128-memoria-conjunta-s101</link>
-      <guid isPermaLink="false">hf:models:Pablosc528/minigolfo-moe128-memoria-conjunta-s101</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] victorucd/minigolfo-ns5-memoria-s101</title>
-      <link>https://huggingface.co/victorucd/minigolfo-ns5-memoria-s101</link>
-      <guid isPermaLink="false">hf:models:victorucd/minigolfo-ns5-memoria-s101</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] fj-blanco/baciyelmo-v2</title>
-      <link>https://huggingface.co/fj-blanco/baciyelmo-v2</link>
-      <guid isPermaLink="false">hf:models:fj-blanco/baciyelmo-v2</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Durfen/quijote-v7</title>
-      <link>https://huggingface.co/Durfen/quijote-v7</link>
-      <guid isPermaLink="false">hf:models:Durfen/quijote-v7</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] neorichi/minigolfo-moe128g-ns5-memoria-s101</title>
-      <link>https://huggingface.co/neorichi/minigolfo-moe128g-ns5-memoria-s101</link>
-      <guid isPermaLink="false">hf:models:neorichi/minigolfo-moe128g-ns5-memoria-s101</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] RHerAle/minigolfo-unamuno-v3-s101</title>
-      <link>https://huggingface.co/RHerAle/minigolfo-unamuno-v3-s101</link>
-      <guid isPermaLink="false">hf:models:RHerAle/minigolfo-unamuno-v3-s101</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] mradermacher/affiliation-extraction-inkling-2-mini-pedagogical-rl-GGUF</title>
-      <link>https://huggingface.co/mradermacher/affiliation-extraction-inkling-2-mini-pedagogical-rl-GGUF</link>
-      <guid isPermaLink="false">hf:models:mradermacher/affiliation-extraction-inkling-2-mini-pedagogical-rl-GGUF</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] s0true/parakeet-ultra-sherpa-onnx-int8</title>
-      <link>https://huggingface.co/s0true/parakeet-ultra-sherpa-onnx-int8</link>
-      <guid isPermaLink="false">hf:models:s0true/parakeet-ultra-sherpa-onnx-int8</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] we-are-hallucinations/parakeet-tdt-0.6b-v3-NVFP4-diarized</title>
-      <link>https://huggingface.co/we-are-hallucinations/parakeet-tdt-0.6b-v3-NVFP4-diarized</link>
-      <guid isPermaLink="false">hf:models:we-are-hallucinations/parakeet-tdt-0.6b-v3-NVFP4-diarized</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] drawthingsai/NemoChonk-Nano-95B-A7B-Preview</title>
-      <link>https://huggingface.co/drawthingsai/NemoChonk-Nano-95B-A7B-Preview</link>
-      <guid isPermaLink="false">hf:models:drawthingsai/NemoChonk-Nano-95B-A7B-Preview</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] ayoubb/darijai-v3</title>
-      <link>https://huggingface.co/ayoubb/darijai-v3</link>
-      <guid isPermaLink="false">hf:models:ayoubb/darijai-v3</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] kuln4/berrah</title>
-      <link>https://huggingface.co/kuln4/berrah</link>
-      <guid isPermaLink="false">hf:models:kuln4/berrah</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] KhalilSid2000/darija-opus-coherence-l1-consonnes-s123-v2</title>
-      <link>https://huggingface.co/KhalilSid2000/darija-opus-coherence-l1-consonnes-s123-v2</link>
-      <guid isPermaLink="false">hf:models:KhalilSid2000/darija-opus-coherence-l1-consonnes-s123-v2</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] KhalilSid2000/darija-opus-coherence-l1-bruit-s123-v2</title>
-      <link>https://huggingface.co/KhalilSid2000/darija-opus-coherence-l1-bruit-s123-v2</link>
-      <guid isPermaLink="false">hf:models:KhalilSid2000/darija-opus-coherence-l1-bruit-s123-v2</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] KhalilSid2000/darija-opus-coherence-l1-consonnes-s7-v2</title>
-      <link>https://huggingface.co/KhalilSid2000/darija-opus-coherence-l1-consonnes-s7-v2</link>
-      <guid isPermaLink="false">hf:models:KhalilSid2000/darija-opus-coherence-l1-consonnes-s7-v2</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] KhalilSid2000/darija-opus-coherence-l1-bruit-s7-v2</title>
-      <link>https://huggingface.co/KhalilSid2000/darija-opus-coherence-l1-bruit-s7-v2</link>
-      <guid isPermaLink="false">hf:models:KhalilSid2000/darija-opus-coherence-l1-bruit-s7-v2</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] KhalilSid2000/darija-opus-coherence-l1-consonnes-v2</title>
-      <link>https://huggingface.co/KhalilSid2000/darija-opus-coherence-l1-consonnes-v2</link>
-      <guid isPermaLink="false">hf:models:KhalilSid2000/darija-opus-coherence-l1-consonnes-v2</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Tool] yasseragn/vexor</title>
-      <link>https://github.com/yasseragn/vexor</link>
-      <guid isPermaLink="false">gh:yasseragn/vexor</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>github</category>
-      <description>Open-source Windows 10/11 optimizer &amp; cleaner (PySide6): dry-run cache purge, MoveFileExW reboot queue, EmptyWorkingSet RAM trim, hidden SFC scan, JSON audit logs &amp; Tifinagh Matrix UI.</description>
-    </item>
-    <item>
-      <title>[Model] Public-Bytes/NemoChonk-Nano-95B-A7B-Preview-NVFP4-Abliterated</title>
-      <link>https://huggingface.co/Public-Bytes/NemoChonk-Nano-95B-A7B-Preview-NVFP4-Abliterated</link>
-      <guid isPermaLink="false">hf:models:Public-Bytes/NemoChonk-Nano-95B-A7B-Preview-NVFP4-Abliterated</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Tool] yacineboudjabout-ummto/tifinagh-recogniser</title>
-      <link>https://github.com/yacineboudjabout-ummto/tifinagh-recogniser</link>
-      <guid isPermaLink="false">gh:yacineboudjabout-ummto/tifinagh-recogniser</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>github</category>
-      <description>Draw a handwritten Tifinagh (Amazigh) letter and a small PyTorch CNN recognises it: 33 letters, 99.85% test accuracy, with a Gradio demo.</description>
-    </item>
-    <item>
-      <title>[Tool] AhmedMarzouk-AI/egyptian-text-corpus-eda</title>
-      <link>https://github.com/AhmedMarzouk-AI/egyptian-text-corpus-eda</link>
-      <guid isPermaLink="false">gh:ahmedmarzouk-ai/egyptian-text-corpus-eda</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>github</category>
-      <description>What is inside 1.9M Egyptian Arabic texts: register split, dialect markers, code-switching, vocabulary, and the cost of every cleaning decision.</description>
-    </item>
-    <item>
-      <title>[Model] atlantica/atlantica-flash-1.0</title>
-      <link>https://huggingface.co/atlantica/atlantica-flash-1.0</link>
-      <guid isPermaLink="false">hf:models:atlantica/atlantica-flash-1.0</guid>
-      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Tool] AmineAmghar1705/Whisper-Kabyle</title>
-      <link>https://github.com/AmineAmghar1705/Whisper-Kabyle</link>
-      <guid isPermaLink="false">gh:amineamghar1705/whisper-kabyle</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
-      <category>github</category>
-      <description>Reconnaissance vocale du kabyle : fine-tuning de Whisper et évaluation face aux modèles existants</description>
-    </item>
-    <item>
-      <title>[Corpus] AfriSpeech/africa-corpus-builder-universal-v2</title>
-      <link>https://huggingface.co/datasets/AfriSpeech/africa-corpus-builder-universal-v2</link>
-      <guid isPermaLink="false">hf:datasets:AfriSpeech/africa-corpus-builder-universal-v2</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description>Africa corpus builder — V1-format directions with term tags 243 languages · 540 directions · 55,590,164 source aligned pairs (55,532,631 kept; 105,511,752 train direction rows + 5,553,510 validation direction rows). Built from all…</description>
-    </item>
-    <item>
-      <title>[Corpus] mrfakename/podcast-pile</title>
-      <link>https://huggingface.co/datasets/mrfakename/podcast-pile</link>
-      <guid isPermaLink="false">hf:datasets:mrfakename/podcast-pile</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description>Podcast Pile Podcast Pile is a large-scale, multilingual podcast episode metadata index containing 129,134,758 deduplicated episodes across 3,739,819 unique podcast feeds, representing 72.78 million hours (~8,302 years) of…</description>
-    </item>
-    <item>
-      <title>[Model] Aballano/baia-moe-minigolfo-s101</title>
-      <link>https://huggingface.co/Aballano/baia-moe-minigolfo-s101</link>
-      <guid isPermaLink="false">hf:models:Aballano/baia-moe-minigolfo-s101</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Aminovic06/whisper-small-kabyle-ONNX</title>
-      <link>https://huggingface.co/Aminovic06/whisper-small-kabyle-ONNX</link>
-      <guid isPermaLink="false">hf:models:Aminovic06/whisper-small-kabyle-ONNX</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Durfen/quijote-v6-eco</title>
-      <link>https://huggingface.co/Durfen/quijote-v6-eco</link>
-      <guid isPermaLink="false">hf:models:Durfen/quijote-v6-eco</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] EduardGM/stable-latentmoe-pp-full-minigolfo-s101</title>
-      <link>https://huggingface.co/EduardGM/stable-latentmoe-pp-full-minigolfo-s101</link>
-      <guid isPermaLink="false">hf:models:EduardGM/stable-latentmoe-pp-full-minigolfo-s101</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] EduardGM/tlm-moe-inverso-minigolfo-s101</title>
-      <link>https://huggingface.co/EduardGM/tlm-moe-inverso-minigolfo-s101</link>
-      <guid isPermaLink="false">hf:models:EduardGM/tlm-moe-inverso-minigolfo-s101</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] FranJAndreo/iberia-500k-c-minigolfo-s101</title>
-      <link>https://huggingface.co/FranJAndreo/iberia-500k-c-minigolfo-s101</link>
-      <guid isPermaLink="false">hf:models:FranJAndreo/iberia-500k-c-minigolfo-s101</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Horizon-Labs/multilingual-ner-base</title>
-      <link>https://huggingface.co/Horizon-Labs/multilingual-ner-base</link>
-      <guid isPermaLink="false">hf:models:Horizon-Labs/multilingual-ner-base</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Horizon-Labs/multilingual-ner-small</title>
-      <link>https://huggingface.co/Horizon-Labs/multilingual-ner-small</link>
-      <guid isPermaLink="false">hf:models:Horizon-Labs/multilingual-ner-small</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] KhalilSid2000/darija-opus-coherence-l1-bruit-v2</title>
-      <link>https://huggingface.co/KhalilSid2000/darija-opus-coherence-l1-bruit-v2</link>
-      <guid isPermaLink="false">hf:models:KhalilSid2000/darija-opus-coherence-l1-bruit-v2</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Pablosc528/minigolfo-moe128-memoria-s101</title>
-      <link>https://huggingface.co/Pablosc528/minigolfo-moe128-memoria-s101</link>
-      <guid isPermaLink="false">hf:models:Pablosc528/minigolfo-moe128-memoria-s101</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] alberto-jant/Deep-Subloops-16</title>
-      <link>https://huggingface.co/alberto-jant/Deep-Subloops-16</link>
-      <guid isPermaLink="false">hf:models:alberto-jant/Deep-Subloops-16</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] amesianx/drama-3</title>
-      <link>https://huggingface.co/amesianx/drama-3</link>
-      <guid isPermaLink="false">hf:models:amesianx/drama-3</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] amesianx/s2-pro</title>
-      <link>https://huggingface.co/amesianx/s2-pro</link>
-      <guid isPermaLink="false">hf:models:amesianx/s2-pro</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] cometadata/affiliation-extraction-inkling-2-mini-pedagogical-rl</title>
-      <link>https://huggingface.co/cometadata/affiliation-extraction-inkling-2-mini-pedagogical-rl</link>
-      <guid isPermaLink="false">hf:models:cometadata/affiliation-extraction-inkling-2-mini-pedagogical-rl</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] cometadata/affiliation-extraction-inkling-2-mini-pedagogical-rl-peft</title>
-      <link>https://huggingface.co/cometadata/affiliation-extraction-inkling-2-mini-pedagogical-rl-peft</link>
-      <guid isPermaLink="false">hf:models:cometadata/affiliation-extraction-inkling-2-mini-pedagogical-rl-peft</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] digarcia33/parametro-golfo-stack4-base</title>
-      <link>https://huggingface.co/digarcia33/parametro-golfo-stack4-base</link>
-      <guid isPermaLink="false">hf:models:digarcia33/parametro-golfo-stack4-base</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] digarcia33/parametro-golfo-stack4-deltanet</title>
-      <link>https://huggingface.co/digarcia33/parametro-golfo-stack4-deltanet</link>
-      <guid isPermaLink="false">hf:models:digarcia33/parametro-golfo-stack4-deltanet</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] digarcia33/parametro-golfo-stack4-dynk</title>
-      <link>https://huggingface.co/digarcia33/parametro-golfo-stack4-dynk</link>
-      <guid isPermaLink="false">hf:models:digarcia33/parametro-golfo-stack4-dynk</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] drawthingsai/Mistral-5-Nano</title>
-      <link>https://huggingface.co/drawthingsai/Mistral-5-Nano</link>
-      <guid isPermaLink="false">hf:models:drawthingsai/Mistral-5-Nano</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] fj-blanco/baciyelmo</title>
-      <link>https://huggingface.co/fj-blanco/baciyelmo</link>
-      <guid isPermaLink="false">hf:models:fj-blanco/baciyelmo</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] gomjota/faro-v6-minigolfo-s101</title>
-      <link>https://huggingface.co/gomjota/faro-v6-minigolfo-s101</link>
-      <guid isPermaLink="false">hf:models:gomjota/faro-v6-minigolfo-s101</guid>
-      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
       <category>huggingface</category>
       <description></description>
     </item>
